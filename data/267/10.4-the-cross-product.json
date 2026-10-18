@@ -1,0 +1,333 @@
+[
+  {
+    "id": "267-10.4-1",
+    "section": "§10.4. The Cross Product",
+    "type": "multiple-choice",
+    "text": "Let $\\mathbf{u}=\\langle 2,-1,3\\rangle$ and $\\mathbf{v}=\\langle 1,4,-2\\rangle$. Which of the following is $\\mathbf{u}\\times\\mathbf{v}$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\langle 10,-7,-9\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\langle -10,7,9\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\langle -10,-7,9\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\langle 2,-4,-6\\rangle$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Use the determinant formula $$\\mathbf{u}\\times\\mathbf{v}=\\langle u_2v_3-u_3v_2,\\;u_3v_1-u_1v_3,\\;u_1v_2-u_2v_1\\rangle.$$ Then $u_2v_3-u_3v_2=(-1)(-2)-(3)(4)=2-12=-10$, $u_3v_1-u_1v_3=(3)(1)-(2)(-2)=3+4=7$, and $u_1v_2-u_2v_1=(2)(4)-(-1)(1)=8+1=9$. So $\\mathbf{u}\\times\\mathbf{v}=\\langle -10,7,9\\rangle$, choice B. Choice A is $\\mathbf{v}\\times\\mathbf{u}$ (order reversed). Choice C comes from a sign error on the $\\mathbf{j}$ component. Choice D multiplies the components pairwise instead of taking a cross product."
+  },
+  {
+    "id": "267-10.4-2",
+    "section": "§10.4. The Cross Product",
+    "type": "free-response",
+    "text": "Find the area of the triangle with vertices $P(1,0,2)$, $Q(3,1,1)$, and $R(2,3,4)$.",
+    "answer": "\\frac{5\\sqrt{3}}{2}",
+    "solution": "Form two edge vectors from $P$: $\\overrightarrow{PQ}=\\langle 2,1,-1\\rangle$ and $\\overrightarrow{PR}=\\langle 1,3,2\\rangle$. Their cross product is $$\\overrightarrow{PQ}\\times\\overrightarrow{PR}=\\langle (1)(2)-(-1)(3),\\;(-1)(1)-(2)(2),\\;(2)(3)-(1)(1)\\rangle=\\langle 5,-5,5\\rangle.$$ Its magnitude is $\\sqrt{25+25+25}=5\\sqrt{3}$. The triangle has half the area of the parallelogram, so $$\\text{Area}=\\tfrac{1}{2}\\left|\\overrightarrow{PQ}\\times\\overrightarrow{PR}\\right|=\\tfrac{5\\sqrt{3}}{2}.$$ $$\\boxed{\\frac{5\\sqrt{3}}{2}}$$"
+  },
+  {
+    "id": "267-10.4-3",
+    "section": "§10.4. The Cross Product",
+    "type": "free-response",
+    "text": "Let $\\mathbf{u}=\\langle 1,0,2\\rangle$ and $\\mathbf{v}=\\langle 1,1,0\\rangle$. There are two unit vectors orthogonal to both $\\mathbf{u}$ and $\\mathbf{v}$. Find the one whose $z$-component is positive, and enter its components in the blanks below.",
+    "solution": "A vector orthogonal to both $\\mathbf{u}$ and $\\mathbf{v}$ is $\\mathbf{u}\\times\\mathbf{v}$. $$\\mathbf{u}\\times\\mathbf{v}=\\langle (0)(0)-(2)(1),\\;(2)(1)-(1)(0),\\;(1)(1)-(0)(1)\\rangle=\\langle -2,2,1\\rangle.$$ Its magnitude is $\\sqrt{4+4+1}=3$. Dividing by the magnitude gives the unit vector $\\left\\langle -\\tfrac{2}{3},\\tfrac{2}{3},\\tfrac{1}{3}\\right\\rangle$, which has positive $z$-component (the other one is its negative). So $x=-\\tfrac{2}{3}$, $y=\\tfrac{2}{3}$, $z=\\tfrac{1}{3}$.",
+    "answer": [
+      {
+        "label": "x:",
+        "value": "-\\frac{2}{3}"
+      },
+      {
+        "label": "y:",
+        "value": "\\frac{2}{3}"
+      },
+      {
+        "label": "z:",
+        "value": "\\frac{1}{3}"
+      }
+    ]
+  },
+  {
+    "id": "267-10.4-4",
+    "section": "§10.4. The Cross Product",
+    "type": "select-all",
+    "text": "For any vectors $\\mathbf{u}$, $\\mathbf{v}$, $\\mathbf{w}$ in $\\mathbb{R}^3$, which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\mathbf{u}\\times(\\mathbf{v}+\\mathbf{w})=\\mathbf{u}\\times\\mathbf{v}+\\mathbf{u}\\times\\mathbf{w}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\mathbf{u}\\times\\mathbf{u}=\\mathbf{0}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\mathbf{u}\\times\\mathbf{v}=\\mathbf{v}\\times\\mathbf{u}$"
+      },
+      {
+        "label": "D",
+        "text": "$(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0$"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "solution": "A is true: the cross product is distributive over addition. B is true: a vector is parallel to itself, so the angle is $0$ and $|\\mathbf{u}\\times\\mathbf{u}|=|\\mathbf{u}|^2\\sin 0=0$. C is false: the cross product is anticommutative, so $\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})$, which differs from $\\mathbf{v}\\times\\mathbf{u}$ unless $\\mathbf{u}\\times\\mathbf{v}=\\mathbf{0}$. D is true: $\\mathbf{u}\\times\\mathbf{v}$ is orthogonal to both $\\mathbf{u}$ and $\\mathbf{v}$, so its dot product with $\\mathbf{v}$ is $0$. The correct choices are A, B, D."
+  },
+  {
+    "id": "267-10.4-5",
+    "section": "§10.4. The Cross Product",
+    "type": "multiple-choice",
+    "text": "Find the distance from the point $P(2,3,4)$ to the line through $A(1,1,1)$ and $B(3,1,2)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\sqrt{5}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\sqrt{14}$"
+      },
+      {
+        "label": "C",
+        "text": "$3$"
+      },
+      {
+        "label": "D",
+        "text": "$3\\sqrt{5}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $\\overrightarrow{AB}=\\langle 2,0,1\\rangle$ and $\\overrightarrow{AP}=\\langle 1,2,3\\rangle$. The distance from $P$ to the line is $$d=\\frac{|\\overrightarrow{AB}\\times\\overrightarrow{AP}|}{|\\overrightarrow{AB}|}.$$ Compute $$\\overrightarrow{AB}\\times\\overrightarrow{AP}=\\langle (0)(3)-(1)(2),\\;(1)(1)-(2)(3),\\;(2)(2)-(0)(1)\\rangle=\\langle -2,-5,4\\rangle,$$ with magnitude $\\sqrt{4+25+16}=\\sqrt{45}=3\\sqrt{5}$. Also $|\\overrightarrow{AB}|=\\sqrt{5}$. So $d=\\dfrac{3\\sqrt{5}}{\\sqrt{5}}=3$, choice C. Choice D forgets to divide by $|\\overrightarrow{AB}|$. Choice B is just $|\\overrightarrow{AP}|=\\sqrt{14}$. Choice A is the length of the projection of $\\overrightarrow{AP}$ onto $\\overrightarrow{AB}$, $\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{AP}}{|\\overrightarrow{AB}|}=\\frac{5}{\\sqrt{5}}$, which uses the dot product instead of the cross product."
+  },
+  {
+    "id": "267-10.4-6",
+    "section": "§10.4. The Cross Product",
+    "type": "multiple-choice",
+    "text": "A parallelepiped has one vertex at $A(1,1,0)$ and its three adjacent vertices at $B(3,1,1)$, $C(2,4,1)$, and $D(1,2,5)$. What is its volume?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{29}{6}$"
+      },
+      {
+        "label": "B",
+        "text": "$27$"
+      },
+      {
+        "label": "C",
+        "text": "$29$"
+      },
+      {
+        "label": "D",
+        "text": "$28$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The edge vectors from $A$ are $\\overrightarrow{AB}=\\langle 2,0,1\\rangle$, $\\overrightarrow{AC}=\\langle 1,3,1\\rangle$, and $\\overrightarrow{AD}=\\langle 0,1,5\\rangle$. The volume is $|\\overrightarrow{AB}\\cdot(\\overrightarrow{AC}\\times\\overrightarrow{AD})|$.\n$$\\overrightarrow{AC}\\times\\overrightarrow{AD}=\\langle 3\\cdot5-1\\cdot1,\\;-(1\\cdot5-1\\cdot0),\\;1\\cdot1-3\\cdot0\\rangle=\\langle 14,-5,1\\rangle$$\n$$\\overrightarrow{AB}\\cdot\\langle 14,-5,1\\rangle=28+0+1=29$$\nThe volume is $29$. Choice A is the volume of the corresponding pyramid, which wrongly divides by 6. Choice B comes from a sign error on the last term ($28-1$). Choice D comes from dropping the last term."
+  },
+  {
+    "id": "267-10.4-7",
+    "section": "§10.4. The Cross Product",
+    "type": "free-response",
+    "text": "A mechanic pulls on a wrench with a force of magnitude $50$ N. The wrench is $0.4$ m long, and the force makes an angle of $60^\\circ$ with the wrench handle. Find the magnitude of the torque about the bolt, in N$\\cdot$m.",
+    "answer": "10\\sqrt{3}",
+    "solution": "The torque magnitude is $|\\boldsymbol{\\tau}|=|\\mathbf{r}||\\mathbf{F}|\\sin\\theta$.\n$$|\\boldsymbol{\\tau}|=(0.4)(50)\\sin 60^\\circ=20\\cdot\\frac{\\sqrt{3}}{2}=10\\sqrt{3}$$\n$$\\boxed{10\\sqrt{3}}$$"
+  },
+  {
+    "id": "267-10.4-8",
+    "section": "§10.4. The Cross Product",
+    "type": "free-response",
+    "text": "Let $\\mathbf{u}=3\\mathbf{i}-2\\mathbf{j}+\\mathbf{k}$ and $\\mathbf{v}=\\mathbf{i}+2\\mathbf{j}-4\\mathbf{k}$. Compute $\\mathbf{v}\\times\\mathbf{u}$ and enter its $\\mathbf{i}$, $\\mathbf{j}$, and $\\mathbf{k}$ components in the blanks.",
+    "solution": "With $\\mathbf{v}=\\langle 1,2,-4\\rangle$ and $\\mathbf{u}=\\langle 3,-2,1\\rangle$:\n$$\\mathbf{v}\\times\\mathbf{u}=\\begin{vmatrix}\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\1&2&-4\\\\3&-2&1\\end{vmatrix}$$\n$$=\\big(2\\cdot1-(-4)(-2)\\big)\\mathbf{i}-\\big(1\\cdot1-(-4)(3)\\big)\\mathbf{j}+\\big(1\\cdot(-2)-2\\cdot3\\big)\\mathbf{k}$$\n$$=-6\\mathbf{i}-13\\mathbf{j}-8\\mathbf{k}$$\nCheck: this is the negative of $\\mathbf{u}\\times\\mathbf{v}=\\langle 6,13,8\\rangle$, as anticommutativity requires. The components are i: $-6$, j: $-13$, k: $-8$.",
+    "answer": [
+      {
+        "label": "i-component:",
+        "value": "-6"
+      },
+      {
+        "label": "j-component:",
+        "value": "-13"
+      },
+      {
+        "label": "k-component:",
+        "value": "-8"
+      }
+    ]
+  },
+  {
+    "id": "267-10.4-9",
+    "section": "§10.4. The Cross Product",
+    "type": "select-all",
+    "text": "Which of the following sets of three vectors are coplanar (when drawn from a common point)? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\langle 1,2,3\\rangle,\\ \\langle 2,1,0\\rangle,\\ \\langle 4,5,6\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\langle 1,0,0\\rangle,\\ \\langle 0,1,0\\rangle,\\ \\langle 1,1,1\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\langle 2,1,-1\\rangle,\\ \\langle 1,3,2\\rangle,\\ \\langle 0,1,4\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\langle 1,1,0\\rangle,\\ \\langle 0,1,1\\rangle,\\ \\langle 1,0,-1\\rangle$"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "solution": "Three vectors are coplanar exactly when their scalar triple product is $0$.\nA: $\\langle 2,1,0\\rangle\\times\\langle 4,5,6\\rangle=\\langle 6,-12,6\\rangle$, and $\\langle 1,2,3\\rangle\\cdot\\langle 6,-12,6\\rangle=6-24+18=0$, so coplanar.\nB: $\\langle 1,0,0\\rangle\\cdot(\\langle 0,1,0\\rangle\\times\\langle 1,1,1\\rangle)=\\langle 1,0,0\\rangle\\cdot\\langle 1,0,-1\\rangle=1\\neq 0$, so not coplanar.\nC: $\\langle 1,3,2\\rangle\\times\\langle 0,1,4\\rangle=\\langle 10,-4,1\\rangle$, and $\\langle 2,1,-1\\rangle\\cdot\\langle 10,-4,1\\rangle=20-4-1=15\\neq 0$, so not coplanar.\nD: $\\langle 0,1,1\\rangle\\times\\langle 1,0,-1\\rangle=\\langle -1,1,-1\\rangle$, and $\\langle 1,1,0\\rangle\\cdot\\langle -1,1,-1\\rangle=-1+1+0=0$, so coplanar.\nThe coplanar sets are A and D."
+  },
+  {
+    "id": "267-10.4-10",
+    "section": "§10.4. The Cross Product",
+    "type": "multiple-choice",
+    "text": "In the $xy$-plane, with the positive $z$-axis pointing out of the page toward the viewer, let $\\mathbf{a}=-3\\mathbf{j}$ and $\\mathbf{b}=2\\mathbf{i}$. Which statement describes $\\mathbf{a}\\times\\mathbf{b}$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Magnitude $6$, pointing into the page"
+      },
+      {
+        "label": "B",
+        "text": "Magnitude $0$, since the vectors are perpendicular axis vectors"
+      },
+      {
+        "label": "C",
+        "text": "Magnitude $6$, pointing in the positive $y$ direction"
+      },
+      {
+        "label": "D",
+        "text": "Magnitude $6$, pointing out of the page"
+      }
+    ],
+    "answer": "D",
+    "solution": "Use $\\mathbf{j}\\times\\mathbf{i}=-\\mathbf{k}$.\n$$\\mathbf{a}\\times\\mathbf{b}=(-3\\mathbf{j})\\times(2\\mathbf{i})=-6(\\mathbf{j}\\times\\mathbf{i})=-6(-\\mathbf{k})=6\\mathbf{k}$$\nThe magnitude is $6$, and the direction is $+z$, which is out of the page. By the right-hand rule, curling the fingers from $-\\mathbf{j}$ toward $\\mathbf{i}$ points the thumb toward the viewer. Choice A comes from using $\\mathbf{j}\\times\\mathbf{i}=\\mathbf{k}$. Choice B confuses perpendicular with parallel, since a cross product vanishes only for parallel vectors. Choice C puts the result in the plane of the vectors, but a cross product is perpendicular to both."
+  },
+  {
+    "id": "267-10.4-11",
+    "section": "§10.4. The Cross Product",
+    "type": "multiple-choice",
+    "text": "Suppose $\\mathbf{u}\\times\\mathbf{v}=\\langle 1,2,-2\\rangle$. Which of the following is $(\\mathbf{u}+\\mathbf{v})\\times(\\mathbf{u}-\\mathbf{v})$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\langle 2,4,-4\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\langle 0,0,0\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\langle -2,-4,4\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\langle 1,2,-2\\rangle$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Expand using distributivity: $$(\\mathbf{u}+\\mathbf{v})\\times(\\mathbf{u}-\\mathbf{v})=\\mathbf{u}\\times\\mathbf{u}-\\mathbf{u}\\times\\mathbf{v}+\\mathbf{v}\\times\\mathbf{u}-\\mathbf{v}\\times\\mathbf{v}.$$ Since $\\mathbf{u}\\times\\mathbf{u}=\\mathbf{v}\\times\\mathbf{v}=\\mathbf{0}$ and $\\mathbf{v}\\times\\mathbf{u}=-\\mathbf{u}\\times\\mathbf{v}$, this equals $-2(\\mathbf{u}\\times\\mathbf{v})=-2\\langle 1,2,-2\\rangle=\\langle -2,-4,4\\rangle$. The answer is C. Choice A comes from a sign error on the overall factor, and choice B comes from wrongly treating $\\mathbf{v}\\times\\mathbf{u}$ as equal to $\\mathbf{u}\\times\\mathbf{v}$, so the two middle terms cancel. Choice D forgets the factor of $-2$."
+  },
+  {
+    "id": "267-10.4-12",
+    "section": "§10.4. The Cross Product",
+    "type": "multiple-choice",
+    "text": "A parallelogram in space has vertices $A(1,2,0)$, $B(3,3,-1)$, and $D(2,0,2)$, with $\\overrightarrow{AB}$ and $\\overrightarrow{AD}$ as adjacent edges. What is its area?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$5$"
+      },
+      {
+        "label": "B",
+        "text": "$10$"
+      },
+      {
+        "label": "C",
+        "text": "$3\\sqrt{6}$"
+      },
+      {
+        "label": "D",
+        "text": "$5\\sqrt{2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The edge vectors are $\\overrightarrow{AB}=\\langle 2,1,-1\\rangle$ and $\\overrightarrow{AD}=\\langle 1,-2,2\\rangle$. Then $$\\overrightarrow{AB}\\times\\overrightarrow{AD}=\\begin{vmatrix}\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\2&1&-1\\\\1&-2&2\\end{vmatrix}=(2-2)\\mathbf{i}-(4+1)\\mathbf{j}+(-4-1)\\mathbf{k}=\\langle 0,-5,-5\\rangle.$$ The area is the magnitude: $\\sqrt{0+25+25}=5\\sqrt{2}$. The answer is D. Choice A drops one component, choice B adds the component magnitudes instead of taking the norm, and choice C is $|\\overrightarrow{AB}||\\overrightarrow{AD}|=\\sqrt{6}\\cdot 3$, which forgets the factor $\\sin\\theta$."
+  },
+  {
+    "id": "267-10.4-13",
+    "section": "§10.4. The Cross Product",
+    "type": "free-response",
+    "text": "A force $\\mathbf{F}=\\langle 0,4,2\\rangle$ N is applied at a point with position vector $\\mathbf{r}=\\langle 3,0,1\\rangle$ m relative to a pivot. Compute the torque vector $\\boldsymbol{\\tau}=\\mathbf{r}\\times\\mathbf{F}$ and enter its $x$-, $y$-, and $z$-components in the blanks.",
+    "solution": "$$\\mathbf{r}\\times\\mathbf{F}=\\begin{vmatrix}\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\3&0&1\\\\0&4&2\\end{vmatrix}=(0\\cdot 2-1\\cdot 4)\\mathbf{i}-(3\\cdot 2-1\\cdot 0)\\mathbf{j}+(3\\cdot 4-0\\cdot 0)\\mathbf{k}.$$ So $\\boldsymbol{\\tau}=\\langle -4,-6,12\\rangle$. The x-component is $-4$, the y-component is $-6$, and the z-component is $12$.",
+    "answer": [
+      {
+        "label": "x:",
+        "value": "-4"
+      },
+      {
+        "label": "y:",
+        "value": "-6"
+      },
+      {
+        "label": "z:",
+        "value": "12"
+      }
+    ]
+  },
+  {
+    "id": "267-10.4-14",
+    "section": "§10.4. The Cross Product",
+    "type": "select-all",
+    "text": "Let $\\mathbf{u}=\\langle 1,-2,3\\rangle$ and $\\mathbf{v}=\\langle -2,4,-6\\rangle$. Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$|\\mathbf{u}\\times\\mathbf{v}|=|\\mathbf{u}||\\mathbf{v}|$"
+      },
+      {
+        "label": "B",
+        "text": "$\\mathbf{u}\\times\\mathbf{v}=\\mathbf{0}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\mathbf{u}\\times\\mathbf{v}=\\mathbf{v}\\times\\mathbf{u}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\mathbf{u}\\cdot\\mathbf{v}=0$"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "solution": "Note that $\\mathbf{v}=-2\\mathbf{u}$, so the vectors are parallel (opposite directions) and $\\theta=180^\\circ$. Then $\\mathbf{u}\\times\\mathbf{v}=-2(\\mathbf{u}\\times\\mathbf{u})=\\mathbf{0}$, so B is true. Because $\\mathbf{u}\\times\\mathbf{v}=\\mathbf{0}$, we also have $\\mathbf{v}\\times\\mathbf{u}=-\\mathbf{0}=\\mathbf{0}$, so C is true. Statement A is false because $|\\mathbf{u}\\times\\mathbf{v}|=|\\mathbf{u}||\\mathbf{v}|\\sin 180^\\circ=0$, while $|\\mathbf{u}||\\mathbf{v}|\\neq 0$. Statement D is false because $\\mathbf{u}\\cdot\\mathbf{v}=-2-8-18=-28\\neq 0$. The correct choices are B and C."
+  },
+  {
+    "id": "267-10.4-15",
+    "section": "§10.4. The Cross Product",
+    "type": "free-response",
+    "text": "The points $A(1,0,1)$, $B(2,1,3)$, $C(0,2,1)$, and $D(3,2,c)$ all lie in a single plane. Find the value of $c$.",
+    "answer": "5",
+    "solution": "The four points are coplanar exactly when the scalar triple product of $\\overrightarrow{AB}$, $\\overrightarrow{AC}$, $\\overrightarrow{AD}$ is zero. We have $\\overrightarrow{AB}=\\langle 1,1,2\\rangle$, $\\overrightarrow{AC}=\\langle -1,2,0\\rangle$, and $\\overrightarrow{AD}=\\langle 2,2,c-1\\rangle$. Compute $$\\overrightarrow{AC}\\times\\overrightarrow{AD}=\\begin{vmatrix}\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\-1&2&0\\\\2&2&c-1\\end{vmatrix}=\\langle 2(c-1),\\;(c-1),\\;-2-4\\rangle=\\langle 2(c-1),\\,c-1,\\,-6\\rangle.$$ Then $$\\overrightarrow{AB}\\cdot(\\overrightarrow{AC}\\times\\overrightarrow{AD})=2(c-1)+(c-1)-12=3(c-1)-12.$$ Setting this equal to $0$ gives $c-1=4$, so $\\boxed{5}$."
+  }
+]

@@ -43,6 +43,42 @@ export const sections: SectionSpec[] = [
 - Vector relationships in a rectangular box described in words (which vector sums and differences are equal)
 For angles, ask for an exact expression such as \\arctan(3/2) rather than a decimal. When a vector is the answer, use multi-part with one blank per component.`,
     },
+    {
+        course: '267',
+        id: '10.3',
+        label: '§10.3. The Dot Product',
+        topics: `- Computing dot products and magnitudes from components or i, j, k notation
+- Dot product from two magnitudes and the angle between the vectors
+- Angle between two vectors
+- Using the sign of the dot product to classify the angle as acute, obtuse, or right
+- Deciding whether two vectors are parallel, orthogonal, or neither
+- Finding an unknown parameter that makes two vectors orthogonal
+- Finding a vector orthogonal to two given vectors using dot product equations
+- Scalar projection and vector projection
+- Splitting a vector into components parallel and perpendicular to another vector
+- Expanding expressions with dot products using algebraic properties and given magnitudes
+- Combining dot products with scalar multiplication in one expression
+- Work done by a constant force: along a displacement between two points, or at an angle to the direction of motion
+- Angles in 3D shapes found with dot products
+- Comparing several vectors: which pairs are orthogonal, parallel, at an acute angle, or at an obtuse angle
+- Sign of a dot product from a description of directions, without components
+For angles, ask for an exact expression such as \\arccos(\\frac{1}{3}) rather than a decimal. When a vector is the answer, use multi-part with one blank per component.`,
+    },
+    {
+        course: '267',
+        id: '10.4',
+        label: '§10.4. The Cross Product',
+        topics: `- Computing cross products from components or i, j, k notation
+- Direction of a cross product by the right-hand rule (up/down, into/out of the page) and its magnitude from |u||v|sin(theta)
+- Cross products of parallel or opposite vectors, and of vectors described geometrically
+- Unit vectors orthogonal to two given vectors
+- Area of a parallelogram or triangle from vertices or edge vectors
+- Distance from a point to a line through two points
+- Scalar triple product: volume of a parallelepiped from four points, and testing whether vectors are coplanar
+- Torque from a force and a position vector
+- Algebraic properties of the cross product (anticommutativity, distributivity, a x a = 0)
+When a vector is the answer, use multi-part with one blank per component.`,
+    },
 ]
 
 export function findSection(course: string, id: string): SectionSpec | undefined {

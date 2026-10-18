@@ -74,20 +74,73 @@ If the natural answer is an equation (a sphere, a plane), make it multiple-choic
 
 Every solution is a complete step-by-step worked solution in LaTeX. Free-response solutions must end with the final answer inside \\boxed{...}, and the boxed content must equal "answer". Multi-part solutions end by stating every part's value.
 
-Aim for roughly 40% multiple-choice, 25% free-response, 20% multi-part, and 15% select-all. Vary which letter is correct in multiple-choice questions, and vary which set of letters is correct in select-all questions (not always the first two). Vary the numbers, setups, contexts, and difficulty; include a few applied problems where the topic supports them.`
+The user message includes a question plan. Follow it in order: each question must have the planned type, and in multiple-choice and select-all questions the correct answers must be exactly the planned letters. Arrange the choices to fit. Vary the numbers, setups, contexts, and difficulty; include a few applied problems where the topic supports them.`
 
 const QUESTION_TYPES = ['multiple-choice', 'select-all', 'free-response', 'multi-part'] as const
 type GeneratedType = (typeof QUESTION_TYPES)[number]
 
-function generatorPrompt(section: SectionSpec, count: number, existingTexts: string[], onlyType?: GeneratedType): string {
+const TYPE_MIX: [GeneratedType, number][] = [
+    ['multiple-choice', 40],
+    ['free-response', 25],
+    ['multi-part', 20],
+    ['select-all', 15],
+]
+const LETTERS = ['A', 'B', 'C', 'D']
+
+interface PlannedQuestion {
+    type: GeneratedType
+    correct?: string[]
+}
+
+function pickWeighted<T>(options: [T, number][]): T {
+    let r = Math.random() * options.reduce((sum, [, w]) => sum + w, 0)
+    for (const [value, weight] of options) {
+        r -= weight
+        if (r < 0) return value
+    }
+    return options[options.length - 1][0]
+}
+
+function shuffled<T>(items: T[]): T[] {
+    const copy = [...items]
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1))
+            ;[copy[i], copy[j]] = [copy[j], copy[i]]
+    }
+    return copy
+}
+
+function planQuestions(count: number, onlyType?: GeneratedType): PlannedQuestion[] {
+    return Array.from({ length: count }, () => {
+        const type = onlyType ?? pickWeighted(TYPE_MIX)
+        if (type === 'multiple-choice') {
+            return { type, correct: [shuffled(LETTERS)[0]] }
+        }
+        if (type === 'select-all') {
+            const howMany = pickWeighted([[1, 25], [2, 50], [3, 25]])
+            return { type, correct: shuffled(LETTERS).slice(0, howMany).sort() }
+        }
+        return { type }
+    })
+}
+
+function describePlan(plan: PlannedQuestion[]): string {
+    return plan.map((p, i) => {
+        if (p.type === 'multiple-choice') return `${i + 1}. multiple-choice, correct answer ${p.correct![0]}`
+        if (p.type === 'select-all') return `${i + 1}. select-all, correct answers ${p.correct!.join(', ')}`
+        return `${i + 1}. ${p.type}`
+    }).join('\n')
+}
+
+function generatorPrompt(section: SectionSpec, plan: PlannedQuestion[], existingTexts: string[]): string {
     const avoid = existingTexts.length > 0
         ? `\n\nThese questions already exist for this section. Do not repeat their setups:\n${existingTexts.map(t => `- ${t}`).join('\n')}`
         : ''
-    const typeRule = onlyType
-        ? ` Every question must be of type "${onlyType}"; ignore the usual mix of types.`
-        : ''
 
-    return `Write ${count} questions for ${section.label}.${typeRule}
+    return `Write ${plan.length} questions for ${section.label}.
+
+Question plan:
+${describePlan(plan)}
 
 Topics for this section:
 ${section.topics}${avoid}`
@@ -272,10 +325,11 @@ async function main() {
     }
 
     const typeNote = onlyType ? ` ${onlyType}` : ''
+    const plan = planQuestions(count, onlyType)
     console.log(`Generating ${count}${typeNote} questions for ${section.label} (generator: ${GENERATOR_CALL.model}, verifier: ${VERIFIER_CALL.model})...`)
     const batch = await askStructured(
         GENERATOR_SYSTEM,
-        generatorPrompt(section, count, existing.map(q => q.text), onlyType),
+        generatorPrompt(section, plan, existing.map(q => q.text)),
         GeneratedBatch,
         GENERATOR_CALL,
     )
@@ -284,13 +338,21 @@ async function main() {
     const accepted: Question[] = []
     const rejected: (Question & { reasons: string[] })[] = []
 
-    await Promise.all(batch.questions.map(async (generated) => {
+    await Promise.all(batch.questions.map(async (generated, i) => {
         const question = toQuestion(generated, newId(), section.label)
         const kind = generated.type
 
         const reasons = validateQuestion(question)
         if (onlyType && generated.type !== onlyType) {
             reasons.push(`asked for ${onlyType}, got ${generated.type}`)
+        }
+
+        const planned = plan[i]?.correct
+        const actual = generated.type === 'multiple-choice' ? [generated.answer]
+            : generated.type === 'select-all' ? [...generated.answers].sort()
+                : undefined
+        if (planned && actual && planned.join() !== actual.join()) {
+            console.log(`  note: ${question.id} put the answer at ${actual.join(', ')} instead of the planned ${planned.join(', ')}`)
         }
         if (reasons.length === 0) {
             const disagreement = await verifyWithRetry(generated)
