@@ -16,6 +16,7 @@ import { checkSingle } from '@/lib/checkAnswer'
 import { findSection, type SectionSpec } from './generate/sections'
 
 const MAX_TOKENS = 16000
+const GENERATION_BATCH_SIZE = 5
 
 const client = new Anthropic()
 
@@ -180,25 +181,34 @@ const GENERATOR_CALL: CallSettings = { model: 'claude-sonnet-5-5', effort: 'high
 const VERIFIER_CALL: CallSettings = { model: 'claude-opus-5-5', effort: 'medium', timeoutMs: 3 * 60_000, name: 'verifier' }
 
 async function askStructured<T extends z.ZodType>(system: string, prompt: string, schema: T, settings: CallSettings): Promise<z.infer<T>> {
-    const response = await client.beta.messages.parse({
-        model: settings.model,
-        max_tokens: MAX_TOKENS,
-        betas: ['server-side-fallback-2026-07-01'],
-        fallbacks: 'default',
-        output_config: {
-            effort: settings.effort,
-            format: betaZodOutputFormat(schema),
-        },
-        system,
-        messages: [{ role: 'user', content: prompt }],
-    }, { timeout: settings.timeoutMs })
+    const cutOffMessage = `${settings.name} hit max_tokens (${MAX_TOKENS}) before finishing`
+
+    let response
+    try {
+        response = await client.beta.messages.parse({
+            model: settings.model,
+            max_tokens: MAX_TOKENS,
+            betas: ['server-side-fallback-2026-07-01'],
+            fallbacks: 'default',
+            output_config: {
+                effort: settings.effort,
+                format: betaZodOutputFormat(schema),
+            },
+            system,
+            messages: [{ role: 'user', content: prompt }],
+        }, { timeout: settings.timeoutMs })
+    } catch (e) {
+        if (e instanceof Error && e.message.includes('Failed to parse structured output')) {
+            throw new Error(cutOffMessage)
+        }
+        throw e
+    }
 
     if (response.stop_reason === 'refusal') {
         throw new Error(`${settings.name} declined: ${response.stop_details?.explanation ?? 'no explanation'}`)
     }
     if (response.stop_reason === 'max_tokens') {
-        const hint = settings === GENERATOR_CALL ? '; try a smaller --count' : ''
-        throw new Error(`${settings.name} hit max_tokens (${MAX_TOKENS})${hint}`)
+        throw new Error(cutOffMessage)
     }
     if (!response.parsed_output) {
         throw new Error('response did not match the schema')
@@ -327,18 +337,33 @@ async function main() {
     const typeNote = onlyType ? ` ${onlyType}` : ''
     const plan = planQuestions(count, onlyType)
     console.log(`Generating ${count}${typeNote} questions for ${section.label} (generator: ${GENERATOR_CALL.model}, verifier: ${VERIFIER_CALL.model})...`)
-    const batch = await askStructured(
-        GENERATOR_SYSTEM,
-        generatorPrompt(section, plan, existing.map(q => q.text)),
-        GeneratedBatch,
-        GENERATOR_CALL,
-    )
-    console.log(`  got ${batch.questions.length}, verifying...`)
+
+    const generatedItems: { generated: Generated, planned: PlannedQuestion }[] = []
+    const batchCount = Math.ceil(plan.length / GENERATION_BATCH_SIZE)
+    for (let b = 0; b < batchCount; b++) {
+        const chunk = plan.slice(b * GENERATION_BATCH_SIZE, (b + 1) * GENERATION_BATCH_SIZE)
+        if (batchCount > 1) console.log(`  batch ${b + 1}/${batchCount} (${chunk.length} questions)...`)
+        try {
+            const batch = await askStructured(
+                GENERATOR_SYSTEM,
+                generatorPrompt(section, chunk, [...existing.map(q => q.text), ...generatedItems.map(g => g.generated.text)]),
+                GeneratedBatch,
+                GENERATOR_CALL,
+            )
+            batch.questions.forEach((generated, j) => generatedItems.push({ generated, planned: chunk[j] }))
+        } catch (e) {
+            console.log(`  batch ${b + 1} failed: ${(e as Error).message}`)
+        }
+    }
+    if (generatedItems.length === 0) {
+        throw new Error('every generation batch failed')
+    }
+    console.log(`  got ${generatedItems.length}, verifying...`)
 
     const accepted: Question[] = []
     const rejected: (Question & { reasons: string[] })[] = []
 
-    await Promise.all(batch.questions.map(async (generated, i) => {
+    await Promise.all(generatedItems.map(async ({ generated, planned: plannedQuestion }) => {
         const question = toQuestion(generated, newId(), section.label)
         const kind = generated.type
 
@@ -347,7 +372,7 @@ async function main() {
             reasons.push(`asked for ${onlyType}, got ${generated.type}`)
         }
 
-        const planned = plan[i]?.correct
+        const planned = plannedQuestion?.correct
         const actual = generated.type === 'multiple-choice' ? [generated.answer]
             : generated.type === 'select-all' ? [...generated.answers].sort()
                 : undefined
@@ -392,5 +417,5 @@ async function main() {
 
 main().catch((e) => {
     console.error(e)
-    process.exit(1)
+    process.exitCode = 1
 })

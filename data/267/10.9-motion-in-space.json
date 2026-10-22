@@ -1,0 +1,285 @@
+[
+  {
+    "id": "267-10.9-1",
+    "section": "§10.9. Motion in Space",
+    "type": "free-response",
+    "text": "A particle moves along the curve $\\mathbf{r}(t)=\\langle 2t,\\ t^2,\\ \\tfrac{1}{3}t^3\\rangle$ for $t\\ge 0$, with distance in meters and time in seconds. Find the speed of the particle, in meters per second, at $t=3$.",
+    "answer": "11",
+    "solution": "Differentiate the position function to get the velocity: $$\\mathbf{v}(t)=\\mathbf{r}'(t)=\\langle 2,\\ 2t,\\ t^2\\rangle.$$ The speed is the magnitude of the velocity: $$|\\mathbf{v}(t)|=\\sqrt{4+4t^2+t^4}=\\sqrt{(t^2+2)^2}=t^2+2,$$ since $t^2+2>0$. At $t=3$, $$|\\mathbf{v}(3)|=3^2+2=11.$$ $$\\boxed{11}$$"
+  },
+  {
+    "id": "267-10.9-2",
+    "section": "§10.9. Motion in Space",
+    "type": "multiple-choice",
+    "text": "A golf ball is hit from level ground at an angle of $45^\\circ$ above the horizontal and lands $98$ m away. Ignoring air resistance and using $g=9.8\\ \\text{m/s}^2$, what is the maximum height the ball reaches?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$49$ m"
+      },
+      {
+        "label": "B",
+        "text": "$24.5$ m"
+      },
+      {
+        "label": "C",
+        "text": "$12.25$ m"
+      },
+      {
+        "label": "D",
+        "text": "$98$ m"
+      }
+    ],
+    "answer": "B",
+    "solution": "For launch speed $v_0$ and angle $\\alpha$ from level ground, the range is $R=\\dfrac{v_0^2\\sin 2\\alpha}{g}$. With $\\alpha=45^\\circ$, $\\sin 90^\\circ=1$, so $$v_0^2=Rg=98(9.8)=960.4.$$ The maximum height uses only the vertical part of the launch velocity, $v_0\\sin 45^\\circ$: $$h=\\frac{(v_0\\sin 45^\\circ)^2}{2g}=\\frac{v_0^2\\cdot\\frac12}{2g}=\\frac{v_0^2}{4g}=\\frac{960.4}{39.2}=24.5\\text{ m}.$$ At $45^\\circ$ the maximum height is always one quarter of the range: $\\frac{98}{4}=24.5$. Choice A uses the full speed $v_0$ instead of its vertical component, giving $\\frac{v_0^2}{2g}=49$. Choice C squares the factor $\\frac12$ twice. Choice D confuses the maximum height with the range. The answer is B."
+  },
+  {
+    "id": "267-10.9-3",
+    "section": "§10.9. Motion in Space",
+    "type": "multiple-choice",
+    "text": "A particle has position $\\mathbf{r}(t)=\\langle t,\\ t^2,\\ t^3\\rangle$. What is the tangential component of acceleration, $a_T$, at $t=1$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$22$"
+      },
+      {
+        "label": "B",
+        "text": "$2\\sqrt{10}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{11\\sqrt{14}}{7}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{11}{7}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Compute the velocity and acceleration: $$\\mathbf{v}(t)=\\langle 1,\\ 2t,\\ 3t^2\\rangle,\\qquad \\mathbf{a}(t)=\\langle 0,\\ 2,\\ 6t\\rangle.$$ At $t=1$, $\\mathbf{v}=\\langle 1,2,3\\rangle$ and $\\mathbf{a}=\\langle 0,2,6\\rangle$. Then $\\mathbf{v}\\cdot\\mathbf{a}=0+4+18=22$ and $|\\mathbf{v}|=\\sqrt{14}$. The tangential component is $$a_T=\\frac{\\mathbf{v}\\cdot\\mathbf{a}}{|\\mathbf{v}|}=\\frac{22}{\\sqrt{14}}=\\frac{11\\sqrt{14}}{7}.$$ Choice A forgets to divide by $|\\mathbf{v}|$. Choice B is $|\\mathbf{a}|$, the full magnitude of the acceleration. Choice D divides by $|\\mathbf{v}|^2$ instead of $|\\mathbf{v}|$."
+  },
+  {
+    "id": "267-10.9-4",
+    "section": "§10.9. Motion in Space",
+    "type": "free-response",
+    "text": "A $3$ kg object moves with position $\\mathbf{r}(t)=\\langle t^3,\\ t^2,\\ 2t\\rangle$, where $t$ is in seconds and distance is in meters. Find the magnitude of the net force acting on the object at $t=1$, in newtons.",
+    "answer": "6\\sqrt{10}",
+    "solution": "By Newton's second law, $\\mathbf{F}=m\\mathbf{a}$. First find the acceleration: $$\\mathbf{v}(t)=\\langle 3t^2,\\ 2t,\\ 2\\rangle,\\qquad \\mathbf{a}(t)=\\langle 6t,\\ 2,\\ 0\\rangle.$$ At $t=1$, $\\mathbf{a}=\\langle 6,2,0\\rangle$, so $$\\mathbf{F}(1)=3\\langle 6,2,0\\rangle=\\langle 18,\\ 6,\\ 0\\rangle.$$ Its magnitude is $$|\\mathbf{F}(1)|=\\sqrt{18^2+6^2}=\\sqrt{360}=6\\sqrt{10}.$$ $$\\boxed{6\\sqrt{10}}$$"
+  },
+  {
+    "id": "267-10.9-5",
+    "section": "§10.9. Motion in Space",
+    "type": "multiple-choice",
+    "text": "A particle moves in uniform circular motion with position $\\mathbf{r}(t)=\\langle 4\\cos 3t,\\ 4\\sin 3t\\rangle$, with distance in meters and $t$ in seconds. What is the magnitude of its acceleration?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$36$ m/s$^2$"
+      },
+      {
+        "label": "B",
+        "text": "$12$ m/s$^2$"
+      },
+      {
+        "label": "C",
+        "text": "$48$ m/s$^2$"
+      },
+      {
+        "label": "D",
+        "text": "$144$ m/s$^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Differentiate twice: $$\\mathbf{v}(t)=\\langle -12\\sin 3t,\\ 12\\cos 3t\\rangle,\\qquad \\mathbf{a}(t)=\\langle -36\\cos 3t,\\ -36\\sin 3t\\rangle=-9\\,\\mathbf{r}(t).$$ Hence $$|\\mathbf{a}|=36\\sqrt{\\cos^2 3t+\\sin^2 3t}=36.$$ This agrees with $v^2/R=12^2/4=36$ and with $\\omega^2R=9\\cdot 4=36$. Choice B is the speed $v=\\omega R$. Choice C comes from $\\omega R^2$. Choice D comes from $\\omega^2R^2=v^2$, which forgets to divide by $R$."
+  },
+  {
+    "id": "267-10.9-6",
+    "section": "§10.9. Motion in Space",
+    "type": "free-response",
+    "text": "A particle moves in space with position $\\mathbf{r}(t)=\\langle t^2,\\ t^2-4t,\\ 2t\\rangle$ for $t\\ge 0$, with distance in meters and time in seconds. Find the minimum speed of the particle, in meters per second.",
+    "answer": "2\\sqrt{3}",
+    "solution": "Differentiate to get the velocity: $$\\mathbf{v}(t)=\\langle 2t,\\ 2t-4,\\ 2\\rangle.$$ The speed squared is $$|\\mathbf{v}(t)|^2=4t^2+(2t-4)^2+4=4t^2+4t^2-16t+16+4=8t^2-16t+20.$$ This quadratic is minimized where its derivative $16t-16$ equals $0$, so $t=1$. Since $t=1\\ge 0$ is allowed, the minimum speed squared is $$8-16+20=12.$$ The minimum speed is $\\sqrt{12}=2\\sqrt{3}$ m/s. $$\\boxed{2\\sqrt{3}}$$"
+  },
+  {
+    "id": "267-10.9-7",
+    "section": "§10.9. Motion in Space",
+    "type": "multiple-choice",
+    "text": "A ball is thrown from level ground with initial speed $30$ m/s at an angle of $30^\\circ$ above the horizontal. Ignoring air resistance and using $g=9.8\\ \\text{m/s}^2$, what is the maximum height reached by the ball, to the nearest tenth of a meter?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$34.4$ m"
+      },
+      {
+        "label": "B",
+        "text": "$11.5$ m"
+      },
+      {
+        "label": "C",
+        "text": "$45.9$ m"
+      },
+      {
+        "label": "D",
+        "text": "$23.0$ m"
+      }
+    ],
+    "answer": "B",
+    "solution": "The initial vertical velocity is $v_0\\sin\\theta=30\\sin 30^\\circ=15$ m/s. The vertical velocity is $15-9.8t$, which is zero at the top. The maximum height is $$h=\\frac{(v_0\\sin\\theta)^2}{2g}=\\frac{15^2}{2(9.8)}=\\frac{225}{19.6}\\approx 11.5\\text{ m}.$$ Choice A uses the horizontal component $30\\cos 30^\\circ$ instead of the vertical one. Choice C uses the full speed $30$ instead of the vertical component. Choice D omits the factor of $2$ in the denominator. The correct answer is B."
+  },
+  {
+    "id": "267-10.9-8",
+    "section": "§10.9. Motion in Space",
+    "type": "free-response",
+    "text": "A particle has acceleration $\\mathbf{a}(t)=\\langle 2,\\ 6t,\\ 0\\rangle$ m/s$^2$ and initial velocity $\\mathbf{v}(0)=\\langle 1,\\ -1,\\ 2\\rangle$ m/s. Find the speed of the particle at $t=1$ s, in meters per second.",
+    "answer": "\\sqrt{17}",
+    "solution": "Integrate the acceleration: $$\\mathbf{v}(t)=\\langle 2t+C_1,\\ 3t^2+C_2,\\ C_3\\rangle.$$ The initial condition $\\mathbf{v}(0)=\\langle 1,-1,2\\rangle$ gives $C_1=1$, $C_2=-1$, $C_3=2$, so $$\\mathbf{v}(t)=\\langle 2t+1,\\ 3t^2-1,\\ 2\\rangle.$$ At $t=1$, $\\mathbf{v}(1)=\\langle 3,\\ 2,\\ 2\\rangle$. The speed is $$|\\mathbf{v}(1)|=\\sqrt{9+4+4}=\\sqrt{17}.$$ $$\\boxed{\\sqrt{17}}$$"
+  },
+  {
+    "id": "267-10.9-9",
+    "section": "§10.9. Motion in Space",
+    "type": "free-response",
+    "text": "A particle has acceleration $\\mathbf{a}(t)=\\langle 6t,\\ 4,\\ -2\\rangle$, initial velocity $\\mathbf{v}(0)=\\langle 0,\\ 1,\\ 3\\rangle$, and initial position $\\mathbf{r}(0)=\\langle 1,\\ 0,\\ 0\\rangle$. Find the position function $\\mathbf{r}(t)=\\langle x(t),\\ y(t),\\ z(t)\\rangle$. Enter each component as an expression in $t$.",
+    "solution": "Integrate the acceleration to get velocity: $$\\mathbf{v}(t)=\\langle 3t^2+C_1,\\ 4t+C_2,\\ -2t+C_3\\rangle.$$ Using $\\mathbf{v}(0)=\\langle 0,1,3\\rangle$ gives $C_1=0$, $C_2=1$, $C_3=3$, so $$\\mathbf{v}(t)=\\langle 3t^2,\\ 4t+1,\\ -2t+3\\rangle.$$ Integrate again: $$\\mathbf{r}(t)=\\langle t^3+D_1,\\ 2t^2+t+D_2,\\ -t^2+3t+D_3\\rangle.$$ Using $\\mathbf{r}(0)=\\langle 1,0,0\\rangle$ gives $D_1=1$, $D_2=0$, $D_3=0$. Therefore $x(t)=t^3+1$, $y(t)=2t^2+t$, and $z(t)=-t^2+3t$.",
+    "answer": [
+      {
+        "label": "x(t):",
+        "value": "t^3+1"
+      },
+      {
+        "label": "y(t):",
+        "value": "2t^2+t"
+      },
+      {
+        "label": "z(t):",
+        "value": "-t^2+3t"
+      }
+    ]
+  },
+  {
+    "id": "267-10.9-10",
+    "section": "§10.9. Motion in Space",
+    "type": "multiple-choice",
+    "text": "A $3$ kg rock is whirled on a string in a horizontal circle of radius $2$ m at a constant speed of $4$ m/s. What is the magnitude of the centripetal force that the string exerts on the rock?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$8$ N"
+      },
+      {
+        "label": "B",
+        "text": "$48$ N"
+      },
+      {
+        "label": "C",
+        "text": "$6$ N"
+      },
+      {
+        "label": "D",
+        "text": "$24$ N"
+      }
+    ],
+    "answer": "D",
+    "solution": "For uniform circular motion, the centripetal acceleration has magnitude $a=\\dfrac{v^2}{r}=\\dfrac{16}{2}=8$ m/s$^2$. By Newton's second law, $$F=ma=3(8)=24\\text{ N}.$$ Choice A forgets to multiply by the mass. Choice B uses $mv^2$ and forgets to divide by $r$. Choice C uses $mv/r$ instead of $mv^2/r$. The correct answer is D."
+  },
+  {
+    "id": "267-10.9-11",
+    "section": "§10.9. Motion in Space",
+    "type": "select-all",
+    "text": "A particle moves along a helix with position $\\mathbf{r}(t)=\\langle \\cos t,\\ \\sin t,\\ t\\rangle$ for $t\\ge 0$. Which of the following statements are true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The speed of the particle is increasing for $t>0$."
+      },
+      {
+        "label": "B",
+        "text": "The acceleration vector is always parallel to the velocity vector."
+      },
+      {
+        "label": "C",
+        "text": "The tangential component of acceleration, $a_T$, equals $0$ for all $t$."
+      },
+      {
+        "label": "D",
+        "text": "The magnitude of the acceleration is $\\sqrt{2}$ for all $t$."
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "solution": "Differentiate the position function: $$\\mathbf{v}(t)=\\langle -\\sin t,\\ \\cos t,\\ 1\\rangle,\\qquad \\mathbf{a}(t)=\\langle -\\cos t,\\ -\\sin t,\\ 0\\rangle.$$ The speed is $|\\mathbf{v}(t)|=\\sqrt{\\sin^2 t+\\cos^2 t+1}=\\sqrt{2}$, which is constant, so A is false. The tangential component is $$a_T=\\frac{\\mathbf{v}\\cdot\\mathbf{a}}{|\\mathbf{v}|}=\\frac{\\sin t\\cos t-\\cos t\\sin t+0}{\\sqrt2}=0,$$ so C is true. Because $\\mathbf{v}\\cdot\\mathbf{a}=0$ and $\\mathbf{a}\\neq\\mathbf{0}$, the acceleration is perpendicular to the velocity, not parallel, so B is false. Finally $|\\mathbf{a}(t)|=\\sqrt{\\cos^2 t+\\sin^2 t}=1$, not $\\sqrt2$, so D is false. The only correct choice is C."
+  },
+  {
+    "id": "267-10.9-12",
+    "section": "§10.9. Motion in Space",
+    "type": "free-response",
+    "text": "A $2$ kg object moves so that its position at time $t$ seconds is $\\mathbf{r}(t)=\\langle e^{2t},\\ 3t^2,\\ \\cos 2t\\rangle$ meters. Find the net force $\\mathbf{F}=\\langle F_x,\\ F_y,\\ F_z\\rangle$ acting on the object at $t=0$, in newtons. Enter each component in the blanks.",
+    "solution": "By Newton's second law, $\\mathbf{F}=m\\mathbf{a}$, so first find the acceleration. $$\\mathbf{v}(t)=\\langle 2e^{2t},\\ 6t,\\ -2\\sin 2t\\rangle,\\qquad \\mathbf{a}(t)=\\langle 4e^{2t},\\ 6,\\ -4\\cos 2t\\rangle.$$ At $t=0$: $\\mathbf{a}(0)=\\langle 4,\\ 6,\\ -4\\rangle$. Then $$\\mathbf{F}(0)=2\\langle 4,\\ 6,\\ -4\\rangle=\\langle 8,\\ 12,\\ -8\\rangle.$$ So $F_x=8$, $F_y=12$, $F_z=-8$.",
+    "answer": [
+      {
+        "label": "F_x:",
+        "value": "8"
+      },
+      {
+        "label": "F_y:",
+        "value": "12"
+      },
+      {
+        "label": "F_z:",
+        "value": "-8"
+      }
+    ]
+  },
+  {
+    "id": "267-10.9-13",
+    "section": "§10.9. Motion in Space",
+    "type": "multiple-choice",
+    "text": "A stone is thrown horizontally at $15$ m/s from the edge of a $20$ m high cliff. Ignoring air resistance and using $g=9.8\\ \\text{m/s}^2$, what is the speed of the stone when it hits the ground below, to the nearest tenth of a meter per second?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$15.0$ m/s"
+      },
+      {
+        "label": "B",
+        "text": "$19.8$ m/s"
+      },
+      {
+        "label": "C",
+        "text": "$34.8$ m/s"
+      },
+      {
+        "label": "D",
+        "text": "$24.8$ m/s"
+      }
+    ],
+    "answer": "D",
+    "solution": "Take the origin at the base of the cliff. The horizontal velocity stays constant: $v_x=15$. The vertical motion starts from rest, so the time to fall $20$ m satisfies $20=\\tfrac12(9.8)t^2$, giving $t^2=\\frac{40}{9.8}$. The vertical speed at impact is $|v_y|=gt$, so $$v_y^2=g^2t^2=9.8^2\\cdot\\frac{40}{9.8}=392.$$ The impact speed is $$\\sqrt{v_x^2+v_y^2}=\\sqrt{225+392}=\\sqrt{617}\\approx 24.8\\ \\text{m/s}.$$ Choice A uses only the horizontal speed, B uses only the vertical speed ($\\sqrt{392}\\approx19.8$), and C adds the two components instead of combining them as a magnitude. The correct choice is D."
+  },
+  {
+    "id": "267-10.9-14",
+    "section": "§10.9. Motion in Space",
+    "type": "free-response",
+    "text": "A particle moves in the plane with position $\\mathbf{r}(t)=\\langle 2t,\\ t^2\\rangle$. At $t=2$, find the tangential component of acceleration $a_T$ and the normal component of acceleration $a_N$. Enter exact values in the blanks.",
+    "solution": "Differentiate: $\\mathbf{v}(t)=\\langle 2,\\ 2t\\rangle$ and $\\mathbf{a}(t)=\\langle 0,\\ 2\\rangle$. At $t=2$: $\\mathbf{v}=\\langle 2,\\ 4\\rangle$, $\\mathbf{a}=\\langle 0,\\ 2\\rangle$, and $|\\mathbf{v}|=\\sqrt{4+16}=2\\sqrt5$. Tangential component: $$a_T=\\frac{\\mathbf{v}\\cdot\\mathbf{a}}{|\\mathbf{v}|}=\\frac{0+8}{2\\sqrt5}=\\frac{4}{\\sqrt5}=\\frac{4\\sqrt5}{5}.$$ For the normal component use the cross product in the plane: $|\\mathbf{v}\\times\\mathbf{a}|=|2\\cdot 2-4\\cdot 0|=4$, so $$a_N=\\frac{|\\mathbf{v}\\times\\mathbf{a}|}{|\\mathbf{v}|}=\\frac{4}{2\\sqrt5}=\\frac{2}{\\sqrt5}=\\frac{2\\sqrt5}{5}.$$ Check: $a_T^2+a_N^2=\\frac{16}{5}+\\frac{4}{5}=4=|\\mathbf{a}|^2$. So $a_T=\\frac{4\\sqrt5}{5}$ and $a_N=\\frac{2\\sqrt5}{5}$.",
+    "answer": [
+      {
+        "label": "a_T:",
+        "value": "\\frac{4\\sqrt{5}}{5}"
+      },
+      {
+        "label": "a_N:",
+        "value": "\\frac{2\\sqrt{5}}{5}"
+      }
+    ]
+  },
+  {
+    "id": "267-10.9-15",
+    "section": "§10.9. Motion in Space",
+    "type": "free-response",
+    "text": "A projectile is launched from level ground with initial speed $20$ m/s at an angle of $30^\\circ$ above the horizontal. Ignoring air resistance and using $g=9.8\\ \\text{m/s}^2$, find the total time of flight, in seconds. Give the exact value as a fraction.",
+    "answer": "\\frac{100}{49}",
+    "solution": "The vertical position is $$y(t)=(20\\sin 30^\\circ)t-\\tfrac12(9.8)t^2=10t-4.9t^2.$$ The projectile lands when $y(t)=0$: $$t(10-4.9t)=0.$$ The nonzero solution is $$t=\\frac{10}{4.9}=\\frac{100}{49}\\ \\text{s}.$$ $$\\boxed{\\frac{100}{49}}$$"
+  }
+]

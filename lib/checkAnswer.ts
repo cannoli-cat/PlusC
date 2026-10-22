@@ -69,6 +69,8 @@ function normalizeLatex(s: string): string {
 function asciiMathToLatex(ascii: string): string {
     try {
         return mathjsParse(normalizeAsciiMath(ascii)).toTex()
+            .replace(/\\mathrm\{([a-zA-Z])\}/g, '$1')
+            .replace(/\\mathrm\{ln\}/g, '\\ln')
     } catch {
         return ascii
     }
@@ -87,9 +89,12 @@ export function checkSingle(input: string, expected: string): boolean {
 
         try {
             const userExpr = ce.parse(cleanInput).subs({ c: "C" });
-            const expectedExpr = ce.parse(asciiMathToLatex(cleanExpected)).subs({ c: "C" });
 
-            if (userExpr.isEqual(expectedExpr)) return true;
+            const expectedForms = new Set([asciiMathToLatex(cleanExpected), cleanExpected]);
+            for (const form of expectedForms) {
+                const expectedExpr = ce.parse(form).subs({ c: "C" });
+                if (userExpr.isEqual(expectedExpr)) return true;
+            }
         } catch {
             // ignore
         }

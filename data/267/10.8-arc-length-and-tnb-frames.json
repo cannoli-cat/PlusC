@@ -1,0 +1,261 @@
+[
+  {
+    "id": "267-10.8-1",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "Find the length of the curve $\\mathbf{r}(t)=\\langle t^2,\\,2t,\\,\\ln t\\rangle$ for $1\\le t\\le e$.",
+    "answer": "e^2",
+    "solution": "Differentiate: $\\mathbf{r}'(t)=\\langle 2t,\\,2,\\,1/t\\rangle$. Then $$|\\mathbf{r}'(t)|^2=4t^2+4+\\frac{1}{t^2}=\\left(2t+\\frac1t\\right)^2.$$ Since $t>0$, $|\\mathbf{r}'(t)|=2t+\\frac1t$. The arc length is $$L=\\int_1^e\\left(2t+\\frac1t\\right)dt=\\left[t^2+\\ln t\\right]_1^e=(e^2+1)-(1+0)=e^2.$$ $$\\boxed{e^2}$$"
+  },
+  {
+    "id": "267-10.8-2",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "Find the length of the portion of the curve $\\mathbf{r}(t)=\\left\\langle 2t,\\,t^2,\\,\\tfrac13 t^3\\right\\rangle$ between the points $(0,0,0)$ and $(6,9,9)$.",
+    "answer": "15",
+    "solution": "Find the parameter values. The point $(0,0,0)$ occurs at $t=0$. For $(6,9,9)$: $2t=6$ gives $t=3$, and then $t^2=9$ and $\\tfrac13t^3=9$, so it occurs at $t=3$. Next, $\\mathbf{r}'(t)=\\langle 2,\\,2t,\\,t^2\\rangle$, so $$|\\mathbf{r}'(t)|=\\sqrt{4+4t^2+t^4}=\\sqrt{(t^2+2)^2}=t^2+2.$$ The arc length is $$L=\\int_0^3 (t^2+2)\\,dt=\\left[\\frac{t^3}{3}+2t\\right]_0^3=9+6=15.$$ $$\\boxed{15}$$"
+  },
+  {
+    "id": "267-10.8-3",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "multiple-choice",
+    "text": "For the curve $\\mathbf{r}(t)=\\langle e^t,\\,\\sqrt2\\,t,\\,e^{-t}\\rangle$, the arc length function measured from the point at $t=0$ is $s(t)=\\int_0^t|\\mathbf{r}'(u)|\\,du$. Which expression equals $s(t)$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$e^t+e^{-t}$"
+      },
+      {
+        "label": "B",
+        "text": "$e^t+e^{-t}-2$"
+      },
+      {
+        "label": "C",
+        "text": "$e^t-e^{-t}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{e^{2t}-e^{-2t}}{2}+2t$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We have $\\mathbf{r}'(t)=\\langle e^t,\\,\\sqrt2,\\,-e^{-t}\\rangle$, so $$|\\mathbf{r}'(t)|^2=e^{2t}+2+e^{-2t}=(e^t+e^{-t})^2,$$ and $|\\mathbf{r}'(t)|=e^t+e^{-t}$. Then $$s(t)=\\int_0^t (e^u+e^{-u})\\,du=\\left[e^u-e^{-u}\\right]_0^t=e^t-e^{-t}-(1-1)=e^t-e^{-t}.$$ The answer is C. Choice A is the speed $|\\mathbf{r}'(t)|$ itself, with no integration. Choice B integrates $e^{-u}$ as $+e^{-u}$ (a sign error). Choice D integrates $|\\mathbf{r}'|^2$ instead of $|\\mathbf{r}'|$, forgetting the square root."
+  },
+  {
+    "id": "267-10.8-4",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "A spiral ramp is modeled by $\\mathbf{r}(t)=\\langle 3\\cos t,\\,3\\sin t,\\,4t\\rangle$. Find the curvature $\\kappa$ of the ramp at $t=\\pi/3$.",
+    "answer": "\\frac{3}{25}",
+    "solution": "Compute $\\mathbf{r}'(t)=\\langle -3\\sin t,\\,3\\cos t,\\,4\\rangle$, so $|\\mathbf{r}'(t)|=\\sqrt{9+16}=5$. Also $\\mathbf{r}''(t)=\\langle -3\\cos t,\\,-3\\sin t,\\,0\\rangle$. The cross product is $$\\mathbf{r}'\\times\\mathbf{r}''=\\langle 12\\sin t,\\,-12\\cos t,\\,9\\sin^2 t+9\\cos^2 t\\rangle=\\langle 12\\sin t,\\,-12\\cos t,\\,9\\rangle,$$ with magnitude $\\sqrt{144+81}=15$. Therefore $$\\kappa=\\frac{|\\mathbf{r}'\\times\\mathbf{r}''|}{|\\mathbf{r}'|^3}=\\frac{15}{125}=\\frac{3}{25}.$$ The curvature is constant, so it equals this value at $t=\\pi/3$. $$\\boxed{\\frac{3}{25}}$$"
+  },
+  {
+    "id": "267-10.8-5",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "For the helix $\\mathbf{r}(t)=\\langle 5\\cos t,\\,5\\sin t,\\,12t\\rangle$, find the binormal vector $\\mathbf{B}=\\mathbf{T}\\times\\mathbf{N}$ at $t=0$. Enter the $x$-, $y$-, and $z$-components of $\\mathbf{B}$.",
+    "solution": "First, $\\mathbf{r}'(t)=\\langle -5\\sin t,\\,5\\cos t,\\,12\\rangle$ and $|\\mathbf{r}'(t)|=\\sqrt{25+144}=13$. So $$\\mathbf{T}(t)=\\frac{1}{13}\\langle -5\\sin t,\\,5\\cos t,\\,12\\rangle,\\qquad \\mathbf{T}(0)=\\left\\langle 0,\\tfrac{5}{13},\\tfrac{12}{13}\\right\\rangle.$$ Next, $\\mathbf{T}'(t)=\\frac{1}{13}\\langle -5\\cos t,\\,-5\\sin t,\\,0\\rangle$, so $\\mathbf{T}'(0)=\\langle -\\tfrac{5}{13},0,0\\rangle$ and $\\mathbf{N}(0)=\\mathbf{T}'(0)/|\\mathbf{T}'(0)|=\\langle -1,0,0\\rangle$. Then $$\\mathbf{B}(0)=\\mathbf{T}(0)\\times\\mathbf{N}(0)=\\left\\langle \\tfrac{5}{13}\\cdot 0-\\tfrac{12}{13}\\cdot 0,\\ \\tfrac{12}{13}(-1)-0\\cdot 0,\\ 0\\cdot 0-\\tfrac{5}{13}(-1)\\right\\rangle=\\left\\langle 0,-\\tfrac{12}{13},\\tfrac{5}{13}\\right\\rangle.$$ So the x-component is $0$, the y-component is $-\\frac{12}{13}$, and the z-component is $\\frac{5}{13}$.",
+    "answer": [
+      {
+        "label": "B x:",
+        "value": "0"
+      },
+      {
+        "label": "B y:",
+        "value": "-\\frac{12}{13}"
+      },
+      {
+        "label": "B z:",
+        "value": "\\frac{5}{13}"
+      }
+    ]
+  },
+  {
+    "id": "267-10.8-6",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "Consider the conical spiral $\\mathbf{r}(t)=\\langle e^t\\cos t,\\ e^t\\sin t,\\ e^t\\rangle$. Find the unit normal vector $\\mathbf{N}$ at $t=0$. Enter the $x$-, $y$-, and $z$-components of $\\mathbf{N}$.",
+    "solution": "Differentiate: $$\\mathbf{r}'(t)=e^t\\langle \\cos t-\\sin t,\\ \\sin t+\\cos t,\\ 1\\rangle.$$ Then $$|\\mathbf{r}'(t)|=e^t\\sqrt{(\\cos t-\\sin t)^2+(\\sin t+\\cos t)^2+1}=e^t\\sqrt{3}.$$ So $$\\mathbf{T}(t)=\\frac{1}{\\sqrt3}\\langle \\cos t-\\sin t,\\ \\sin t+\\cos t,\\ 1\\rangle.$$ Differentiate: $$\\mathbf{T}'(t)=\\frac{1}{\\sqrt3}\\langle -\\sin t-\\cos t,\\ \\cos t-\\sin t,\\ 0\\rangle.$$ At $t=0$: $$\\mathbf{T}'(0)=\\frac{1}{\\sqrt3}\\langle -1,\\ 1,\\ 0\\rangle,\\qquad |\\mathbf{T}'(0)|=\\frac{\\sqrt2}{\\sqrt3}.$$ Therefore $$\\mathbf{N}(0)=\\frac{\\mathbf{T}'(0)}{|\\mathbf{T}'(0)|}=\\frac{1}{\\sqrt2}\\langle -1,\\ 1,\\ 0\\rangle=\\left\\langle -\\frac{\\sqrt2}{2},\\ \\frac{\\sqrt2}{2},\\ 0\\right\\rangle.$$ The components are $x=-\\frac{\\sqrt2}{2}$, $y=\\frac{\\sqrt2}{2}$, $z=0$.",
+    "answer": [
+      {
+        "label": "N x:",
+        "value": "-\\frac{\\sqrt{2}}{2}"
+      },
+      {
+        "label": "N y:",
+        "value": "\\frac{\\sqrt{2}}{2}"
+      },
+      {
+        "label": "N z:",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "267-10.8-7",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "Find the length of the curve $$\\mathbf{r}(t)=\\left\\langle t,\\ \\tfrac{2\\sqrt2}{3}t^{3/2},\\ \\tfrac12 t^2\\right\\rangle,\\qquad 0\\le t\\le 3.$$",
+    "answer": "\\frac{15}{2}",
+    "solution": "Differentiate: $$\\mathbf{r}'(t)=\\langle 1,\\ \\sqrt2\\,t^{1/2},\\ t\\rangle.$$ Then $$|\\mathbf{r}'(t)|^2=1+2t+t^2=(1+t)^2,$$ so $|\\mathbf{r}'(t)|=1+t$ for $t\\ge0$. The length is $$L=\\int_0^3(1+t)\\,dt=\\left[t+\\frac{t^2}{2}\\right]_0^3=3+\\frac92=\\frac{15}{2}.$$ $$\\boxed{\\frac{15}{2}}$$"
+  },
+  {
+    "id": "267-10.8-8",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "select-all",
+    "text": "Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The length of the helix $\\mathbf{r}(t)=\\langle \\cos t,\\ \\sin t,\\ t\\rangle$ for $0\\le t\\le 2\\pi$ is $2\\sqrt2\\,\\pi$."
+      },
+      {
+        "label": "B",
+        "text": "Wherever the unit normal vector $\\mathbf{N}$ is defined, it is perpendicular to the unit tangent vector $\\mathbf{T}$."
+      },
+      {
+        "label": "C",
+        "text": "A circle of radius $5$ has constant curvature $\\kappa=\\tfrac15$."
+      },
+      {
+        "label": "D",
+        "text": "A straight line $\\mathbf{r}(t)=\\mathbf{r}_0+t\\mathbf{v}$ has curvature $\\kappa=|\\mathbf{v}|$."
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "solution": "A: $\\mathbf{r}'(t)=\\langle -\\sin t,\\cos t,1\\rangle$, so $|\\mathbf{r}'(t)|=\\sqrt{2}$ and $L=\\int_0^{2\\pi}\\sqrt2\\,dt=2\\sqrt2\\,\\pi$. True. B: Since $|\\mathbf{T}|=1$, we have $\\mathbf{T}\\cdot\\mathbf{T}=1$, and differentiating gives $2\\mathbf{T}\\cdot\\mathbf{T}'=0$. Since $\\mathbf{N}$ is a positive multiple of $\\mathbf{T}'$, $\\mathbf{N}\\perp\\mathbf{T}$. True. C: For a circle of radius $R$, $\\kappa=1/R$, so $\\kappa=\\tfrac15$. True. D: For a line, $\\mathbf{T}=\\mathbf{v}/|\\mathbf{v}|$ is constant, so $\\mathbf{T}'=\\mathbf{0}$ and $\\kappa=0$, not $|\\mathbf{v}|$. False. The correct choices are A, B, and C."
+  },
+  {
+    "id": "267-10.8-9",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "Consider the curve $\\mathbf{r}(t)=\\left\\langle \\sin t-t\\cos t,\\ \\cos t+t\\sin t,\\ \\tfrac12t^2\\right\\rangle$ for $t>0$. Find the binormal vector $\\mathbf{B}=\\mathbf{T}\\times\\mathbf{N}$ at $t=\\pi/2$. Enter the $x$-, $y$-, and $z$-components of $\\mathbf{B}$.",
+    "solution": "Differentiate: $$\\mathbf{r}'(t)=\\langle t\\sin t,\\ t\\cos t,\\ t\\rangle,\\qquad |\\mathbf{r}'(t)|=t\\sqrt{\\sin^2t+\\cos^2t+1}=\\sqrt2\\,t.$$ So $$\\mathbf{T}(t)=\\frac{1}{\\sqrt2}\\langle \\sin t,\\ \\cos t,\\ 1\\rangle,\\qquad \\mathbf{T}'(t)=\\frac{1}{\\sqrt2}\\langle \\cos t,\\ -\\sin t,\\ 0\\rangle.$$ Since $|\\mathbf{T}'(t)|=\\frac{1}{\\sqrt2}$, $$\\mathbf{N}(t)=\\langle \\cos t,\\ -\\sin t,\\ 0\\rangle.$$ At $t=\\pi/2$: $$\\mathbf{T}=\\frac{1}{\\sqrt2}\\langle 1,0,1\\rangle,\\qquad \\mathbf{N}=\\langle 0,-1,0\\rangle.$$ Then $$\\mathbf{B}=\\mathbf{T}\\times\\mathbf{N}=\\frac{1}{\\sqrt2}\\langle 0\\cdot0-1\\cdot(-1),\\ 1\\cdot0-1\\cdot0,\\ 1\\cdot(-1)-0\\cdot0\\rangle=\\frac{1}{\\sqrt2}\\langle 1,\\ 0,\\ -1\\rangle.$$ The components are $x=\\frac{\\sqrt2}{2}$, $y=0$, $z=-\\frac{\\sqrt2}{2}$.",
+    "answer": [
+      {
+        "label": "B x:",
+        "value": "\\frac{\\sqrt{2}}{2}"
+      },
+      {
+        "label": "B y:",
+        "value": "0"
+      },
+      {
+        "label": "B z:",
+        "value": "-\\frac{\\sqrt{2}}{2}"
+      }
+    ]
+  },
+  {
+    "id": "267-10.8-10",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "Find the length of the portion of the curve $$\\mathbf{r}(t)=\\langle t^3,\\ 3t^2,\\ 6t\\rangle$$ between the points $(1,3,6)$ and $(8,12,12)$.",
+    "answer": "13",
+    "solution": "Find the parameter values: $(1,3,6)$ occurs at $t=1$ and $(8,12,12)$ occurs at $t=2$. Differentiate: $$\\mathbf{r}'(t)=\\langle 3t^2,\\ 6t,\\ 6\\rangle=3\\langle t^2,\\ 2t,\\ 2\\rangle.$$ Then $$|\\mathbf{r}'(t)|=3\\sqrt{t^4+4t^2+4}=3\\sqrt{(t^2+2)^2}=3(t^2+2).$$ The length is $$L=\\int_1^2 3(t^2+2)\\,dt=3\\left[\\frac{t^3}{3}+2t\\right]_1^2=3\\left[\\left(\\frac83+4\\right)-\\left(\\frac13+2\\right)\\right]=3\\cdot\\frac{13}{3}=13.$$ $$\\boxed{13}$$"
+  },
+  {
+    "id": "267-10.8-11",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "select-all",
+    "text": "Consider the helix $\\mathbf{r}(t)=\\langle 2\\cos t,\\ 2\\sin t,\\ \\sqrt5\\,t\\rangle$. Let $s(t)=\\int_0^t|\\mathbf{r}'(u)|\\,du$ be its arc length function measured from the point $(2,0,0)$. Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The length of the curve from $t=0$ to $t=\\pi$ is $2\\pi$."
+      },
+      {
+        "label": "B",
+        "text": "The arc length function is $s(t)=(2+\\sqrt5)\\,t$."
+      },
+      {
+        "label": "C",
+        "text": "The length of the curve from $t=0$ to $t=2\\pi$ is $6\\pi$."
+      },
+      {
+        "label": "D",
+        "text": "The point reached by travelling a distance $3\\pi$ along the curve from $(2,0,0)$ in the direction of increasing $t$ is $(-2,\\,0,\\,\\sqrt5\\,\\pi)$."
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "solution": "Differentiate: $\\mathbf{r}'(t)=\\langle -2\\sin t,\\ 2\\cos t,\\ \\sqrt5\\rangle$, so $$|\\mathbf{r}'(t)|=\\sqrt{4\\sin^2 t+4\\cos^2 t+5}=\\sqrt{9}=3.$$ The speed is constant, so $s(t)=3t$. Statement A is false: the length from $0$ to $\\pi$ is $3\\pi$, not $2\\pi$ (it uses only the circular radius). Statement B is false: speeds combine as $\\sqrt{2^2+(\\sqrt5)^2}=3$, not $2+\\sqrt5$. Statement C is true: the length from $0$ to $2\\pi$ is $3\\cdot 2\\pi=6\\pi$. Statement D is true: $s=3t=3\\pi$ gives $t=\\pi$, and $\\mathbf{r}(\\pi)=\\langle -2,0,\\sqrt5\\pi\\rangle$. The correct choices are C and D."
+  },
+  {
+    "id": "267-10.8-12",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "Find the length of the curve $$\\mathbf{r}(t)=\\left\\langle t\\cos t,\\ t\\sin t,\\ \\tfrac{2\\sqrt2}{3}\\,t^{3/2}\\right\\rangle,\\qquad 0\\le t\\le 4.$$",
+    "answer": "12",
+    "solution": "Differentiate each component: $$x'=\\cos t-t\\sin t,\\quad y'=\\sin t+t\\cos t,\\quad z'=\\sqrt2\\,t^{1/2}.$$ Then $$x'^2+y'^2=\\cos^2 t-2t\\sin t\\cos t+t^2\\sin^2 t+\\sin^2 t+2t\\sin t\\cos t+t^2\\cos^2 t=1+t^2,$$ and $z'^2=2t$. So $$|\\mathbf{r}'(t)|^2=1+t^2+2t=(1+t)^2,\\qquad |\\mathbf{r}'(t)|=1+t\\ \\ (t\\ge0).$$ The length is $$L=\\int_0^4(1+t)\\,dt=\\left[t+\\tfrac{t^2}{2}\\right]_0^4=4+8=12.$$ $$\\boxed{12}$$"
+  },
+  {
+    "id": "267-10.8-13",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "select-all",
+    "text": "Which of the following statements about a smooth space curve are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "If a curve is traced at constant speed, then its curvature is constant."
+      },
+      {
+        "label": "B",
+        "text": "At any point where $\\kappa\\ne0$, the vectors $\\mathbf{T}$, $\\mathbf{N}$, and $\\mathbf{B}$ are mutually orthogonal unit vectors."
+      },
+      {
+        "label": "C",
+        "text": "The curvature is given by $\\kappa=\\dfrac{|\\mathbf{r}'(t)\\times\\mathbf{r}''(t)|}{|\\mathbf{r}'(t)|^{2}}$."
+      },
+      {
+        "label": "D",
+        "text": "For the line $\\mathbf{r}(t)=\\langle 1+2t,\\ 3-t,\\ 4t\\rangle$, the curvature is $\\kappa=0$ at every point."
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "solution": "Statement A is false: constant speed only means $|\\mathbf{r}'|$ is constant. Then $\\kappa=|\\mathbf{r}'\\times\\mathbf{r}''|/|\\mathbf{r}'|^3$ can still vary, for example along a curve whose bending changes while the speed stays fixed. Statement B is true: $\\mathbf{T}$ and $\\mathbf{N}$ are orthogonal unit vectors, and $\\mathbf{B}=\\mathbf{T}\\times\\mathbf{N}$ is a unit vector orthogonal to both. Statement C is false: the denominator should be $|\\mathbf{r}'(t)|^{3}$, not $|\\mathbf{r}'(t)|^{2}$. Statement D is true: for the line, $\\mathbf{r}'=\\langle 2,-1,4\\rangle$ is constant and $\\mathbf{r}''=\\mathbf{0}$, so $\\mathbf{r}'\\times\\mathbf{r}''=\\mathbf{0}$ and $\\kappa=0$. The correct choices are B and D."
+  },
+  {
+    "id": "267-10.8-14",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "free-response",
+    "text": "Find the curvature $\\kappa$ of the curve $$\\mathbf{r}(t)=\\left\\langle t,\\ t^2,\\ \\tfrac23 t^3\\right\\rangle$$ at the point $\\left(1,\\,1,\\,\\tfrac23\\right)$.",
+    "answer": "\\frac{2}{9}",
+    "solution": "The point $\\left(1,1,\\tfrac23\\right)$ corresponds to $t=1$. Compute $$\\mathbf{r}'(t)=\\langle 1,\\ 2t,\\ 2t^2\\rangle,\\qquad \\mathbf{r}''(t)=\\langle 0,\\ 2,\\ 4t\\rangle.$$ The speed is $$|\\mathbf{r}'(t)|=\\sqrt{1+4t^2+4t^4}=1+2t^2,$$ so $|\\mathbf{r}'(1)|=3$. The cross product is $$\\mathbf{r}'\\times\\mathbf{r}''=\\langle (2t)(4t)-(2t^2)(2),\\ -(1\\cdot4t-0),\\ 1\\cdot2-0\\rangle=\\langle 4t^2,\\ -4t,\\ 2\\rangle.$$ At $t=1$ this is $\\langle 4,-4,2\\rangle$, with magnitude $\\sqrt{16+16+4}=6$. Therefore $$\\kappa=\\frac{|\\mathbf{r}'\\times\\mathbf{r}''|}{|\\mathbf{r}'|^3}=\\frac{6}{27}=\\frac{2}{9}.$$ $$\\boxed{\\frac{2}{9}}$$"
+  },
+  {
+    "id": "267-10.8-15",
+    "section": "§10.8. Arc Length and TNB Frames",
+    "type": "multiple-choice",
+    "text": "A wire is bent along the curve $\\mathbf{r}(t)=\\langle 4t,\\ 3\\cos t,\\ 3\\sin t\\rangle$. Find the length of the wire between the points $\\left(\\tfrac{4\\pi}{3},\\ \\tfrac32,\\ \\tfrac{3\\sqrt3}{2}\\right)$ and $(4\\pi,\\,-3,\\,0)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{10\\pi}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$5\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{14\\pi}{3}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{2\\pi\\sqrt7}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First find the parameter values. For the first point, $4t=\\tfrac{4\\pi}{3}$ gives $t=\\tfrac{\\pi}{3}$, and indeed $3\\cos\\tfrac{\\pi}{3}=\\tfrac32$ and $3\\sin\\tfrac{\\pi}{3}=\\tfrac{3\\sqrt3}{2}$. For the second point, $4t=4\\pi$ gives $t=\\pi$, and $3\\cos\\pi=-3$, $3\\sin\\pi=0$. Next, $\\mathbf{r}'(t)=\\langle 4,\\ -3\\sin t,\\ 3\\cos t\\rangle$, so $$|\\mathbf{r}'(t)|=\\sqrt{16+9\\sin^2t+9\\cos^2t}=\\sqrt{25}=5.$$ The length is $$L=\\int_{\\pi/3}^{\\pi}5\\,dt=5\\left(\\pi-\\tfrac{\\pi}{3}\\right)=\\frac{10\\pi}{3}.$$ The other choices come from mistakes: $5\\pi$ starts at $t=0$, $\\tfrac{14\\pi}{3}$ uses speed $4+3=7$, and $\\tfrac{2\\pi\\sqrt7}{3}$ uses speed $\\sqrt{16-9}$. The answer is A."
+  }
+]

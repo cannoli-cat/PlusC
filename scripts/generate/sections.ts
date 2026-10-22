@@ -79,6 +79,64 @@ For angles, ask for an exact expression such as \\arccos(\\frac{1}{3}) rather th
 - Algebraic properties of the cross product (anticommutativity, distributivity, a x a = 0)
 When a vector is the answer, use multi-part with one blank per component.`,
     },
+    {
+        course: '267',
+        id: '10.5',
+        label: '§10.5. Equations of Lines and Planes',
+        topics: `- Vector, parametric, and symmetric equations of a line from a point and a direction, or from two points
+- Converting between vector and parametric forms; recognizing which equations describe the same line
+- Line through a point parallel to a given line, or perpendicular to a given plane
+- Where a line meets the coordinate planes, or a given plane
+- Deciding whether two lines intersect, are parallel, or are skew; finding the intersection point
+- Equation of a plane from a point and a normal vector, from three points, or from a point and a parallel plane
+- Plane containing a given line and parallel to a given plane, or through a point and perpendicular to a line
+- Parallel, perpendicular, or neither for two planes; the angle between two planes
+- Line of intersection of two planes
+- Distance from a point to a plane, and between parallel planes
+- The set of points equidistant from two points (a plane)
+- Reasoning about how lines and planes relate, using their direction and normal vectors
+Lines and planes have many correct equations, so when the answer is a whole line or plane, use multiple-choice. Free-response and multi-part answers must be uniquely determined, such as an intersection point, a distance, an angle, or the constant term once the normal vector is fixed. Give angles as exact expressions like \\arccos(\\frac{1}{3}).`,
+    },
+    {
+        course: '267',
+        id: '10.7',
+        label: '§10.7. Vector Functions',
+        topics: `- Domain of a vector function
+- Limits of vector functions, including ones that need L'Hospital's rule or a standard limit
+- Which surface a space curve lies on; identifying a curve from its vector equation
+- Parametrizing the curve of intersection of two surfaces, or a plane curve given as a graph
+- Parametrizing a line segment between two points
+- Center, radius, and plane of a circle traced by a vector function
+- Derivatives of vector functions and the unit tangent vector at a point
+- Tangent line to a space curve at a point
+- Definite and indefinite integrals of vector functions
+- Solving r'(t) = f(t) with an initial condition
+Parametrizations are not unique, so ask for a whole parametrization only as multiple-choice. Free-response and multi-part answers can be derivatives, integrals, limits, and values at a specific t, written in terms of t where needed.`,
+    },
+    {
+        course: '267',
+        id: '10.8',
+        label: '§10.8. Arc Length and TNB Frames',
+        topics: `- Arc length of a space curve over an interval, especially when |r'(t)| simplifies to a perfect square or a constant
+- Arc length between two given points on a curve (find the parameter values first)
+- The arc length function s(t)
+- Unit tangent vector T, unit normal vector N, and binormal vector B at a point
+- Curvature of a space curve
+For T, N, and B, use multi-part with one blank per component.`,
+    },
+    {
+        course: '267',
+        id: '10.9',
+        label: '§10.9. Motion in Space',
+        topics: `- Velocity, acceleration, and speed from a position function
+- Position and velocity from acceleration with initial conditions
+- The time when the speed is smallest or largest
+- Force on a moving object from F = ma
+- Projectile motion: range, maximum height, time of flight, and impact speed
+- Uniform circular motion: velocity, centripetal acceleration and force, and their magnitudes
+- Tangential and normal components of acceleration
+Vector answers use multi-part with one blank per component; components may be expressions in t.`,
+    },
 ]
 
 export function findSection(course: string, id: string): SectionSpec | undefined {

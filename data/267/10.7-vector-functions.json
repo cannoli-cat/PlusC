@@ -1,0 +1,292 @@
+[
+  {
+    "id": "267-10.7-1",
+    "section": "§10.7. Vector Functions",
+    "type": "free-response",
+    "text": "Let $$\\mathbf{r}(t)=\\left\\langle \\frac{\\sin 3t}{t},\\ \\frac{e^{2t}-1}{t},\\ \\frac{1-\\cos t}{t^{2}}\\right\\rangle.$$ Find the magnitude of $\\lim_{t\\to 0}\\mathbf{r}(t)$.",
+    "answer": "\\frac{\\sqrt{53}}{2}",
+    "solution": "Take the limit of each component as $t\\to 0$.\n\nFirst component: $\\lim_{t\\to0}\\frac{\\sin 3t}{t}=3$ (standard limit, or L'Hospital: $\\frac{3\\cos 3t}{1}\\to 3$).\n\nSecond component: by L'Hospital's rule, $\\lim_{t\\to0}\\frac{e^{2t}-1}{t}=\\lim_{t\\to0}\\frac{2e^{2t}}{1}=2$.\n\nThird component: by L'Hospital's rule twice, $\\lim_{t\\to0}\\frac{1-\\cos t}{t^2}=\\lim_{t\\to0}\\frac{\\sin t}{2t}=\\frac12$.\n\nSo $\\lim_{t\\to0}\\mathbf{r}(t)=\\left\\langle 3,2,\\tfrac12\\right\\rangle$, and its magnitude is $$\\sqrt{9+4+\\tfrac14}=\\sqrt{\\tfrac{53}{4}}=\\frac{\\sqrt{53}}{2}.$$\n\n$$\\boxed{\\frac{\\sqrt{53}}{2}}$$"
+  },
+  {
+    "id": "267-10.7-2",
+    "section": "§10.7. Vector Functions",
+    "type": "multiple-choice",
+    "text": "Find the domain of the vector function $$\\mathbf{r}(t)=\\left\\langle \\ln(4-t^{2}),\\ \\sqrt{t+1},\\ \\frac{1}{t-1}\\right\\rangle.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$(-2,1)\\cup(1,2)$"
+      },
+      {
+        "label": "B",
+        "text": "$[-1,2)$"
+      },
+      {
+        "label": "C",
+        "text": "$[-1,1)\\cup(1,2)$"
+      },
+      {
+        "label": "D",
+        "text": "$[-1,1)\\cup(1,2]$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The domain is the set of $t$ for which every component is defined.\n\n$\\ln(4-t^2)$ requires $4-t^2>0$, so $-2<t<2$.\n\n$\\sqrt{t+1}$ requires $t+1\\ge 0$, so $t\\ge -1$.\n\n$\\frac{1}{t-1}$ requires $t\\ne 1$.\n\nIntersecting these conditions gives $[-1,1)\\cup(1,2)$, which is choice C. Choice A forgets the square root condition, choice B forgets that $t\\neq 1$, and choice D wrongly includes the endpoint $t=2$, where $\\ln 0$ is undefined."
+  },
+  {
+    "id": "267-10.7-3",
+    "section": "§10.7. Vector Functions",
+    "type": "free-response",
+    "text": "Let $\\mathbf{r}(t)=\\left\\langle t^{2},\\ 2t,\\ \\ln t\\right\\rangle$ for $t>0$. Find the unit tangent vector $\\mathbf{T}(1)$. Enter its $x$-, $y$-, and $z$-components.",
+    "solution": "Differentiate: $\\mathbf{r}'(t)=\\left\\langle 2t,\\ 2,\\ \\frac1t\\right\\rangle$. At $t=1$, $\\mathbf{r}'(1)=\\langle 2,2,1\\rangle$.\n\nIts length is $|\\mathbf{r}'(1)|=\\sqrt{4+4+1}=3$.\n\nTherefore $$\\mathbf{T}(1)=\\frac{\\mathbf{r}'(1)}{|\\mathbf{r}'(1)|}=\\left\\langle \\tfrac23,\\tfrac23,\\tfrac13\\right\\rangle.$$\n\nSo x: $\\frac23$, y: $\\frac23$, z: $\\frac13$.",
+    "answer": [
+      {
+        "label": "x:",
+        "value": "\\frac{2}{3}"
+      },
+      {
+        "label": "y:",
+        "value": "\\frac{2}{3}"
+      },
+      {
+        "label": "z:",
+        "value": "\\frac{1}{3}"
+      }
+    ]
+  },
+  {
+    "id": "267-10.7-4",
+    "section": "§10.7. Vector Functions",
+    "type": "select-all",
+    "text": "The curve $\\mathbf{r}(t)=\\langle \\cos t,\\ \\sin t,\\ \\sin 2t\\rangle$ lies on which of the following surfaces? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The sphere $x^{2}+y^{2}+z^{2}=1$"
+      },
+      {
+        "label": "B",
+        "text": "The cylinder $x^{2}+y^{2}=1$"
+      },
+      {
+        "label": "C",
+        "text": "The surface $z=2xy$"
+      },
+      {
+        "label": "D",
+        "text": "The surface $z^{2}=4x^{2}y^{2}$"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "solution": "Substitute $x=\\cos t$, $y=\\sin t$, $z=\\sin 2t$ into each equation.\n\nA: $x^2+y^2+z^2=1+\\sin^2 2t$, which is not always $1$. So A is false.\n\nB: $x^2+y^2=\\cos^2t+\\sin^2t=1$. True.\n\nC: $2xy=2\\sin t\\cos t=\\sin 2t=z$. True.\n\nD: Squaring $z=2xy$ gives $z^2=4x^2y^2$, which therefore holds. True.\n\nThe correct choices are B, C, and D."
+  },
+  {
+    "id": "267-10.7-5",
+    "section": "§10.7. Vector Functions",
+    "type": "multiple-choice",
+    "text": "Which vector function parametrizes the curve of intersection of the cylinder $x^{2}+y^{2}=9$ and the plane $z=x+2y$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\langle 3\\cos t,\\ 3\\sin t,\\ 3\\cos t+6\\sin t\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\langle 3\\cos t,\\ 3\\sin t,\\ 3\\cos t+3\\sin t\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\langle 9\\cos t,\\ 9\\sin t,\\ 9\\cos t+18\\sin t\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\langle 3\\cos t,\\ 3\\sin t,\\ 6\\cos t+3\\sin t\\rangle$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The cylinder $x^2+y^2=9$ has radius $3$, so take $x=3\\cos t$ and $y=3\\sin t$.\n\nThe plane gives $z=x+2y=3\\cos t+6\\sin t$.\n\nSo $\\mathbf{r}(t)=\\langle 3\\cos t,\\ 3\\sin t,\\ 3\\cos t+6\\sin t\\rangle$, choice A.\n\nChoice B uses $z=x+y$ and drops the factor $2$. Choice C uses radius $9$ instead of $3$. Choice D swaps the coefficients of $x$ and $y$ in the plane equation."
+  },
+  {
+    "id": "267-10.7-6",
+    "section": "§10.7. Vector Functions",
+    "type": "select-all",
+    "text": "Consider the curve $\\mathbf{r}(t)=\\langle 2\\cos t,\\ 2\\sin t,\\ 5\\rangle$. Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The curve is a line parallel to the $z$-axis."
+      },
+      {
+        "label": "B",
+        "text": "The curve is a circle of radius $4$ centered at $(0,0,5)$."
+      },
+      {
+        "label": "C",
+        "text": "The curve is a circle of radius $2$ centered at $(0,0,5)$ lying in the plane $z=5$."
+      },
+      {
+        "label": "D",
+        "text": "The curve lies on the cylinder $x^{2}+y^{2}=4$."
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "solution": "Since $z=5$ for all $t$, the curve lies in the horizontal plane $z=5$.\n\nAlso $x^2+y^2=4\\cos^2t+4\\sin^2t=4$, so the curve lies on the cylinder $x^2+y^2=4$ (D is true). In the plane $z=5$ this is a circle of radius $\\sqrt4=2$ centered at $(0,0,5)$ (C is true).\n\nA is false because $x$ and $y$ change with $t$. B is false because the radius is $2$, not $4$ (the number $4$ is $r^2$).\n\nThe correct choices are C and D."
+  },
+  {
+    "id": "267-10.7-7",
+    "section": "§10.7. Vector Functions",
+    "type": "free-response",
+    "text": "Let $\\mathbf{r}(t)=\\langle t^{3},\\ 2t,\\ e^{t}\\rangle$. Compute the dot product $\\mathbf{r}'(1)\\cdot\\mathbf{r}''(1)$.",
+    "answer": "18+e^{2}",
+    "solution": "Differentiate: $\\mathbf{r}'(t)=\\langle 3t^2,\\ 2,\\ e^t\\rangle$ and $\\mathbf{r}''(t)=\\langle 6t,\\ 0,\\ e^t\\rangle$.\n\nAt $t=1$: $\\mathbf{r}'(1)=\\langle 3,2,e\\rangle$ and $\\mathbf{r}''(1)=\\langle 6,0,e\\rangle$.\n\nThen $$\\mathbf{r}'(1)\\cdot\\mathbf{r}''(1)=3\\cdot6+2\\cdot0+e\\cdot e=18+e^2.$$\n\n$$\\boxed{18+e^{2}}$$"
+  },
+  {
+    "id": "267-10.7-8",
+    "section": "§10.7. Vector Functions",
+    "type": "multiple-choice",
+    "text": "Find the tangent line to the curve $\\mathbf{r}(t)=\\langle \\sin \\pi t,\\ t^{2},\\ 2t+1\\rangle$ at the point where $t=1$. The line is written as $\\mathbf{L}(s)$ with parameter $s$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\mathbf{L}(s)=\\langle \\pi s,\\ 1+2s,\\ 3+2s\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\mathbf{L}(s)=\\langle -\\pi s,\\ 1+s,\\ 3+2s\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\mathbf{L}(s)=\\langle -\\pi s,\\ 1+2s,\\ 3+2s\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\mathbf{L}(s)=\\langle -\\pi s,\\ 1+2s,\\ 1+2s\\rangle$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The point is $\\mathbf{r}(1)=\\langle \\sin\\pi,\\ 1,\\ 3\\rangle=\\langle 0,1,3\\rangle$.\n\nThe derivative is $\\mathbf{r}'(t)=\\langle \\pi\\cos\\pi t,\\ 2t,\\ 2\\rangle$, so $\\mathbf{r}'(1)=\\langle -\\pi,\\ 2,\\ 2\\rangle$ because $\\cos\\pi=-1$.\n\nThe tangent line is $$\\mathbf{L}(s)=\\langle 0,1,3\\rangle+s\\langle -\\pi,2,2\\rangle=\\langle -\\pi s,\\ 1+2s,\\ 3+2s\\rangle,$$ choice C.\n\nChoice A has the sign error $\\cos\\pi=+1$. Choice B differentiates $t^2$ as $t$. Choice D uses the wrong $z$ value at the point (it uses $1$, the constant term, instead of $r_3(1)=3$)."
+  },
+  {
+    "id": "267-10.7-9",
+    "section": "§10.7. Vector Functions",
+    "type": "free-response",
+    "text": "A particle moves in space with velocity $\\mathbf{v}(t)=\\langle 3t^{2},\\ 4t,\\ 6t^{2}\\rangle$ (in meters per second). Find the distance between the particle's positions at $t=0$ and $t=1$, in meters.",
+    "answer": "3",
+    "solution": "The displacement is the integral of the velocity: $$\\Delta\\mathbf{r}=\\int_0^1\\langle 3t^2,\\ 4t,\\ 6t^2\\rangle\\,dt=\\left\\langle t^3,\\ 2t^2,\\ 2t^3\\right\\rangle\\Big|_0^1=\\langle 1,2,2\\rangle.$$\n\nThe distance between the two positions is the length of the displacement: $$|\\langle 1,2,2\\rangle|=\\sqrt{1+4+4}=3.$$\n\n$$\\boxed{3}$$"
+  },
+  {
+    "id": "267-10.7-10",
+    "section": "§10.7. Vector Functions",
+    "type": "free-response",
+    "text": "Find $\\mathbf{r}(t)$ if $$\\mathbf{r}'(t)=\\left\\langle 2te^{t^{2}},\\ \\frac{1}{1+t^{2}},\\ 3t^{2}\\right\\rangle \\quad\\text{and}\\quad \\mathbf{r}(0)=\\langle 1,2,-1\\rangle.$$ What is the $y$-component of $\\mathbf{r}(1)$?",
+    "answer": "2+\\frac{\\pi}{4}",
+    "solution": "Integrate each component.\n\n$x(t)=\\int 2te^{t^2}\\,dt=e^{t^2}+C_1$. Since $x(0)=1$, $1+C_1=1$, so $C_1=0$.\n\n$y(t)=\\int\\frac{1}{1+t^2}\\,dt=\\arctan t+C_2$. Since $y(0)=2$, $C_2=2$.\n\n$z(t)=\\int 3t^2\\,dt=t^3+C_3$. Since $z(0)=-1$, $C_3=-1$.\n\nSo $\\mathbf{r}(t)=\\langle e^{t^2},\\ \\arctan t+2,\\ t^3-1\\rangle$. Then $y(1)=\\arctan 1+2=\\frac{\\pi}{4}+2$.\n\n$$\\boxed{2+\\frac{\\pi}{4}}$$"
+  },
+  {
+    "id": "267-10.7-11",
+    "section": "§10.7. Vector Functions",
+    "type": "select-all",
+    "text": "Which of the following limit statements are correct? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\lim_{t\\to0}\\left\\langle \\frac{\\sin 5t}{t},\\ \\cos t\\right\\rangle=\\langle 1,1\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\lim_{t\\to\\infty}\\left\\langle \\frac{2t+1}{t-3},\\ e^{-t}\\right\\rangle=\\langle 2,0\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\lim_{t\\to0}\\left\\langle \\frac{1-\\cos t}{t},\\ \\frac{e^{t}-1}{t}\\right\\rangle=\\left\\langle \\tfrac12,\\ 1\\right\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\lim_{t\\to1}\\left\\langle \\frac{\\ln t}{t-1},\\ \\frac{t^{2}-1}{t-1}\\right\\rangle=\\langle 1,2\\rangle$"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "solution": "Evaluate each component limit.\n\nA: $\\lim_{t\\to0}\\frac{\\sin 5t}{t}=5$, not $1$. False.\n\nB: $\\lim_{t\\to\\infty}\\frac{2t+1}{t-3}=2$ and $\\lim_{t\\to\\infty}e^{-t}=0$. True.\n\nC: By L'Hospital, $\\lim_{t\\to0}\\frac{1-\\cos t}{t}=\\lim_{t\\to0}\\frac{\\sin t}{1}=0$, not $\\frac12$ (the value $\\frac12$ belongs to $\\frac{1-\\cos t}{t^2}$). False.\n\nD: By L'Hospital, $\\lim_{t\\to1}\\frac{\\ln t}{t-1}=\\lim_{t\\to1}\\frac{1/t}{1}=1$, and $\\frac{t^2-1}{t-1}=t+1\\to2$. True.\n\nThe correct choices are B and D."
+  },
+  {
+    "id": "267-10.7-12",
+    "section": "§10.7. Vector Functions",
+    "type": "multiple-choice",
+    "text": "Find a vector function $\\mathbf{r}(t)$ for the line segment from $P(1,2,0)$ to $Q(5,-2,4)$ such that $\\mathbf{r}(1)=\\overrightarrow{OP}$ and $\\mathbf{r}(3)=\\overrightarrow{OQ}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\langle 2t-1,\\ 4-2t,\\ 2t-2\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\langle 1+4t,\\ 2-4t,\\ 4t\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\langle 1+2t,\\ 2-2t,\\ 2t\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\langle 2t-1,\\ 2t-4,\\ 2t-2\\rangle$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The parameter changes by $3-1=2$ while the position changes by $Q-P=\\langle 4,-4,4\\rangle$, so the velocity vector is $\\langle 2,-2,2\\rangle$.\n\nStarting at $P$ when $t=1$: $$\\mathbf{r}(t)=\\langle 1,2,0\\rangle+(t-1)\\langle 2,-2,2\\rangle=\\langle 2t-1,\\ 4-2t,\\ 2t-2\\rangle.$$\n\nCheck: $\\mathbf{r}(1)=\\langle 1,2,0\\rangle$ and $\\mathbf{r}(3)=\\langle 5,-2,4\\rangle$. So the answer is A.\n\nChoice B is the parametrization for $0\\le t\\le1$. Choice C is for $0\\le t\\le 2$, and gives $\\mathbf{r}(1)=\\langle 3,0,2\\rangle$. Choice D has a sign error in the $y$-component and gives $\\mathbf{r}(3)=\\langle 5,2,4\\rangle$."
+  },
+  {
+    "id": "267-10.7-13",
+    "section": "§10.7. Vector Functions",
+    "type": "free-response",
+    "text": "The vector function $$\\mathbf{r}(t)=\\langle 1,\\ 3\\cos t+4\\sin t,\\ 3\\sin t-4\\cos t\\rangle$$ traces a circle. Find its radius.",
+    "answer": "5",
+    "solution": "Since $x=1$ is constant, the circle lies in the plane $x=1$.\n\nCompute $y^2+z^2$: $$(3\\cos t+4\\sin t)^2+(3\\sin t-4\\cos t)^2=9\\cos^2t+24\\sin t\\cos t+16\\sin^2t+9\\sin^2t-24\\sin t\\cos t+16\\cos^2t=25.$$\n\nSo the curve lies on $y^2+z^2=25$ within the plane $x=1$. This is a circle centered at $(1,0,0)$ with radius $\\sqrt{25}=5$.\n\n$$\\boxed{5}$$"
+  },
+  {
+    "id": "267-10.7-14",
+    "section": "§10.7. Vector Functions",
+    "type": "free-response",
+    "text": "Let $\\mathbf{r}(t)=\\left\\langle e^{t},\\ e^{-t},\\ \\sqrt{2}\\,t\\right\\rangle$. Find the $z$-component of the unit tangent vector $\\mathbf{T}(0)$.",
+    "answer": "\\frac{\\sqrt{2}}{2}",
+    "solution": "Differentiate: $\\mathbf{r}'(t)=\\langle e^t,\\ -e^{-t},\\ \\sqrt2\\rangle$. At $t=0$, $\\mathbf{r}'(0)=\\langle 1,-1,\\sqrt2\\rangle$.\n\nIts length is $|\\mathbf{r}'(0)|=\\sqrt{1+1+2}=2$.\n\nThus $\\mathbf{T}(0)=\\left\\langle \\tfrac12,\\ -\\tfrac12,\\ \\tfrac{\\sqrt2}{2}\\right\\rangle$, and its $z$-component is $\\frac{\\sqrt2}{2}$.\n\n$$\\boxed{\\frac{\\sqrt{2}}{2}}$$"
+  },
+  {
+    "id": "267-10.7-15",
+    "section": "§10.7. Vector Functions",
+    "type": "select-all",
+    "text": "Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{d}{dt}\\left\\langle t^{2},\\ \\sin 3t,\\ e^{t^{2}}\\right\\rangle=\\left\\langle 2t,\\ 3\\cos 3t,\\ e^{t^{2}}\\right\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^1\\langle 2t,\\ 3t^{2},\\ e^{t}\\rangle\\,dt=\\langle 1,\\ 1,\\ e-1\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^{\\pi}\\langle \\sin t,\\ \\cos t\\rangle\\,dt=\\langle 2,\\ 1\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{d}{dt}\\left\\langle te^{t},\\ \\cos 2t\\right\\rangle=\\left\\langle (1+t)e^{t},\\ -2\\sin 2t\\right\\rangle$"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "solution": "Check each statement.\n\nA: By the chain rule, $\\frac{d}{dt}e^{t^2}=2te^{t^2}$, not $e^{t^2}$. False.\n\nB: $\\int_0^1 2t\\,dt=1$, $\\int_0^1 3t^2\\,dt=1$, and $\\int_0^1e^t\\,dt=e-1$. True.\n\nC: $\\int_0^\\pi\\sin t\\,dt=2$, but $\\int_0^\\pi\\cos t\\,dt=\\sin\\pi-\\sin 0=0$, not $1$. False.\n\nD: By the product rule, $\\frac{d}{dt}(te^t)=e^t+te^t=(1+t)e^t$, and $\\frac{d}{dt}\\cos2t=-2\\sin2t$. True.\n\nThe correct choices are B and D."
+  }
+]
