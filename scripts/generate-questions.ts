@@ -73,6 +73,8 @@ Question types:
 
 If the natural answer is an equation (a sphere, a plane), make it multiple-choice.
 
+The study tool cannot show pictures. Never refer to a figure, graph, contour plot, or shaded region the student would have to see. Put everything needed in the question text: formulas, a description in words, or a small table of values written as a LaTeX array.
+
 Every solution is a complete step-by-step worked solution in LaTeX. Free-response solutions must end with the final answer inside \\boxed{...}, and the boxed content must equal "answer". Multi-part solutions end by stating every part's value.
 
 The user message includes a question plan. Follow it in order: each question must have the planned type, and in multiple-choice and select-all questions the correct answers must be exactly the planned letters. Arrange the choices to fit. Vary the numbers, setups, contexts, and difficulty; include a few applied problems where the topic supports them.`

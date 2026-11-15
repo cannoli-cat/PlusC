@@ -1,0 +1,294 @@
+[
+  {
+    "id": "267-11.7-1",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "free-response",
+    "text": "Let $f(x,y)=x^2+xy+y^2-6x$. The function has exactly one critical point $(a,b)$. Enter the coordinates of the critical point, and enter the value of the discriminant $D=f_{xx}f_{yy}-(f_{xy})^2$ there.",
+    "solution": "Compute the first partial derivatives: $$f_x=2x+y-6,\\qquad f_y=x+2y.$$ Setting both equal to zero gives $2x+y=6$ and $x=-2y$. Substituting, $-4y+y=6$, so $y=-2$ and $x=4$. The critical point is $(4,-2)$. The second partial derivatives are $f_{xx}=2$, $f_{yy}=2$, $f_{xy}=1$, so $$D=f_{xx}f_{yy}-(f_{xy})^2=2\\cdot 2-1^2=3.$$ Since $D>0$ and $f_{xx}>0$, this point is a local minimum. The values are $x=4$, $y=-2$, $D=3$.",
+    "answer": [
+      {
+        "label": "x:",
+        "value": "4"
+      },
+      {
+        "label": "y:",
+        "value": "-2"
+      },
+      {
+        "label": "D:",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "267-11.7-2",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "free-response",
+    "text": "Find the absolute minimum value of $f(x,y)=x^2-2xy+2y+1$ on the closed rectangle $0\\le x\\le 3$, $0\\le y\\le 2$.",
+    "answer": "1",
+    "solution": "Interior critical points: $f_x=2x-2y=0$ and $f_y=-2x+2=0$ give $x=1$, $y=1$, which lies inside the rectangle. Here $f(1,1)=1-2+2+1=2$. (Since $D=-4<0$, it is a saddle point.) Now check each edge. On $y=0$: $f=x^2+1$ for $0\\le x\\le 3$, which ranges from $1$ to $10$. On $y=2$: $f=x^2-4x+5=(x-2)^2+1$, with minimum $1$ at $x=2$, and values $5$ at $x=0$ and $2$ at $x=3$. On $x=0$: $f=2y+1$, ranging from $1$ to $5$. On $x=3$: $f=10-4y$, ranging from $10$ down to $2$. The candidate values are $2$, $1$, $10$, $5$ and $2$, so the smallest is $1$ (attained at $(0,0)$ and $(2,2)$). $$\\boxed{1}$$"
+  },
+  {
+    "id": "267-11.7-3",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "free-response",
+    "text": "A rectangular box in the first octant has three faces in the coordinate planes and one vertex $(x,y,z)$ on the plane $x+2y+3z=6$. Find the maximum possible volume of such a box.",
+    "answer": "\\frac{4}{3}",
+    "solution": "The volume is $V=xyz$. From the plane, $z=\\frac{6-x-2y}{3}$, so $$V(x,y)=\\frac{xy(6-x-2y)}{3}.$$ Compute the partial derivatives: $$V_x=\\frac{y(6-2x-2y)}{3},\\qquad V_y=\\frac{x(6-x-4y)}{3}.$$ For $x,y>0$, setting these to zero gives $x+y=3$ and $x+4y=6$. Subtracting, $3y=3$, so $y=1$ and $x=2$. Then $z=\\frac{6-2-2}{3}=\\frac{2}{3}$. The second derivatives at $(2,1)$ are $V_{xx}=-\\frac{2y}{3}=-\\frac23$, $V_{yy}=-\\frac{4x}{3}=-\\frac83$, and $V_{xy}=\\frac{6-2x-4y}{3}=-\\frac23$, so $D=\\frac{16}{9}-\\frac49=\\frac43>0$ with $V_{xx}<0$, a local maximum. Since $V\\to 0$ on the boundary of the triangular domain, this is the absolute maximum. $$V=2\\cdot 1\\cdot\\frac23=\\boxed{\\frac{4}{3}}$$"
+  },
+  {
+    "id": "267-11.7-4",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "multiple-choice",
+    "text": "Let $f(x,y)=x^3-3x+y^2-2y$. Which statement correctly classifies all critical points of $f$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Local maximum at $(1,1)$ and saddle point at $(-1,1)$"
+      },
+      {
+        "label": "B",
+        "text": "Local minimum at $(1,1)$ and saddle point at $(-1,1)$"
+      },
+      {
+        "label": "C",
+        "text": "Saddle point at $(1,1)$ and local minimum at $(-1,1)$"
+      },
+      {
+        "label": "D",
+        "text": "Local minimum at both $(1,1)$ and $(-1,1)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Compute $f_x=3x^2-3$ and $f_y=2y-2$. Setting these to zero gives $x=\\pm1$ and $y=1$, so the critical points are $(1,1)$ and $(-1,1)$. The second derivatives are $f_{xx}=6x$, $f_{yy}=2$, $f_{xy}=0$, so $$D=12x.$$ At $(1,1)$: $D=12>0$ and $f_{xx}=6>0$, so it is a local minimum. At $(-1,1)$: $D=-12<0$, so it is a saddle point. The answer is B. Choice A misreads the sign of $f_{xx}$, choice C swaps the signs of $D$ at the two points, and choice D ignores the sign of $D$ at $(-1,1)$."
+  },
+  {
+    "id": "267-11.7-5",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "free-response",
+    "text": "Find the point $(x,y,z)$ on the plane $x+y+2z=6$ that is closest to the origin. Enter each coordinate of that point.",
+    "solution": "Minimize the squared distance $d^2=x^2+y^2+z^2$ subject to the plane. Solve for $z=3-\\frac{x+y}{2}$ and set $$g(x,y)=x^2+y^2+\\left(3-\\frac{x+y}{2}\\right)^2.$$ Then $$g_x=2x-\\left(3-\\frac{x+y}{2}\\right)=2x-z,\\qquad g_y=2y-z.$$ Setting both to zero gives $x=y=\\frac z2$. Substituting into $z=3-\\frac{x+y}{2}=3-\\frac z2$ gives $z=2$, so $x=y=1$. Check: $g_{xx}=g_{yy}=\\frac52$ and $g_{xy}=\\frac12$, so $D=\\frac{25}{4}-\\frac14=6>0$ with $g_{xx}>0$, a minimum. The closest point is $(1,1,2)$, so $x=1$, $y=1$, $z=2$.",
+    "answer": [
+      {
+        "label": "x:",
+        "value": "1"
+      },
+      {
+        "label": "y:",
+        "value": "1"
+      },
+      {
+        "label": "z:",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "267-11.7-6",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "multiple-choice",
+    "text": "A function $f(x,y)$ has continuous second partial derivatives, and $\\nabla f(2,1)=\\langle 0,0\\rangle$. At the point $(2,1)$, $f_{xx}=-3$, $f_{yy}=-6$, and $f_{xy}=4$. Which conclusion does the Second Derivatives Test give?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$f$ has a local minimum at $(2,1)$."
+      },
+      {
+        "label": "B",
+        "text": "$f$ has a local maximum at $(2,1)$."
+      },
+      {
+        "label": "C",
+        "text": "$f$ has a saddle point at $(2,1)$."
+      },
+      {
+        "label": "D",
+        "text": "The test is inconclusive."
+      }
+    ],
+    "answer": "B",
+    "solution": "Compute the discriminant at $(2,1)$:\n$$D=f_{xx}f_{yy}-(f_{xy})^2=(-3)(-6)-4^2=18-16=2.$$\nSince $D>0$, the point is a local extremum. Since $f_{xx}=-3<0$, the graph is concave down in the $x$-direction, so the point is a local maximum. The answer is B. Choice A comes from seeing $D>0$ and ignoring the sign of $f_{xx}$. Choice C comes from an incorrect discriminant such as $f_{xx}f_{yy}-2(f_{xy})^2=-14$. Choice D would require $D=0$, which is not the case."
+  },
+  {
+    "id": "267-11.7-7",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "select-all",
+    "text": "Let $f(x,y)=x^3+y^3-3xy$. Its critical points are $(0,0)$ and $(1,1)$. Select all statements that are true.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$f$ has a local minimum at $(0,0)$."
+      },
+      {
+        "label": "B",
+        "text": "$f$ has a saddle point at $(1,1)$."
+      },
+      {
+        "label": "C",
+        "text": "The discriminant at $(0,0)$ is $D=9$."
+      },
+      {
+        "label": "D",
+        "text": "The discriminant at $(1,1)$ is $D=27$, and $f$ has a local minimum at $(1,1)$."
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "solution": "We have $f_x=3x^2-3y$, $f_y=3y^2-3x$, $f_{xx}=6x$, $f_{yy}=6y$, $f_{xy}=-3$. Therefore\n$$D(x,y)=36xy-9.$$\nAt $(0,0)$: $D=-9<0$, so $(0,0)$ is a saddle point. This makes A false (it is not a local minimum) and C false (since $D=-9$, not $9$).\nAt $(1,1)$: $D=36-9=27>0$ and $f_{xx}=6>0$, so $(1,1)$ is a local minimum. This makes B false and D true.\nThe only true statement is D."
+  },
+  {
+    "id": "267-11.7-8",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "multiple-choice",
+    "text": "Find the absolute maximum and absolute minimum values of $f(x,y)=x^2+y^2-2x-4y$ on the closed triangular region with vertices $(0,0)$, $(4,0)$, and $(0,4)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Maximum $8$, minimum $-\\frac{9}{2}$"
+      },
+      {
+        "label": "B",
+        "text": "Maximum $0$, minimum $-5$"
+      },
+      {
+        "label": "C",
+        "text": "Maximum $8$, minimum $-5$"
+      },
+      {
+        "label": "D",
+        "text": "Maximum $8$, minimum $-4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Interior: $f_x=2x-2=0$ and $f_y=2y-4=0$ give $(1,2)$, which lies inside the triangle because $1+2<4$. Here $f(1,2)=1+4-2-8=-5$.\nBottom edge $y=0$, $0\\le x\\le 4$: $f=x^2-2x$. The critical point is $x=1$, with value $-1$. The endpoints give $f(0,0)=0$ and $f(4,0)=8$.\nLeft edge $x=0$, $0\\le y\\le 4$: $f=y^2-4y$. The critical point is $y=2$, with value $-4$. The endpoints give $f(0,0)=0$ and $f(0,4)=0$.\nHypotenuse $y=4-x$, $0\\le x\\le 4$: $f=x^2+(4-x)^2-2x-4(4-x)=2x^2-6x$. The critical point is $x=\\frac32$, with value $-\\frac92$. The endpoints give $f(0,4)=0$ and $f(4,0)=8$.\nThe largest value is $8$ and the smallest is $-5$, so the answer is C. Choice A misses the interior point, choice B misses the vertex $(4,0)$, and choice D uses only the edge $x=0$ for the minimum."
+  },
+  {
+    "id": "267-11.7-9",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "free-response",
+    "text": "A shipping company wants an open-top rectangular box with volume $12\\text{ m}^3$. The base material costs $3$ dollars per square meter and the four side walls cost $1$ dollar per square meter. Find the minimum possible cost, in dollars. Enter only the number.",
+    "answer": "36",
+    "solution": "Let the base have dimensions $x$ and $y$ and let the height be $z$, so $xyz=12$ and $z=\\frac{12}{xy}$. The cost is\n$$C=3xy+2xz+2yz=3xy+\\frac{24}{y}+\\frac{24}{x}.$$\nSet the partial derivatives to zero:\n$$C_x=3y-\\frac{24}{x^2}=0\\Rightarrow y=\\frac{8}{x^2},\\qquad C_y=3x-\\frac{24}{y^2}=0\\Rightarrow x=\\frac{8}{y^2}.$$\nSubstituting gives $x=\\frac{8}{64/x^4}=\\frac{x^4}{8}$, so $x^3=8$ and $x=2$. Then $y=2$ and $z=\\frac{12}{4}=3$.\nCheck: $C_{xx}=\\frac{48}{x^3}=6$, $C_{yy}=6$, $C_{xy}=3$, so $D=36-9=27>0$ and $C_{xx}>0$, giving a local minimum. Because $C\\to\\infty$ as $x\\to0^+$, $y\\to0^+$, or either variable becomes large, this is the absolute minimum.\n$$C=3(2)(2)+\\frac{24}{2}+\\frac{24}{2}=12+12+12=36.$$\n$$\\boxed{36}$$"
+  },
+  {
+    "id": "267-11.7-10",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "free-response",
+    "text": "The function $f(x,y)=4xy-x^4-y^4$ has critical points at $(0,0)$, $(1,1)$, and $(-1,-1)$. Find the local maximum value of $f$.",
+    "answer": "2",
+    "solution": "Compute $f_x=4y-4x^3$, $f_y=4x-4y^3$, $f_{xx}=-12x^2$, $f_{yy}=-12y^2$, $f_{xy}=4$. Then\n$$D=144x^2y^2-16.$$\nAt $(0,0)$: $D=-16<0$, so it is a saddle point.\nAt $(1,1)$: $D=144-16=128>0$ and $f_{xx}=-12<0$, so it is a local maximum. The same holds at $(-1,-1)$.\nThe values are $f(1,1)=4-1-1=2$ and $f(-1,-1)=4-1-1=2$. So the local maximum value is\n$$\\boxed{2}$$"
+  },
+  {
+    "id": "267-11.7-11",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "multiple-choice",
+    "text": "A function $f(x,y)$ has continuous second partial derivatives and $\\nabla f(1,-2)=\\langle 0,0\\rangle$. At $(1,-2)$, $f_{xx}=4$, $f_{yy}=1$, and $f_{xy}=2$. Which conclusion does the Second Derivatives Test give at $(1,-2)$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$f$ has a local minimum at $(1,-2)$."
+      },
+      {
+        "label": "B",
+        "text": "The test is inconclusive at $(1,-2)$."
+      },
+      {
+        "label": "C",
+        "text": "$f$ has a saddle point at $(1,-2)$."
+      },
+      {
+        "label": "D",
+        "text": "$f$ has a local maximum at $(1,-2)$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Compute the discriminant $$D=f_{xx}f_{yy}-(f_{xy})^2=(4)(1)-(2)^2=4-4=0.$$ Since $D=0$, the Second Derivatives Test gives no information. Choice A comes from looking only at $f_{xx}>0$ and ignoring $D$. Choice C comes from wrongly using $D<0$. Choice D comes from a sign error. The correct answer is B."
+  },
+  {
+    "id": "267-11.7-12",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "multiple-choice",
+    "text": "Let $f(x,y)=3xy-x^2y-xy^2$. Which statement correctly describes all critical points of $f$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$(1,1)$ is a local minimum; $(0,0)$, $(3,0)$, and $(0,3)$ are saddle points."
+      },
+      {
+        "label": "B",
+        "text": "$(1,1)$ is a local maximum; $(0,0)$ is a local minimum; $(3,0)$ and $(0,3)$ are saddle points."
+      },
+      {
+        "label": "C",
+        "text": "The only critical points are $(0,0)$ and $(1,1)$; $(0,0)$ is a saddle point and $(1,1)$ is a local maximum."
+      },
+      {
+        "label": "D",
+        "text": "$(1,1)$ is a local maximum; $(0,0)$, $(3,0)$, and $(0,3)$ are saddle points."
+      }
+    ],
+    "answer": "D",
+    "solution": "Compute the first partials: $$f_x=3y-2xy-y^2=y(3-2x-y),\\qquad f_y=3x-x^2-2xy=x(3-x-2y).$$ Setting both to zero gives these cases. If $y=0$ and $x=0$, the point is $(0,0)$. If $y=0$ and $3-x-2y=0$, then $x=3$, giving $(3,0)$. If $3-2x-y=0$ and $x=0$, then $y=3$, giving $(0,3)$. If $2x+y=3$ and $x+2y=3$, then $x=y=1$, giving $(1,1)$.\n\nThe second partials are $$f_{xx}=-2y,\\quad f_{yy}=-2x,\\quad f_{xy}=3-2x-2y.$$ At $(0,0)$: $D=0\\cdot 0-3^2=-9<0$, a saddle. At $(3,0)$: $f_{xx}=0$, $f_{yy}=-6$, $f_{xy}=-3$, so $D=-9<0$, a saddle. At $(0,3)$: $f_{xx}=-6$, $f_{yy}=0$, $f_{xy}=-3$, so $D=-9<0$, a saddle. At $(1,1)$: $f_{xx}=-2$, $f_{yy}=-2$, $f_{xy}=-1$, so $D=4-1=3>0$ and $f_{xx}<0$, a local maximum. The correct answer is D."
+  },
+  {
+    "id": "267-11.7-13",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "free-response",
+    "text": "Find the absolute maximum value of $f(x,y)=x^2+2y^2-4x$ on the closed disk $x^2+y^2\\le 9$.",
+    "answer": "22",
+    "solution": "Interior: $f_x=2x-4=0$ and $f_y=4y=0$ give the critical point $(2,0)$, which lies in the disk, with $f(2,0)=4-8=-4$.\n\nBoundary: on $x^2+y^2=9$ we have $y^2=9-x^2$ with $-3\\le x\\le 3$, so $$g(x)=x^2+2(9-x^2)-4x=18-x^2-4x.$$ Then $g'(x)=-2x-4=0$ gives $x=-2$, and $g(-2)=18-4+8=22$. At the endpoints, $g(3)=18-9-12=-3$ and $g(-3)=18-9+12=21$.\n\nThe candidate values are $-4$, $22$, $-3$, and $21$, so the absolute maximum is $22$ (at $(-2,\\pm\\sqrt5)$). $$\\boxed{22}$$"
+  },
+  {
+    "id": "267-11.7-14",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "multiple-choice",
+    "text": "A closed rectangular box (with a top and a bottom) must have volume $64\\text{ cm}^3$. What is the minimum possible total surface area?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$48\\text{ cm}^2$"
+      },
+      {
+        "label": "B",
+        "text": "$96\\text{ cm}^2$"
+      },
+      {
+        "label": "C",
+        "text": "$112\\text{ cm}^2$"
+      },
+      {
+        "label": "D",
+        "text": "$128\\text{ cm}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the base be $x$ by $y$ and the height be $z=\\dfrac{64}{xy}$. The surface area is $$S=2xy+2xz+2yz=2xy+\\frac{128}{y}+\\frac{128}{x}.$$ Then $$S_x=2y-\\frac{128}{x^2}=0,\\qquad S_y=2x-\\frac{128}{y^2}=0.$$ So $x^2y=64$ and $xy^2=64$. Dividing gives $x=y$, so $x^3=64$ and $x=y=4$, hence $z=4$.\n\nAt $(4,4)$: $S_{xx}=\\frac{256}{x^3}=4$, $S_{yy}=4$, $S_{xy}=2$, so $D=16-4=12>0$ with $S_{xx}>0$, a local minimum. Since $S\\to\\infty$ as $x$ or $y\\to 0$ or $\\infty$, this is the absolute minimum. $$S=6\\cdot 4^2=96.$$ Choice A comes from treating the box as open-top ($3\\cdot 16$). Choice C comes from a non-cube box with dimensions $2,4,8$. The correct answer is B."
+  },
+  {
+    "id": "267-11.7-15",
+    "section": "§11.7. Minimum and Maximum Values",
+    "type": "multiple-choice",
+    "text": "Find the absolute maximum and absolute minimum values of $f(x,y)=xy-x-y$ on the closed rectangle $0\\le x\\le 4$, $0\\le y\\le 2$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Maximum $2$, minimum $-1$"
+      },
+      {
+        "label": "B",
+        "text": "Maximum $2$, minimum $-4$"
+      },
+      {
+        "label": "C",
+        "text": "Maximum $0$, minimum $-4$"
+      },
+      {
+        "label": "D",
+        "text": "Maximum $2$, minimum $-2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Interior: $f_x=y-1=0$ and $f_y=x-1=0$ give $(1,1)$, with $f(1,1)=1-1-1=-1$.\n\nBoundary: on $x=0$, $f=-y$, which ranges from $0$ to $-2$. On $x=4$, $f=4y-4-y=3y-4$, which ranges from $-4$ to $2$. On $y=0$, $f=-x$, which ranges from $0$ to $-4$. On $y=2$, $f=2x-x-2=x-2$, which ranges from $-2$ to $2$. These are linear, so extremes occur at the corners.\n\nCorner values: $f(0,0)=0$, $f(0,2)=-2$, $f(4,0)=-4$, $f(4,2)=2$. Comparing with the interior value $-1$, the maximum is $2$ at $(4,2)$ and the minimum is $-4$ at $(4,0)$. The correct answer is B."
+  }
+]

@@ -1,0 +1,320 @@
+[
+  {
+    "id": "267-11.1-1",
+    "section": "§11.1. Multivariable Functions",
+    "type": "free-response",
+    "text": "Let $f(x,y)=y\\sqrt{x+y^{2}}$. Evaluate the function at each point. Enter $f(5,2)$, $f(0,3)$, and $f(-3,2)$ in the blanks below.",
+    "solution": "Substitute each point into $f(x,y)=y\\sqrt{x+y^{2}}$.\n\n$f(5,2)=2\\sqrt{5+4}=2\\sqrt{9}=2\\cdot 3=6$.\n\n$f(0,3)=3\\sqrt{0+9}=3\\cdot 3=9$.\n\n$f(-3,2)=2\\sqrt{-3+4}=2\\sqrt{1}=2$.\n\nSo $f(5,2)=6$, $f(0,3)=9$, and $f(-3,2)=2$.",
+    "answer": [
+      {
+        "label": "f(5,2):",
+        "value": "6"
+      },
+      {
+        "label": "f(0,3):",
+        "value": "9"
+      },
+      {
+        "label": "f(-3,2):",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "267-11.1-2",
+    "section": "§11.1. Multivariable Functions",
+    "type": "free-response",
+    "text": "The level curves of $f(x,y)=3x^{2}+y^{2}$ are ellipses. The level curve of $f$ that passes through the point $(1,2)$ crosses the positive $x$-axis at a point $(a,0)$. Find $a$.",
+    "answer": "\\frac{\\sqrt{21}}{3}",
+    "solution": "The level curve through $(1,2)$ has constant value $c=f(1,2)=3(1)^{2}+2^{2}=7$, so its equation is $$3x^{2}+y^{2}=7.$$ On the $x$-axis we have $y=0$, so $3x^{2}=7$, which gives $x^{2}=\\frac{7}{3}$. Taking the positive root, $$a=\\sqrt{\\frac{7}{3}}=\\frac{\\sqrt{21}}{3}.$$ $$\\boxed{\\frac{\\sqrt{21}}{3}}$$"
+  },
+  {
+    "id": "267-11.1-3",
+    "section": "§11.1. Multivariable Functions",
+    "type": "multiple-choice",
+    "text": "Which description gives the domain of $f(x,y)=\\sqrt{4-x^{2}-y^{2}}+\\ln x$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The closed disk $x^{2}+y^{2}\\le 4$ (all of it)"
+      },
+      {
+        "label": "B",
+        "text": "The right half of the closed disk, $x^{2}+y^{2}\\le 4$ with $x\\ge 0$"
+      },
+      {
+        "label": "C",
+        "text": "The right half of the open disk, $x^{2}+y^{2}<4$ with $x>0$"
+      },
+      {
+        "label": "D",
+        "text": "The points with $x>0$ and $x^{2}+y^{2}\\le 4$: the right half of the closed disk, without the $y$-axis segment"
+      }
+    ],
+    "answer": "D",
+    "solution": "The square root requires $4-x^{2}-y^{2}\\ge 0$, that is $x^{2}+y^{2}\\le 4$, which is the closed disk of radius 2 (boundary included). The logarithm requires $x>0$, strictly, so the points on the $y$-axis are excluded. Both conditions together give $x>0$ and $x^{2}+y^{2}\\le 4$. Choice A ignores the logarithm. Choice B allows $x=0$, where $\\ln x$ is undefined. Choice C wrongly makes the circle boundary strict. The answer is D."
+  },
+  {
+    "id": "267-11.1-4",
+    "section": "§11.1. Multivariable Functions",
+    "type": "multiple-choice",
+    "text": "Consider the function $f(x,y)=x^{2}+y^{2}$ and its level curves $f(x,y)=c$ for $c=1,2,3,4$. Which statement describes these level curves correctly?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Concentric circles centered at the origin with radii $1,2,3,4$, which are equally spaced"
+      },
+      {
+        "label": "B",
+        "text": "Parallel lines that are equally spaced"
+      },
+      {
+        "label": "C",
+        "text": "Concentric circles centered at the origin with radii $\\sqrt{c}$, which get farther apart as $c$ increases"
+      },
+      {
+        "label": "D",
+        "text": "Concentric circles centered at the origin with radii $\\sqrt{c}$, which get closer together as $c$ increases"
+      }
+    ],
+    "answer": "D",
+    "solution": "The level curve $x^{2}+y^{2}=c$ is a circle centered at the origin with radius $\\sqrt{c}$. For $c=1,2,3,4$ the radii are $1,\\ \\sqrt{2}\\approx1.414,\\ \\sqrt{3}\\approx1.732,\\ 2$. The gaps between consecutive circles are approximately $0.414,\\ 0.318,\\ 0.268$, which decrease. So the circles get closer together as $c$ increases. Choice A treats the radius as $c$ and confuses it with the equally spaced radii of $\\sqrt{x^{2}+y^{2}}$. Choice B describes a linear function. Choice C has the spacing trend reversed. The answer is D."
+  },
+  {
+    "id": "267-11.1-5",
+    "section": "§11.1. Multivariable Functions",
+    "type": "free-response",
+    "text": "Let $f(x,y,z)=x^{2}+y^{2}+z^{2}-2x+4y$. The level surface of $f$ through the point $(1,0,2)$ is a sphere. Find the radius of this sphere.",
+    "answer": "2\\sqrt{2}",
+    "solution": "First find the level value: $f(1,0,2)=1+0+4-2+0=3$. The level surface is $$x^{2}+y^{2}+z^{2}-2x+4y=3.$$ Complete the square in $x$ and $y$: $$(x^{2}-2x+1)+(y^{2}+4y+4)+z^{2}=3+1+4=8,$$ so $$(x-1)^{2}+(y+2)^{2}+z^{2}=8.$$ This is a sphere centered at $(1,-2,0)$ with radius $\\sqrt{8}=2\\sqrt{2}$. $$\\boxed{2\\sqrt{2}}$$"
+  },
+  {
+    "id": "267-11.1-6",
+    "section": "§11.1. Multivariable Functions",
+    "type": "multiple-choice",
+    "text": "What is the range of the function $f(x,y)=\\sqrt{16-x^{2}-4y^{2}}$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$[0,16]$"
+      },
+      {
+        "label": "B",
+        "text": "$[-4,4]$"
+      },
+      {
+        "label": "C",
+        "text": "$(0,4)$"
+      },
+      {
+        "label": "D",
+        "text": "$[0,4]$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The function is defined when $16-x^{2}-4y^{2}\\ge 0$. On this domain, $x^{2}+4y^{2}\\ge 0$, so $16-x^{2}-4y^{2}\\le 16$, with equality at $(0,0)$. The expression $16-x^{2}-4y^{2}$ takes every value from $0$ (on the ellipse $x^{2}+4y^{2}=16$) up to $16$ (at the origin), by continuity. Taking the square root gives every value from $\\sqrt{0}=0$ to $\\sqrt{16}=4$. The square root is never negative, so the range is $[0,4]$. Choice A forgets the square root, choice B allows negative outputs, and choice C leaves out the endpoints, which are attained. The answer is D."
+  },
+  {
+    "id": "267-11.1-7",
+    "section": "§11.1. Multivariable Functions",
+    "type": "multiple-choice",
+    "text": "A contour map of a hill shows contours drawn at heights $100, 200, 300, \\dots$ meters. On the north side of the hill the contour lines are packed very close together. On the south side they are far apart. Which statement is correct?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The north side is steeper than the south side."
+      },
+      {
+        "label": "B",
+        "text": "The south side is steeper than the north side."
+      },
+      {
+        "label": "C",
+        "text": "The north side is nearly flat, and the south side is steep."
+      },
+      {
+        "label": "D",
+        "text": "The heights on the north side are greater than the heights on the south side at every point."
+      }
+    ],
+    "answer": "A",
+    "solution": "Consecutive contours differ by the same height change of $100$ meters. If the contours are close together, that height change happens over a short horizontal distance, so the slope is large and the terrain is steep. If the contours are far apart, the same height change takes a long horizontal distance, so the terrain is gentle. Therefore the north side, with closely spaced contours, is steeper. Choices B and C reverse this relationship. Choice D confuses spacing with height, since spacing says nothing about which side is higher. The answer is A."
+  },
+  {
+    "id": "267-11.1-8",
+    "section": "§11.1. Multivariable Functions",
+    "type": "select-all",
+    "text": "The table gives values of a function $f(x,y)$.\n$$\\begin{array}{c|ccc} & y=0 & y=1 & y=2\\\\ \\hline x=0 & 0 & 0 & 0\\\\ x=1 & 1 & 2 & 3\\\\ x=2 & 4 & 6 & 8\\\\ x=3 & 9 & 12 & 15\\end{array}$$\nWhich of the following statements are true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$f(2,1)=4$"
+      },
+      {
+        "label": "B",
+        "text": "For each fixed value of $y$ in the table, $f(x,y)$ increases as $x$ increases from $0$ to $3$."
+      },
+      {
+        "label": "C",
+        "text": "The points $(1,2)$ and $(2,1)$ lie on the same level curve of $f$."
+      },
+      {
+        "label": "D",
+        "text": "$f(3,1)<f(2,2)$"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "solution": "A: Row $x=2$, column $y=1$ gives $f(2,1)=6$, not $4$, so A is false. B: Column $y=0$ reads $0,1,4,9$. Column $y=1$ reads $0,2,6,12$. Column $y=2$ reads $0,3,8,15$. Each column increases going down, so B is true. C: $f(1,2)=3$ and $f(2,1)=6$ are different, so the points are on different level curves and C is false. D: $f(3,1)=12$ and $f(2,2)=8$, so $f(3,1)>f(2,2)$ and D is false. Only B is true."
+  },
+  {
+    "id": "267-11.1-9",
+    "section": "§11.1. Multivariable Functions",
+    "type": "select-all",
+    "text": "Let $f(x,y,z)=x^{2}+y^{2}-z^{2}$. Which of the following statements about the level surfaces $f(x,y,z)=c$ are true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "For $c=0$, the level surface is a sphere."
+      },
+      {
+        "label": "B",
+        "text": "For $c=0$, the level surface is a double cone with the $z$-axis as its axis."
+      },
+      {
+        "label": "C",
+        "text": "For $c=1$, the level surface is a hyperboloid of two sheets."
+      },
+      {
+        "label": "D",
+        "text": "For $c=-1$, the level surface is a hyperboloid of two sheets."
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "solution": "For $c=0$ the equation is $x^{2}+y^{2}=z^{2}$. Horizontal slices at height $z$ are circles of radius $|z|$, which grows linearly, and the surface passes through the origin. This is a double cone about the $z$-axis, so B is true and A is false (a sphere would need all three squares to have the same sign). For $c=1$ the equation is $x^{2}+y^{2}-z^{2}=1$, i.e. $x^{2}+y^{2}=1+z^{2}$. Every horizontal slice is a circle of radius at least $1$, and the surface is connected, so it is a hyperboloid of one sheet. C is false. For $c=-1$ the equation is $z^{2}=1+x^{2}+y^{2}$, which forces $|z|\\ge 1$. There are two separate pieces, one with $z\\ge 1$ and one with $z\\le -1$, so it is a hyperboloid of two sheets. D is true. The correct choices are B and D."
+  },
+  {
+    "id": "267-11.1-10",
+    "section": "§11.1. Multivariable Functions",
+    "type": "free-response",
+    "text": "A factory's production output is modeled by $P(L,K)=5\\sqrt{LK}$, where $L$ is the number of labor units and $K$ is the number of capital units. Consider the level curve of $P$ through the point $(L,K)=(4,9)$. Enter $P(4,9)$, then the value of $K$ on this level curve when $L=9$, then the value of $L$ on this level curve when $K=1$.",
+    "solution": "First, $P(4,9)=5\\sqrt{4\\cdot 9}=5\\cdot 6=30$. The level curve through $(4,9)$ is $5\\sqrt{LK}=30$, which gives $\\sqrt{LK}=6$ and so $LK=36$. When $L=9$, $9K=36$, so $K=4$. When $K=1$, $L\\cdot 1=36$, so $L=36$. The values are $P(4,9)=30$, $K=4$, and $L=36$.",
+    "answer": [
+      {
+        "label": "P(4, 9):",
+        "value": "30"
+      },
+      {
+        "label": "K when L = 9:",
+        "value": "4"
+      },
+      {
+        "label": "L when K = 1:",
+        "value": "36"
+      }
+    ]
+  },
+  {
+    "id": "267-11.1-11",
+    "section": "§11.1. Multivariable Functions",
+    "type": "free-response",
+    "text": "Let $g(x,y,z)=\\dfrac{xz}{y}+\\sqrt{x^{2}+y^{2}+z^{2}}$. Evaluate the function at each point. Enter $g(1,2,2)$, $g(2,-3,6)$, and $g(0,4,-3)$ in the blanks.",
+    "solution": "Substitute each point into $g$.\n\n$$g(1,2,2)=\\frac{(1)(2)}{2}+\\sqrt{1+4+4}=1+3=4.$$\n\n$$g(2,-3,6)=\\frac{(2)(6)}{-3}+\\sqrt{4+9+36}=-4+7=3.$$\n\n$$g(0,4,-3)=\\frac{(0)(-3)}{4}+\\sqrt{0+16+9}=0+5=5.$$\n\nSo $g(1,2,2)=4$, $g(2,-3,6)=3$, and $g(0,4,-3)=5$.",
+    "answer": [
+      {
+        "label": "g(1,2,2):",
+        "value": "4"
+      },
+      {
+        "label": "g(2,-3,6):",
+        "value": "3"
+      },
+      {
+        "label": "g(0,4,-3):",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "id": "267-11.1-12",
+    "section": "§11.1. Multivariable Functions",
+    "type": "free-response",
+    "text": "Let $f(x,y)=3x+4y$. Its level curves $f(x,y)=c$ are parallel lines. Find the perpendicular distance between the level curve $f(x,y)=5$ and the level curve $f(x,y)=20$.",
+    "answer": "3",
+    "solution": "The level curves are the lines $3x+4y=5$ and $3x+4y=20$. These are parallel, with common normal vector $\\langle 3,4\\rangle$ of length $\\sqrt{3^2+4^2}=5$.\n\nFor parallel lines $ax+by=c_1$ and $ax+by=c_2$, the distance is\n$$\\frac{|c_2-c_1|}{\\sqrt{a^2+b^2}}=\\frac{|20-5|}{5}=3.$$\n\nCheck: the point $(5/3,0)$ lies on the first line. Its distance to $3x+4y-20=0$ is $\\frac{|5-20|}{5}=3$.\n\n$$\\boxed{3}$$"
+  },
+  {
+    "id": "267-11.1-13",
+    "section": "§11.1. Multivariable Functions",
+    "type": "select-all",
+    "text": "Let $f(x,y)=y-x^{2}$. Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Each level curve $f(x,y)=c$ is a parabola opening upward with vertex $(0,c)$."
+      },
+      {
+        "label": "B",
+        "text": "The level curve of $f$ through the point $(2,1)$ is $y=x^{2}+1$."
+      },
+      {
+        "label": "C",
+        "text": "Each level curve of $f$ is a circle centered at the origin."
+      },
+      {
+        "label": "D",
+        "text": "The range of $f$ is $[0,\\infty)$."
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "solution": "Setting $f(x,y)=c$ gives $y-x^2=c$, that is $y=x^2+c$. This is an upward-opening parabola with vertex $(0,c)$, so A is true.\n\nB: $f(2,1)=1-4=-3$, so the level curve through $(2,1)$ is $y=x^2-3$, not $y=x^2+1$. B is false (it comes from using the $y$-value as $c$).\n\nC: The level curves are parabolas, not circles. C is false.\n\nD: For any real $c$, the point $(0,c)$ gives $f(0,c)=c$, so the range is all real numbers, not $[0,\\infty)$. D is false.\n\nThe only correct statement is A."
+  },
+  {
+    "id": "267-11.1-14",
+    "section": "§11.1. Multivariable Functions",
+    "type": "free-response",
+    "text": "Let $f(x,y,z)=2z-x^{2}-y^{2}$. The level surface of $f$ through the point $(1,2,3)$ is a paraboloid. Enter the constant $c$ for which this surface is $f(x,y,z)=c$, then the $z$-coordinate of the point on the surface with $x=0$ and $y=0$, then the radius of the circle in which the surface meets the plane $z=5$.",
+    "solution": "Compute $c=f(1,2,3)=2(3)-1-4=1$. The level surface is $2z-x^2-y^2=1$, i.e. $z=\\frac{x^2+y^2+1}{2}$.\n\nWith $x=y=0$: $2z=1$, so $z=\\frac12$.\n\nWith $z=5$: $10-x^2-y^2=1$, so $x^2+y^2=9$, a circle of radius $3$.\n\nSo $c=1$, the $z$-value is $\\frac12$, and the radius is $3$.",
+    "answer": [
+      {
+        "label": "c:",
+        "value": "1"
+      },
+      {
+        "label": "z when x=0, y=0:",
+        "value": "\\frac{1}{2}"
+      },
+      {
+        "label": "Radius at z=5:",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "267-11.1-15",
+    "section": "§11.1. Multivariable Functions",
+    "type": "free-response",
+    "text": "The table gives values of a function $f(x,y)=ax-y^{2}$, where $a$ is a constant.\n$$\\begin{array}{c|cccc} & y=0 & y=1 & y=2 & y=3\\\\ \\hline x=0 & 0 & -1 & -4 & -9\\\\ x=1 & 3 & 2 & -1 & -6\\\\ x=2 & 6 & 5 & 2 & -3\\\\ x=3 & 9 & 8 & 5 & 0\\end{array}$$\nEnter the constant $a$, then the value $f(2,3)$ read from the table, then the value $f(5,4)$ computed from the formula.",
+    "solution": "From the table, $f(1,0)=3$. Since $f(1,0)=a(1)-0^2=a$, we get $a=3$. Thus $f(x,y)=3x-y^2$. This matches the other entries, for example $f(3,2)=9-4=5$.\n\nThe entry in row $x=2$, column $y=3$ is $-3$, so $f(2,3)=-3$. Check: $6-9=-3$.\n\nFinally $f(5,4)=3(5)-4^2=15-16=-1$.\n\nSo $a=3$, $f(2,3)=-3$, and $f(5,4)=-1$.",
+    "answer": [
+      {
+        "label": "a:",
+        "value": "3"
+      },
+      {
+        "label": "f(2,3):",
+        "value": "-3"
+      },
+      {
+        "label": "f(5,4):",
+        "value": "-1"
+      }
+    ]
+  }
+]

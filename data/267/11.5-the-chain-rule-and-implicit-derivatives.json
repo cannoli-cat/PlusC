@@ -1,0 +1,323 @@
+[
+  {
+    "id": "267-11.5-1",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "free-response",
+    "text": "Let $z = x^2 y$, where $x = 2t$ and $y = t^2 + 1$. Use the chain rule to find $\\frac{dz}{dt}$ at $t = 1$.",
+    "answer": "24",
+    "solution": "By the chain rule, $$\\frac{dz}{dt} = \\frac{\\partial z}{\\partial x}\\frac{dx}{dt} + \\frac{\\partial z}{\\partial y}\\frac{dy}{dt}.$$ Here $\\frac{\\partial z}{\\partial x} = 2xy$, $\\frac{\\partial z}{\\partial y} = x^2$, $\\frac{dx}{dt} = 2$, and $\\frac{dy}{dt} = 2t$. At $t=1$ we have $x = 2$ and $y = 2$. So $$\\frac{dz}{dt} = 2(2)(2)(2) + (2)^2(2) = 16 + 8 = 24.$$ $$\\boxed{24}$$"
+  },
+  {
+    "id": "267-11.5-2",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "The curve $x^2 + xy + y^2 = 7$ passes through the point $(1, 2)$. What is the slope of the tangent line to the curve at $(1,2)$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\frac{4}{5}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\frac{5}{4}$"
+      },
+      {
+        "label": "C",
+        "text": "$-\\frac{5}{4}$"
+      },
+      {
+        "label": "D",
+        "text": "$-\\frac{4}{5}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Check the point: $1 + 2 + 4 = 7$. Let $F(x,y) = x^2 + xy + y^2 - 7$. Then $F_x = 2x + y$ and $F_y = x + 2y$. At $(1,2)$, $F_x = 4$ and $F_y = 5$. Implicit differentiation gives $$\\frac{dy}{dx} = -\\frac{F_x}{F_y} = -\\frac{4}{5}.$$ Choice A drops the negative sign, choice B drops the sign and inverts the ratio, and choice C inverts the ratio. The answer is D."
+  },
+  {
+    "id": "267-11.5-3",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "Let $z = f(x,y)$ with $x = s^2 t$ and $y = s + t^2$. Suppose $f_x(1,2) = 3$ and $f_y(1,2) = -1$. Find $\\frac{\\partial z}{\\partial s}$ at $(s,t) = (1,1)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$5$"
+      },
+      {
+        "label": "B",
+        "text": "$7$"
+      },
+      {
+        "label": "C",
+        "text": "$1$"
+      },
+      {
+        "label": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $(s,t) = (1,1)$ we get $x = 1$ and $y = 2$, so the given partial derivatives apply. The chain rule gives $$\\frac{\\partial z}{\\partial s} = f_x \\frac{\\partial x}{\\partial s} + f_y \\frac{\\partial y}{\\partial s}.$$ Here $\\frac{\\partial x}{\\partial s} = 2st = 2$ and $\\frac{\\partial y}{\\partial s} = 1$. So $$\\frac{\\partial z}{\\partial s} = 3(2) + (-1)(1) = 5.$$ Choice B has a sign error ($6+1$). Choice C is $\\frac{\\partial z}{\\partial t}$, which uses the $t$-derivatives instead. Choice D omits $\\frac{\\partial x}{\\partial s}$ and computes $3 + (-1)$. The answer is A."
+  },
+  {
+    "id": "267-11.5-4",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "The surface $xy + yz + zx = 11$ passes through the point $(1,2,3)$. Treating $z$ as a function of $x$ and $y$, find $\\frac{\\partial z}{\\partial x}$ at $(1,2,3)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-\\frac{5}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\frac{5}{3}$"
+      },
+      {
+        "label": "C",
+        "text": "$-\\frac{3}{5}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{3}{5}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Check the point: $2 + 6 + 3 = 11$. Let $F(x,y,z) = xy + yz + zx - 11$. Then $F_x = y + z$ and $F_z = y + x$. At $(1,2,3)$, $F_x = 5$ and $F_z = 3$. Implicit differentiation gives $$\\frac{\\partial z}{\\partial x} = -\\frac{F_x}{F_z} = -\\frac{5}{3}.$$ Choice B drops the sign, choice C inverts the ratio, and choice D does both. The answer is A."
+  },
+  {
+    "id": "267-11.5-5",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "free-response",
+    "text": "A right circular cylinder has radius $r$ and height $h$. At a certain instant $r = 10$ cm and $h = 20$ cm. The radius is increasing at $2$ cm/s and the height is decreasing at $3$ cm/s. Find the rate of change of the volume $V = \\pi r^2 h$ and the rate of change of the total surface area $S = 2\\pi r^2 + 2\\pi r h$ (including both circular ends) at that instant. Give each rate as a number in terms of $\\pi$, with no units. Positive means increasing.",
+    "solution": "Differentiate with respect to time using the chain rule, with $\\frac{dr}{dt} = 2$ and $\\frac{dh}{dt} = -3$. For the volume, $$\\frac{dV}{dt} = 2\\pi r h \\frac{dr}{dt} + \\pi r^2 \\frac{dh}{dt} = 2\\pi(10)(20)(2) + \\pi(100)(-3) = 800\\pi - 300\\pi = 500\\pi.$$ For the surface area, $$\\frac{dS}{dt} = (4\\pi r + 2\\pi h)\\frac{dr}{dt} + 2\\pi r \\frac{dh}{dt} = (40\\pi + 40\\pi)(2) + 20\\pi(-3) = 160\\pi - 60\\pi = 100\\pi.$$ So $\\frac{dV}{dt} = 500\\pi$ and $\\frac{dS}{dt} = 100\\pi$.",
+    "answer": [
+      {
+        "label": "dV/dt:",
+        "value": "500\\pi"
+      },
+      {
+        "label": "dS/dt:",
+        "value": "100\\pi"
+      }
+    ]
+  },
+  {
+    "id": "267-11.5-6",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "free-response",
+    "text": "Let $z = x^2 + xy$, where $x = st$ and $y = s - t$. Use the chain rule to find the partial derivatives of $z$ with respect to $s$ and $t$ at $(s,t) = (2,1)$. Enter $\\frac{\\partial z}{\\partial s}$ in the first blank and $\\frac{\\partial z}{\\partial t}$ in the second blank.",
+    "solution": "At $(s,t) = (2,1)$ we have $x = st = 2$ and $y = s - t = 1$. The partial derivatives of $z$ are $$z_x = 2x + y = 5, \\qquad z_y = x = 2.$$ The inner derivatives are $x_s = t = 1$, $x_t = s = 2$, $y_s = 1$, $y_t = -1$. By the chain rule, $$\\frac{\\partial z}{\\partial s} = z_x x_s + z_y y_s = 5(1) + 2(1) = 7,$$ $$\\frac{\\partial z}{\\partial t} = z_x x_t + z_y y_t = 5(2) + 2(-1) = 8.$$ So $\\frac{\\partial z}{\\partial s} = 7$ and $\\frac{\\partial z}{\\partial t} = 8$.",
+    "answer": [
+      {
+        "label": "dz/ds:",
+        "value": "7"
+      },
+      {
+        "label": "dz/dt:",
+        "value": "8"
+      }
+    ]
+  },
+  {
+    "id": "267-11.5-7",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "free-response",
+    "text": "The curve $x^3 + y^3 = 6xy$ passes through the point $(3,3)$. Use implicit differentiation to find $\\frac{dy}{dx}$ at $(3,3)$.",
+    "answer": "-1",
+    "solution": "Let $F(x,y) = x^3 + y^3 - 6xy$. Then $$F_x = 3x^2 - 6y, \\qquad F_y = 3y^2 - 6x.$$ At $(3,3)$, $F_x = 27 - 18 = 9$ and $F_y = 27 - 18 = 9$. Therefore $$\\frac{dy}{dx} = -\\frac{F_x}{F_y} = -\\frac{9}{9} = -1.$$ $$\\boxed{-1}$$"
+  },
+  {
+    "id": "267-11.5-8",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "free-response",
+    "text": "Two resistors with resistances $R_1$ and $R_2$ (in ohms) are connected in parallel, so the total resistance $R$ satisfies $$\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}.$$ At a certain instant $R_1 = 100$ and $R_2 = 200$. At that instant $R_1$ is increasing at $0.3$ ohms per second and $R_2$ is increasing at $0.2$ ohms per second. Find the rate of change of $R$ at that instant, in ohms per second. Give the answer as a number with no units.",
+    "answer": "\\frac{7}{45}",
+    "solution": "First find $R$: $$\\frac{1}{R} = \\frac{1}{100} + \\frac{1}{200} = \\frac{3}{200}, \\quad\\text{so } R = \\frac{200}{3}.$$ Differentiate $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$ with respect to $t$: $$-\\frac{1}{R^2}\\frac{dR}{dt} = -\\frac{1}{R_1^2}\\frac{dR_1}{dt} - \\frac{1}{R_2^2}\\frac{dR_2}{dt}.$$ So $$\\frac{dR}{dt} = R^2\\left(\\frac{R_1'}{R_1^2} + \\frac{R_2'}{R_2^2}\\right).$$ Substituting values, $$\\frac{R_1'}{R_1^2} = \\frac{0.3}{10000} = 0.00003, \\qquad \\frac{R_2'}{R_2^2} = \\frac{0.2}{40000} = 0.000005.$$ The sum is $0.000035$. Since $R^2 = \\frac{40000}{9}$, $$\\frac{dR}{dt} = \\frac{40000}{9}(0.000035) = \\frac{1.4}{9} = \\frac{7}{45}.$$ $$\\boxed{\\frac{7}{45}}$$"
+  },
+  {
+    "id": "267-11.5-9",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "select-all",
+    "text": "Let $w = f(x,y,z)$ where $f$ has continuous partial derivatives, $x = x(s,t)$, $y = y(s,t)$, and $z = z(t)$ depends only on $t$. Which of the following statements are correct? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{\\partial w}{\\partial s} = \\dfrac{\\partial f}{\\partial x}\\dfrac{\\partial x}{\\partial s} + \\dfrac{\\partial f}{\\partial y}\\dfrac{\\partial y}{\\partial s}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{\\partial w}{\\partial t} = \\dfrac{\\partial f}{\\partial x}\\dfrac{\\partial x}{\\partial t} + \\dfrac{\\partial f}{\\partial y}\\dfrac{\\partial y}{\\partial t}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{\\partial w}{\\partial s} = \\dfrac{\\partial f}{\\partial x}\\dfrac{\\partial x}{\\partial s} + \\dfrac{\\partial f}{\\partial y}\\dfrac{\\partial y}{\\partial s} + \\dfrac{\\partial f}{\\partial z}\\dfrac{dz}{dt}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{\\partial w}{\\partial t} = \\dfrac{\\partial f}{\\partial x}\\dfrac{\\partial x}{\\partial t} + \\dfrac{\\partial f}{\\partial y}\\dfrac{\\partial y}{\\partial t} + \\dfrac{\\partial f}{\\partial z}\\dfrac{dz}{dt}$"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "solution": "The tree diagram has $w$ branching to $x$, $y$, $z$. The variables $x$ and $y$ each branch to $s$ and $t$, while $z$ branches only to $t$. Each path from $w$ to a given variable contributes one product. For $\\frac{\\partial w}{\\partial s}$ the paths go through $x$ and $y$ only, because $z$ does not depend on $s$. So $\\frac{\\partial w}{\\partial s} = f_x x_s + f_y y_s$, which makes A correct and C incorrect (C adds a term that should not be there). For $\\frac{\\partial w}{\\partial t}$ the paths go through $x$, $y$, and $z$, so $\\frac{\\partial w}{\\partial t} = f_x x_t + f_y y_t + f_z \\frac{dz}{dt}$. This makes D correct and B incorrect (B omits the $z$ path). The correct choices are A and D."
+  },
+  {
+    "id": "267-11.5-10",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "The surface $x^2 y + z^3 + yz = 5$ passes through the point $(1,2,1)$. Treating $z$ as a function of $x$ and $y$, find $\\frac{\\partial z}{\\partial y}$ at $(1,2,1)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{2}{5}$"
+      },
+      {
+        "label": "B",
+        "text": "$-\\dfrac{2}{5}$"
+      },
+      {
+        "label": "C",
+        "text": "$-\\dfrac{5}{2}$"
+      },
+      {
+        "label": "D",
+        "text": "$-\\dfrac{4}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $F(x,y,z) = x^2 y + z^3 + yz - 5$. Then $$F_y = x^2 + z, \\qquad F_z = 3z^2 + y.$$ At $(1,2,1)$, $F_y = 1 + 1 = 2$ and $F_z = 3 + 2 = 5$. Therefore $$\\frac{\\partial z}{\\partial y} = -\\frac{F_y}{F_z} = -\\frac{2}{5}.$$ Choice A drops the negative sign. Choice C inverts the ratio. Choice D is $\\frac{\\partial z}{\\partial x} = -\\frac{F_x}{F_z} = -\\frac{2xy}{5} = -\\frac{4}{5}$, the wrong partial derivative. The correct answer is B."
+  },
+  {
+    "id": "267-11.5-11",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "Let $z = \\sqrt{x^2 + y^2}$, where $x = 3t$ and $y = 4t^2$. Find $\\frac{dz}{dt}$ at $t = 1$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\frac{11}{5}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\frac{41}{5}$"
+      },
+      {
+        "label": "C",
+        "text": "$41$"
+      },
+      {
+        "label": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the chain rule, $$\\frac{dz}{dt} = \\frac{\\partial z}{\\partial x}\\frac{dx}{dt} + \\frac{\\partial z}{\\partial y}\\frac{dy}{dt} = \\frac{x}{\\sqrt{x^2+y^2}}\\cdot 3 + \\frac{y}{\\sqrt{x^2+y^2}}\\cdot 8t.$$ At $t = 1$: $x = 3$, $y = 4$, $\\sqrt{x^2+y^2} = 5$, $\\frac{dx}{dt} = 3$, $\\frac{dy}{dt} = 8$. So $$\\frac{dz}{dt} = \\frac{3}{5}\\cdot 3 + \\frac{4}{5}\\cdot 8 = \\frac{9}{5} + \\frac{32}{5} = \\frac{41}{5}.$$ Choice A comes from dropping the factors $x$ and $y$ in the numerators. Choice C forgets to divide by $\\sqrt{x^2+y^2}$. Choice D uses $\\frac{dy}{dt} = 4t$ instead of $8t$. The correct answer is B."
+  },
+  {
+    "id": "267-11.5-12",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "Let $z = x^2 \\ln y$, where $x = \\frac{s}{t}$ and $y = st$. Find $\\frac{\\partial z}{\\partial t}$ at $(s,t) = (2,1)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$4 + 8\\ln 2$"
+      },
+      {
+        "label": "B",
+        "text": "$4 - 8\\ln 2$"
+      },
+      {
+        "label": "C",
+        "text": "$8\\ln 2 - 4$"
+      },
+      {
+        "label": "D",
+        "text": "$4 - 4\\ln 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $(s,t) = (2,1)$ we have $x = 2$ and $y = 2$. The partial derivatives of $z$ are $$z_x = 2x\\ln y = 4\\ln 2, \\qquad z_y = \\frac{x^2}{y} = \\frac{4}{2} = 2.$$ The inner derivatives are $$\\frac{\\partial x}{\\partial t} = -\\frac{s}{t^2} = -2, \\qquad \\frac{\\partial y}{\\partial t} = s = 2.$$ By the chain rule, $$\\frac{\\partial z}{\\partial t} = z_x \\frac{\\partial x}{\\partial t} + z_y\\frac{\\partial y}{\\partial t} = (4\\ln 2)(-2) + (2)(2) = 4 - 8\\ln 2.$$ Choice A drops the negative sign on $\\frac{\\partial x}{\\partial t}$. Choice C flips the overall sign. Choice D uses $\\frac{\\partial x}{\\partial t} = -1$. The correct answer is B."
+  },
+  {
+    "id": "267-11.5-13",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "Let $w = f(x,y,z)$, where $x$, $y$, $z$ are all differentiable functions of $t$. At $t = 1$ the following values are known: $\\frac{dx}{dt} = 2$, $\\frac{dy}{dt} = -1$, $\\frac{dz}{dt} = 4$, and at the corresponding point $f_x = 3$, $f_y = 5$, $f_z = -2$. Find $\\frac{dw}{dt}$ at $t = 1$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-7$"
+      },
+      {
+        "label": "B",
+        "text": "$9$"
+      },
+      {
+        "label": "C",
+        "text": "$7$"
+      },
+      {
+        "label": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The tree diagram for $w$ has three branches, one through each of $x$, $y$, $z$, each ending in $t$. So $$\\frac{dw}{dt} = f_x\\frac{dx}{dt} + f_y\\frac{dy}{dt} + f_z\\frac{dz}{dt} = (3)(2) + (5)(-1) + (-2)(4) = 6 - 5 - 8 = -7.$$ Choice B makes a sign error on the $z$ term ($6 - 5 + 8$). Choice C flips the overall sign. Choice D omits the $z$ branch entirely. The correct answer is A."
+  },
+  {
+    "id": "267-11.5-14",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "The curve $x^2 + 3xy - y^3 = 9$ passes through the point $(2,1)$. Find the slope of the tangent line to the curve at $(2,1)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\frac{7}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$-\\frac{7}{3}$"
+      },
+      {
+        "label": "C",
+        "text": "$-\\frac{3}{7}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\frac{3}{7}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $F(x,y) = x^2 + 3xy - y^3 - 9$. Then $F_x = 2x + 3y$ and $F_y = 3x - 3y^2$. At $(2,1)$: $F_x = 4 + 3 = 7$ and $F_y = 6 - 3 = 3$. Implicit differentiation gives $$\\frac{dy}{dx} = -\\frac{F_x}{F_y} = -\\frac{7}{3}.$$ Choice A forgets the negative sign. Choice C inverts the ratio. Choice D both inverts the ratio and forgets the sign. The correct answer is B."
+  },
+  {
+    "id": "267-11.5-15",
+    "section": "§11.5. The Chain Rule and Implicit Derivatives",
+    "type": "multiple-choice",
+    "text": "A sealed container of gas satisfies the law $PV = 10T$, where $P$ is pressure in kPa, $V$ is volume in liters, and $T$ is temperature in kelvins. At a certain instant $T = 300$ K and $V = 15$ L. At that instant the volume is increasing at $0.5$ L/s and the temperature is increasing at $2$ K/s. Find the rate of change of the pressure $\\frac{dP}{dt}$ at that instant, in kPa/s.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-\\frac{16}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$8$"
+      },
+      {
+        "label": "C",
+        "text": "$\\frac{4}{3}$"
+      },
+      {
+        "label": "D",
+        "text": "$-80$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At the instant, $P = \\frac{10T}{V} = \\frac{10\\cdot 300}{15} = 200$. Differentiate $PV = 10T$ with respect to $t$ using the product rule: $$P'V + PV' = 10T'.$$ Substituting: $$P'(15) + 200(0.5) = 10(2) \\implies 15P' + 100 = 20 \\implies P' = \\frac{-80}{15} = -\\frac{16}{3}.$$ Choice B has a sign error ($20 + 100$ over $15$). Choice C ignores the change in volume. Choice D forgets to divide by $V = 15$. The correct answer is A."
+  }
+]

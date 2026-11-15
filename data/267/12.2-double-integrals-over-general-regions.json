@@ -1,0 +1,364 @@
+[
+  {
+    "id": "267-12.2-1",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "multiple-choice",
+    "text": "Let $R$ be the region in the first quadrant bounded by the curves $y=x^2$ and $y=2x$. Which iterated integral equals $\\iint_R xy\\,dA$ when the integration is done first with respect to $x$ and then with respect to $y$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^4\\int_{\\sqrt{y}}^{y/2} xy\\,dx\\,dy$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^2\\int_{y/2}^{\\sqrt{y}} xy\\,dx\\,dy$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^4\\int_{y^2}^{2y} xy\\,dx\\,dy$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^4\\int_{y/2}^{\\sqrt{y}} xy\\,dx\\,dy$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The curves meet where $x^2=2x$, so $x=0$ or $x=2$, giving the points $(0,0)$ and $(2,4)$. For $0\\le x\\le 2$ we have $x^2\\le y\\le 2x$, so $y$ ranges from $0$ to $4$ over the region. Fix $y$ between $0$ and $4$ and solve each curve for $x$: the line $y=2x$ gives $x=y/2$, and the parabola $y=x^2$ gives $x=\\sqrt{y}$. For $0\\le y\\le 4$ we have $y/2\\le\\sqrt{y}$, so the region is the set $0\\le y\\le 4$, $y/2\\le x\\le\\sqrt{y}$. Therefore $$\\iint_R xy\\,dA=\\int_0^4\\int_{y/2}^{\\sqrt{y}} xy\\,dx\\,dy,$$ which is choice D."
+  },
+  {
+    "id": "267-12.2-2",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "multiple-choice",
+    "text": "Evaluate $$\\int_0^1\\int_x^1 e^{y^2}\\,dy\\,dx.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{e-1}{2}$"
+      },
+      {
+        "label": "B",
+        "text": "$e-1$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{e+1}{2}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{e}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The inner integral $\\int e^{y^2}\\,dy$ has no elementary antiderivative, so we reverse the order. The region is $0\\le x\\le 1$, $x\\le y\\le 1$, which is the triangle with vertices $(0,0)$, $(0,1)$, $(1,1)$. Described the other way, it is $0\\le y\\le 1$, $0\\le x\\le y$. Then $$\\int_0^1\\int_0^y e^{y^2}\\,dx\\,dy=\\int_0^1 y e^{y^2}\\,dy.$$ With $u=y^2$, $du=2y\\,dy$, this becomes $$\\frac12\\int_0^1 e^{u}\\,du=\\frac12(e-1).$$ The answer is $\\dfrac{e-1}{2}$, choice A."
+  },
+  {
+    "id": "267-12.2-3",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "multiple-choice",
+    "text": "Find the volume of the solid in the first octant bounded by the coordinate planes and the plane $2x+y+z=4$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{8}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{32}{3}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{16}{3}$"
+      },
+      {
+        "label": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The solid lies under the plane $z=4-2x-y$ and above the triangle in the $xy$-plane where $z\\ge 0$, $x\\ge 0$, $y\\ge 0$. That triangle has vertices $(0,0)$, $(2,0)$, $(0,4)$, so it is described by $0\\le x\\le 2$, $0\\le y\\le 4-2x$. Then $$V=\\int_0^2\\int_0^{4-2x}(4-2x-y)\\,dy\\,dx.$$ The inner integral is $$\\left[(4-2x)y-\\frac{y^2}{2}\\right]_0^{4-2x}=\\frac{(4-2x)^2}{2}.$$ Then $$V=\\int_0^2\\frac{(4-2x)^2}{2}\\,dx.$$ Let $u=4-2x$, so $dx=-du/2$; when $x=0$, $u=4$ and when $x=2$, $u=0$. Thus $$V=\\int_0^4\\frac{u^2}{2}\\cdot\\frac{du}{2}=\\frac14\\cdot\\frac{64}{3}=\\frac{16}{3}.$$ This matches the tetrahedron formula $\\frac{abc}{6}=\\frac{2\\cdot4\\cdot4}{6}=\\frac{16}{3}$. The answer is choice C."
+  },
+  {
+    "id": "267-12.2-4",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "multiple-choice",
+    "text": "The sum of two iterated integrals $$\\int_0^1\\int_0^{x} f(x,y)\\,dy\\,dx+\\int_1^2\\int_0^{2-x} f(x,y)\\,dy\\,dx$$ can be written as a single iterated integral by reversing the order of integration. Which one is it?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^1\\int_y^{2+y} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^1\\int_y^{2-y} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^2\\int_y^{2-y} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^1\\int_0^{2-y} f(x,y)\\,dx\\,dy$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first integral covers the region $0\\le x\\le 1$, $0\\le y\\le x$, below the line $y=x$. The second covers $1\\le x\\le 2$, $0\\le y\\le 2-x$, below the line $y=2-x$. Together they form the triangle with vertices $(0,0)$, $(2,0)$, $(1,1)$. The largest value of $y$ is $1$, at the vertex $(1,1)$. For a fixed $y$ with $0\\le y\\le 1$, $x$ runs from the line $y=x$, so $x=y$, to the line $y=2-x$, so $x=2-y$. Thus $$\\int_0^1\\int_y^{2-y} f(x,y)\\,dx\\,dy,$$ which is choice B."
+  },
+  {
+    "id": "267-12.2-5",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "free-response",
+    "text": "Let $R$ be the region enclosed by the parabola $y=x^2$ and the line $y=x+2$. Find the $x$-coordinate of the left intersection point, the $x$-coordinate of the right intersection point, and the area of $R$, computed as the double integral $\\iint_R 1\\,dA$.",
+    "solution": "Set $x^2=x+2$, so $x^2-x-2=0$, which factors as $(x-2)(x+1)=0$. The intersections are at $x=-1$ and $x=2$. On $-1\\le x\\le 2$ the line lies above the parabola, so $R$ is $-1\\le x\\le 2$, $x^2\\le y\\le x+2$. Then $$A=\\int_{-1}^{2}\\int_{x^2}^{x+2}dy\\,dx=\\int_{-1}^{2}(x+2-x^2)\\,dx=\\left[\\frac{x^2}{2}+2x-\\frac{x^3}{3}\\right]_{-1}^{2}.$$ At $x=2$ the value is $2+4-\\frac83=\\frac{10}{3}$. At $x=-1$ the value is $\\frac12-2+\\frac13=-\\frac76$. The difference is $\\frac{10}{3}+\\frac76=\\frac{27}{6}=\\frac92$. The left x-value is $-1$, the right x-value is $2$, and the area is $\\frac{9}{2}$.",
+    "answer": [
+      {
+        "label": "Left x-value:",
+        "value": "-1"
+      },
+      {
+        "label": "Right x-value:",
+        "value": "2"
+      },
+      {
+        "label": "Area:",
+        "value": "\\frac{9}{2}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.2-6",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "select-all",
+    "text": "Let $R$ be the triangle with vertices $(0,0)$, $(3,0)$, and $(0,2)$. Select all of the following that equal the area of $R$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$$\\int_0^3\\int_0^{2-\\frac{2}{3}x}1\\,dy\\,dx$$"
+      },
+      {
+        "label": "B",
+        "text": "$$\\int_0^2\\int_0^{2-\\frac{2}{3}y}1\\,dx\\,dy$$"
+      },
+      {
+        "label": "C",
+        "text": "$$\\int_0^2\\int_0^{3-\\frac{3}{2}y}1\\,dx\\,dy$$"
+      },
+      {
+        "label": "D",
+        "text": "$$\\int_0^3\\left(2-\\frac{2}{3}x\\right)dx$$"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "solution": "The hypotenuse joins $(3,0)$ and $(0,2)$, so it lies on the line $\\frac{x}{3}+\\frac{y}{2}=1$. Equivalently $y=2-\\frac{2}{3}x$ or $x=3-\\frac{3}{2}y$. The area of the triangle is $\\frac12\\cdot 3\\cdot 2=3$.\n\nA: for $0\\le x\\le 3$, $y$ runs from $0$ to $2-\\frac23x$. This describes $R$ correctly. The inner integral is $2-\\frac23x$, and $\\int_0^3\\left(2-\\frac23x\\right)dx=6-3=3$. Correct.\n\nB: here the $x$-limit uses $2-\\frac23y$, which mixes the two forms of the line. The integral is $\\int_0^2\\left(2-\\frac23y\\right)dy=4-\\frac43=\\frac83\\ne 3$. Incorrect.\n\nC: for $0\\le y\\le 2$, $x$ runs from $0$ to $3-\\frac32y$. The integral is $\\int_0^2\\left(3-\\frac32y\\right)dy=6-3=3$. Correct.\n\nD: this is exactly the inner integral of A, evaluated: $\\int_0^3\\left(2-\\frac23x\\right)dx=3$. Correct.\n\nThe correct choices are A, C, and D."
+  },
+  {
+    "id": "267-12.2-7",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "select-all",
+    "text": "Let $f$ be continuous and let $$I=\\int_0^4\\int_{\\sqrt{y}}^{2}f(x,y)\\,dx\\,dy.$$ Select all of the following statements that are true.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$$I=\\int_0^2\\int_0^{x^2}f(x,y)\\,dy\\,dx$$"
+      },
+      {
+        "label": "B",
+        "text": "$$I=\\int_0^2\\int_{x^2}^{4}f(x,y)\\,dy\\,dx$$"
+      },
+      {
+        "label": "C",
+        "text": "$$I=\\int_0^4\\int_0^{y^2}f(x,y)\\,dy\\,dx$$"
+      },
+      {
+        "label": "D",
+        "text": "$I=\\iint_R f(x,y)\\,dA$, where $R$ is the region in the first quadrant bounded by the parabola $y=x^2$, the $x$-axis, and the line $x=2$."
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "solution": "The limits $0\\le y\\le 4$ and $\\sqrt y\\le x\\le 2$ describe a region $R$. The condition $x\\ge\\sqrt y$ means $y\\le x^2$ (with $x\\ge 0$). The condition $y\\ge 0$ gives the lower bound, and $y\\le 4$ is implied by $x\\le 2$. So $R$ is the region with $0\\le x\\le 2$ and $0\\le y\\le x^2$. It lies under the parabola $y=x^2$, above the $x$-axis, and to the left of $x=2$.\n\nA: this matches $0\\le x\\le 2$, $0\\le y\\le x^2$. True.\n\nB: this integrates over $x^2\\le y\\le 4$, which is the part of the square above the parabola, so it is a different region. False.\n\nC: this has an outer variable $y$ running over $[0,4]$ and an inner $dy$ integral, so the order of the differentials does not match the limits. It is not even a valid iterated integral. False.\n\nD: this is the verbal description of $R$. True.\n\nThe correct choices are A and D."
+  },
+  {
+    "id": "267-12.2-8",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "multiple-choice",
+    "text": "Find the volume of the solid that lies below the plane $z=x+2y$ and above the region $R$ in the $xy$-plane enclosed by the curves $y=x^2$ and $y=x$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{13}{60}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{3}{20}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{2}{3}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{5}{12}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The curves $y=x^2$ and $y=x$ meet at $x=0$ and $x=1$, and $x^2\\le x$ on $[0,1]$. So $R=\\{0\\le x\\le 1,\\ x^2\\le y\\le x\\}$ and $$V=\\int_0^1\\int_{x^2}^{x}(x+2y)\\,dy\\,dx.$$ The inner integral is $$\\left[xy+y^2\\right]_{x^2}^{x}=(x^2+x^2)-(x^3+x^4)=2x^2-x^3-x^4.$$ Then $$V=\\int_0^1\\left(2x^2-x^3-x^4\\right)dx=\\frac23-\\frac14-\\frac15=\\frac{40-15-12}{60}=\\frac{13}{60}.$$\n\nThe wrong choices come from these mistakes. B integrates $2y$ as $y^2/2$. C uses only the upper curve $y=x$ and forgets to subtract the lower curve. D drops the $x^4$ term. The correct answer is A."
+  },
+  {
+    "id": "267-12.2-9",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "select-all",
+    "text": "Let $$I=\\int_0^1\\int_{\\sqrt{y}}^{1}\\sin\\left(x^3\\right)dx\\,dy.$$ The inner integral cannot be done in elementary terms, so the order of integration must be reversed. Select all true statements.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$I=\\dfrac{1-\\cos 1}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$I=1-\\cos 1$"
+      },
+      {
+        "label": "C",
+        "text": "$$I=\\int_0^1\\int_0^{\\sqrt{x}}\\sin\\left(x^3\\right)dy\\,dx$$"
+      },
+      {
+        "label": "D",
+        "text": "$I=\\dfrac{\\cos 1-1}{3}$"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "solution": "The region is $0\\le y\\le 1$, $\\sqrt y\\le x\\le 1$. Equivalently $0\\le x\\le 1$ and $0\\le y\\le x^2$. Reversing the order gives $$I=\\int_0^1\\int_0^{x^2}\\sin\\left(x^3\\right)dy\\,dx=\\int_0^1x^2\\sin\\left(x^3\\right)dx.$$ With $u=x^3$, $du=3x^2\\,dx$, this becomes $$I=\\frac13\\int_0^1\\sin u\\,du=\\frac13\\left[-\\cos u\\right]_0^1=\\frac{1-\\cos 1}{3}.$$\n\nA is true. B forgets the factor $\\frac13$ from the substitution. C uses the inner limit $\\sqrt x$ instead of $x^2$, so it integrates over a different region. D has a sign error. Only A is correct."
+  },
+  {
+    "id": "267-12.2-10",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "free-response",
+    "text": "Consider $$I=\\int_0^2\\int_{y/2}^{1}\\cos\\left(x^2\\right)dx\\,dy.$$ Reversing the order of integration gives $$I=\\int_0^{b}\\int_0^{kx}\\cos\\left(x^2\\right)dy\\,dx.$$ Find the constant $k$ in the inner upper limit, the outer upper limit $b$, and the exact value of $I$.",
+    "solution": "The region is $0\\le y\\le 2$, $\\frac y2\\le x\\le 1$. The condition $x\\ge \\frac y2$ means $y\\le 2x$, and $x\\le 1$ forces $y\\le 2$. So the region is $0\\le x\\le 1$, $0\\le y\\le 2x$. Hence $k=2$ and $b=1$, and $$I=\\int_0^1\\int_0^{2x}\\cos\\left(x^2\\right)dy\\,dx=\\int_0^1 2x\\cos\\left(x^2\\right)dx.$$ With $u=x^2$, $du=2x\\,dx$, this becomes $$I=\\int_0^1\\cos u\\,du=\\sin 1.$$ So $k=2$, $b=1$, and $I=\\sin 1$.",
+    "answer": [
+      {
+        "label": "k:",
+        "value": "2"
+      },
+      {
+        "label": "b:",
+        "value": "1"
+      },
+      {
+        "label": "I:",
+        "value": "\\sin 1"
+      }
+    ]
+  },
+  {
+    "id": "267-12.2-11",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "multiple-choice",
+    "text": "Let $R$ be the region in the $xy$-plane bounded by the curve $y=\\ln x$, the $x$-axis, and the vertical line $x=e$. Which iterated integral equals $\\iint_R f(x,y)\\,dA$ when the integration is done first with respect to $x$ and then with respect to $y$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^1\\int_0^{e^y} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^1\\int_{e^y}^{e} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^e\\int_{e^y}^{e} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^1\\int_{\\ln y}^{e} f(x,y)\\,dx\\,dy$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The curve $y=\\ln x$ meets $x=e$ at $y=1$ and meets the $x$-axis at $x=1$. So $y$ ranges from $0$ to $1$. For a fixed $y$ in $[0,1]$, solve $y=\\ln x$ for $x$ to get $x=e^y$. The region lies to the right of this curve and to the left of the line $x=e$, so $e^y\\le x\\le e$. Therefore $$\\iint_R f\\,dA=\\int_0^1\\int_{e^y}^{e} f(x,y)\\,dx\\,dy.$$ Choice A uses the wrong side of the curve. Choice C takes the outer limits $0$ to $e$, which is the range of $x$ and not of $y$. Choice D writes the curve as $x=\\ln y$ instead of $x=e^y$. The answer is B."
+  },
+  {
+    "id": "267-12.2-12",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "free-response",
+    "text": "Let $R$ be the region enclosed by the parabola $y=x^2$ and the horizontal line $y=4$. Consider $$\\iint_R y\\,dA=\\int_{-2}^{2}\\int_{x^2}^{4} y\\,dy\\,dx.$$ Give the value of the inner integral $\\int_{x^2}^{4} y\\,dy$ when $x=1$, and the value of the full double integral.",
+    "solution": "The inner integral is $$\\int_{x^2}^{4} y\\,dy=\\left[\\frac{y^2}{2}\\right]_{x^2}^{4}=\\frac{16-x^4}{2}.$$ At $x=1$ this equals $\\frac{16-1}{2}=\\frac{15}{2}$. For the double integral, $$\\int_{-2}^{2}\\frac{16-x^4}{2}\\,dx=\\frac12\\left[16x-\\frac{x^5}{5}\\right]_{-2}^{2}=\\frac12\\left(2\\left(32-\\frac{32}{5}\\right)\\right)=\\frac{128}{5}.$$ So the inner integral at $x=1$ is $\\frac{15}{2}$ and the double integral is $\\frac{128}{5}$.",
+    "answer": [
+      {
+        "label": "Inner integral at x=1:",
+        "value": "\\frac{15}{2}"
+      },
+      {
+        "label": "Double integral:",
+        "value": "\\frac{128}{5}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.2-13",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "free-response",
+    "text": "Evaluate $$\\int_0^4\\int_{\\sqrt{x}}^{2}\\frac{1}{y^3+1}\\,dy\\,dx.$$",
+    "answer": "\\frac{2\\ln 3}{3}",
+    "solution": "The function $\\frac{1}{y^3+1}$ has no elementary antiderivative in $y$, so reverse the order. The region is $0\\le x\\le 4$, $\\sqrt{x}\\le y\\le 2$. The condition $y\\ge\\sqrt{x}$ is the same as $x\\le y^2$, so the region is $0\\le y\\le 2$, $0\\le x\\le y^2$. Then $$\\int_0^2\\int_0^{y^2}\\frac{1}{y^3+1}\\,dx\\,dy=\\int_0^2\\frac{y^2}{y^3+1}\\,dy.$$ Let $u=y^3+1$, so $du=3y^2\\,dy$. This gives $$\\frac13\\Big[\\ln(y^3+1)\\Big]_0^2=\\frac13\\ln 9=\\frac{2\\ln 3}{3}.$$ $$\\boxed{\\frac{2\\ln 3}{3}}$$"
+  },
+  {
+    "id": "267-12.2-14",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "multiple-choice",
+    "text": "Let $R$ be the triangle in the $xy$-plane bounded by the $x$-axis, the line $y=x$, and the line $x=2$. Which iterated integral gives the volume of the solid that lies above $R$ and below the plane $z=3x+y$, with the integration done first with respect to $x$ and then with respect to $y$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^2\\int_0^{y}(3x+y)\\,dx\\,dy$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^2\\int_0^{2}(3x+y)\\,dx\\,dy$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^2\\int_y^{2}(3x+y)\\,dx\\,dy$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^2\\int_{y/2}^{2}(3x+y)\\,dx\\,dy$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The triangle has vertices $(0,0)$, $(2,0)$, and $(2,2)$, so $y$ ranges from $0$ to $2$. For fixed $y$, a horizontal slice runs from the line $y=x$, which is $x=y$, to the line $x=2$. So $y\\le x\\le 2$. The volume is $$V=\\int_0^2\\int_y^{2}(3x+y)\\,dx\\,dy.$$ Choice A uses the triangle on the wrong side of the line $y=x$. Choice B integrates over the whole square $[0,2]\\times[0,2]$. Choice D uses the line $y=2x$ instead of $y=x$. The answer is C."
+  },
+  {
+    "id": "267-12.2-15",
+    "section": "§12.2. Double Integrals over General Regions",
+    "type": "multiple-choice",
+    "text": "Consider the iterated integral $$\\int_{-1}^{1}\\int_0^{1-x^2} f(x,y)\\,dy\\,dx.$$ Which iterated integral equals it after reversing the order of integration?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^1\\int_0^{\\sqrt{1-y}} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^1\\int_{-\\sqrt{1-y}}^{\\sqrt{1-y}} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^1\\int_{-\\sqrt{1-y^2}}^{\\sqrt{1-y^2}} f(x,y)\\,dx\\,dy$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_{-1}^{1}\\int_{-\\sqrt{1-y}}^{\\sqrt{1-y}} f(x,y)\\,dx\\,dy$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The region is $-1\\le x\\le 1$, $0\\le y\\le 1-x^2$. It lies between the $x$-axis and the parabola $y=1-x^2$, whose vertex is $(0,1)$. So $y$ ranges from $0$ to $1$. Solving $y=1-x^2$ for $x$ gives $x=\\pm\\sqrt{1-y}$. For fixed $y$ the region extends from $x=-\\sqrt{1-y}$ to $x=\\sqrt{1-y}$. Therefore $$\\int_0^1\\int_{-\\sqrt{1-y}}^{\\sqrt{1-y}} f(x,y)\\,dx\\,dy.$$ Choice A keeps only the right half of the region. Choice C solves the curve incorrectly as $x=\\pm\\sqrt{1-y^2}$. Choice D lets $y$ run from $-1$, which includes area below the $x$-axis. The answer is B."
+  }
+]

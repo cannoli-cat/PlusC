@@ -1,0 +1,334 @@
+[
+  {
+    "id": "267-11.3-1",
+    "section": "§11.3. Partial Derivatives",
+    "type": "multiple-choice",
+    "text": "Let $f(x,y)=x\\,e^{xy}$. Find $\\dfrac{\\partial f}{\\partial x}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$e^{xy}$"
+      },
+      {
+        "label": "B",
+        "text": "$xy\\,e^{xy}$"
+      },
+      {
+        "label": "C",
+        "text": "$(1+y)\\,e^{xy}$"
+      },
+      {
+        "label": "D",
+        "text": "$(1+xy)\\,e^{xy}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Treat $y$ as a constant and use the product rule on $x\\cdot e^{xy}$:\n$$\\frac{\\partial f}{\\partial x}=\\frac{\\partial}{\\partial x}(x)\\,e^{xy}+x\\,\\frac{\\partial}{\\partial x}\\left(e^{xy}\\right)=e^{xy}+x\\cdot y\\,e^{xy}=(1+xy)\\,e^{xy}.$$\nChoice A drops the second product-rule term, choice B drops the first term, and choice C forgets that the chain rule gives $y$ and then multiplies by $x$ incorrectly (it uses $y$ instead of $xy$). The correct answer is D."
+  },
+  {
+    "id": "267-11.3-2",
+    "section": "§11.3. Partial Derivatives",
+    "type": "free-response",
+    "text": "The surface $x^2+2y^2+3z^2=12$ defines $z$ implicitly as a function of $x$ and $y$ near the point $(1,2,1)$. Find $\\dfrac{\\partial z}{\\partial y}$ at $(1,2,1)$.",
+    "answer": "-\\frac{4}{3}",
+    "solution": "Check the point: $1+2(4)+3(1)=12$. Let $F(x,y,z)=x^2+2y^2+3z^2-12$. Then $F_y=4y$ and $F_z=6z$, so\n$$\\frac{\\partial z}{\\partial y}=-\\frac{F_y}{F_z}=-\\frac{4y}{6z}=-\\frac{2y}{3z}.$$\nAt $(1,2,1)$:\n$$\\frac{\\partial z}{\\partial y}=-\\frac{2(2)}{3(1)}=-\\frac{4}{3}.$$\n$$\\boxed{-\\frac{4}{3}}$$"
+  },
+  {
+    "id": "267-11.3-3",
+    "section": "§11.3. Partial Derivatives",
+    "type": "multiple-choice",
+    "text": "Let $f(x,y)=x\\sin(xy)$. Find the mixed second partial derivative $f_{xy}=\\dfrac{\\partial^2 f}{\\partial y\\,\\partial x}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$x\\cos(xy)-x^2y\\sin(xy)$"
+      },
+      {
+        "label": "B",
+        "text": "$2x\\cos(xy)+x^2y\\sin(xy)$"
+      },
+      {
+        "label": "C",
+        "text": "$2x\\cos(xy)-x^2y\\sin(xy)$"
+      },
+      {
+        "label": "D",
+        "text": "$x^2\\cos(xy)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First, $f_x=\\sin(xy)+xy\\cos(xy)$ by the product rule. Now differentiate with respect to $y$:\n$$\\frac{\\partial}{\\partial y}\\sin(xy)=x\\cos(xy),$$\n$$\\frac{\\partial}{\\partial y}\\left[xy\\cos(xy)\\right]=x\\cos(xy)+xy\\left(-x\\sin(xy)\\right)=x\\cos(xy)-x^2y\\sin(xy).$$\nAdding, $f_{xy}=2x\\cos(xy)-x^2y\\sin(xy)$.\nCheck with Clairaut's theorem: $f_y=x^2\\cos(xy)$, and $\\dfrac{\\partial}{\\partial x}\\left[x^2\\cos(xy)\\right]=2x\\cos(xy)-x^2y\\sin(xy)$, which agrees. Choice A loses one of the $x\\cos(xy)$ terms, choice B has a sign error, and choice D is just $f_y$. The correct answer is C."
+  },
+  {
+    "id": "267-11.3-4",
+    "section": "§11.3. Partial Derivatives",
+    "type": "multiple-choice",
+    "text": "The temperature $T(x,y)$, in degrees Celsius, at the point $(x,y)$ of a flat metal plate is measured in meters from a corner. At a point $P$, a bug walking in the positive $x$ direction finds the temperature rising, while a bug walking in the positive $y$ direction finds the temperature falling. Which statement about the partial derivatives at $P$ must be true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$T_x(P)<0$ and $T_y(P)<0$"
+      },
+      {
+        "label": "B",
+        "text": "$T_x(P)>0$ and $T_y(P)>0$"
+      },
+      {
+        "label": "C",
+        "text": "$T_x(P)>0$ and $T_y(P)<0$"
+      },
+      {
+        "label": "D",
+        "text": "$T_x(P)<0$ and $T_y(P)>0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The partial derivative $T_x(P)$ is the rate of change of temperature as $x$ increases with $y$ held fixed. Temperature rises in the positive $x$ direction, so $T_x(P)>0$. Similarly $T_y(P)$ is the rate of change as $y$ increases with $x$ fixed. Temperature falls in the positive $y$ direction, so $T_y(P)<0$. Choices A, B, and D each reverse at least one sign. The correct answer is C."
+  },
+  {
+    "id": "267-11.3-5",
+    "section": "§11.3. Partial Derivatives",
+    "type": "free-response",
+    "text": "A function $f(x,y)$ is known only through the table of values below.\n$$\\begin{array}{c|ccc} x \\backslash y & 0.5 & 1 & 1.5 \\\\ \\hline 1.5 & 4.1 & 5.4 & 6.9 \\\\ 2 & 5.0 & 6.5 & 8.2 \\\\ 2.5 & 5.9 & 7.8 & 9.7 \\end{array}$$\nUse the central difference quotient with the values at $x=1.5$ and $x=2.5$ (holding $y=1$) to estimate $f_x(2,1)$.",
+    "answer": "2.4",
+    "solution": "Hold $y=1$ fixed and use the symmetric difference quotient with step $h=0.5$:\n$$f_x(2,1)\\approx\\frac{f(2.5,1)-f(1.5,1)}{2.5-1.5}=\\frac{7.8-5.4}{1}=2.4.$$\n$$\\boxed{2.4}$$"
+  },
+  {
+    "id": "267-11.3-6",
+    "section": "§11.3. Partial Derivatives",
+    "type": "free-response",
+    "text": "Let $f(x,y,z)=\\sqrt{x^2+y^2+z^2}$. Evaluate each first partial derivative at the point $(1,2,2)$. Enter $f_x(1,2,2)$, $f_y(1,2,2)$, and $f_z(1,2,2)$ in the blanks.",
+    "solution": "Write $f=(x^2+y^2+z^2)^{1/2}$ and use the chain rule.\n$$f_x=\\frac{1}{2}(x^2+y^2+z^2)^{-1/2}\\cdot 2x=\\frac{x}{\\sqrt{x^2+y^2+z^2}}$$\nSimilarly,\n$$f_y=\\frac{y}{\\sqrt{x^2+y^2+z^2}},\\qquad f_z=\\frac{z}{\\sqrt{x^2+y^2+z^2}}.$$\nAt $(1,2,2)$ we have $\\sqrt{1+4+4}=3$. Therefore $f_x(1,2,2)=\\frac{1}{3}$, $f_y(1,2,2)=\\frac{2}{3}$, and $f_z(1,2,2)=\\frac{2}{3}$.",
+    "answer": [
+      {
+        "label": "f_x:",
+        "value": "\\frac{1}{3}"
+      },
+      {
+        "label": "f_y:",
+        "value": "\\frac{2}{3}"
+      },
+      {
+        "label": "f_z:",
+        "value": "\\frac{2}{3}"
+      }
+    ]
+  },
+  {
+    "id": "267-11.3-7",
+    "section": "§11.3. Partial Derivatives",
+    "type": "select-all",
+    "text": "Let $f(x,y)=x^3y^2-2xy^4$. Which of the following statements is true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$f_{xx}=6xy^2-2y^4$"
+      },
+      {
+        "label": "B",
+        "text": "$f_{yy}=2x^3-8xy^3$"
+      },
+      {
+        "label": "C",
+        "text": "$f_{xy}$ and $f_{yx}$ are different functions"
+      },
+      {
+        "label": "D",
+        "text": "$f_{xy}(1,1)=-2$"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "solution": "First derivatives:\n$$f_x=3x^2y^2-2y^4,\\qquad f_y=2x^3y-8xy^3.$$\nSecond derivatives:\n$$f_{xx}=6xy^2,\\qquad f_{yy}=2x^3-24xy^2,$$\n$$f_{xy}=\\frac{\\partial}{\\partial y}(3x^2y^2-2y^4)=6x^2y-8y^3,\\qquad f_{yx}=\\frac{\\partial}{\\partial x}(2x^3y-8xy^3)=6x^2y-8y^3.$$\nA is false because the term $-2y^4$ does not depend on $x$, so it vanishes when differentiating with respect to $x$. B is false because $\\frac{\\partial}{\\partial y}(-8xy^3)=-24xy^2$, not $-8xy^3$. C is false: $f$ is a polynomial, so by Clairaut's theorem $f_{xy}=f_{yx}$, and the computation confirms it. D is true: $f_{xy}(1,1)=6-8=-2$. The only correct choice is D."
+  },
+  {
+    "id": "267-11.3-8",
+    "section": "§11.3. Partial Derivatives",
+    "type": "free-response",
+    "text": "The equation $z^3+xz+y^2z=4$ defines $z$ implicitly as a function of $x$ and $y$ near the point $(2,1,1)$. Use implicit differentiation to find $\\frac{\\partial z}{\\partial x}$ and $\\frac{\\partial z}{\\partial y}$ at $(2,1,1)$. Enter $z_x(2,1)$ and $z_y(2,1)$ in the blanks.",
+    "solution": "Let $F(x,y,z)=z^3+xz+y^2z-4$. Then\n$$F_x=z,\\qquad F_y=2yz,\\qquad F_z=3z^2+x+y^2.$$\nThe point $(2,1,1)$ satisfies the equation: $1+2+1=4$. At that point, $F_x=1$, $F_y=2$, and $F_z=3+2+1=6$. Then\n$$\\frac{\\partial z}{\\partial x}=-\\frac{F_x}{F_z}=-\\frac{1}{6},\\qquad \\frac{\\partial z}{\\partial y}=-\\frac{F_y}{F_z}=-\\frac{2}{6}=-\\frac{1}{3}.$$\nSo $z_x(2,1)=-\\frac{1}{6}$ and $z_y(2,1)=-\\frac{1}{3}$.",
+    "answer": [
+      {
+        "label": "z_x:",
+        "value": "-\\frac{1}{6}"
+      },
+      {
+        "label": "z_y:",
+        "value": "-\\frac{1}{3}"
+      }
+    ]
+  },
+  {
+    "id": "267-11.3-9",
+    "section": "§11.3. Partial Derivatives",
+    "type": "multiple-choice",
+    "text": "The period of a simple pendulum of length $L$ is $T(L,g)=2\\pi\\sqrt{\\dfrac{L}{g}}$, where $g$ is the acceleration due to gravity. Which expression is $\\dfrac{\\partial T}{\\partial g}$, the rate of change of the period with respect to $g$ when the length is held fixed?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{\\pi}{\\sqrt{Lg}}$"
+      },
+      {
+        "label": "B",
+        "text": "$-\\dfrac{2\\pi\\sqrt{L}}{g^{3/2}}$"
+      },
+      {
+        "label": "C",
+        "text": "$-\\dfrac{\\pi\\sqrt{L}}{g^{3/2}}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{\\pi\\sqrt{L}}{g^{3/2}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hold $L$ constant and write $T=2\\pi L^{1/2}g^{-1/2}$. Then\n$$\\frac{\\partial T}{\\partial g}=2\\pi L^{1/2}\\cdot\\left(-\\frac{1}{2}\\right)g^{-3/2}=-\\frac{\\pi\\sqrt{L}}{g^{3/2}}.$$\nChoice A is $\\frac{\\partial T}{\\partial L}$ instead. Choice B forgets the factor $\\frac{1}{2}$ from the power rule. Choice D drops the negative sign. The correct choice is C. Since it is negative, the period gets shorter where gravity is stronger."
+  },
+  {
+    "id": "267-11.3-10",
+    "section": "§11.3. Partial Derivatives",
+    "type": "multiple-choice",
+    "text": "Let $f(x,y)=\\arctan(xy^2)$. Find $\\dfrac{\\partial f}{\\partial y}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{y^2}{1+x^2y^4}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{2xy}{1+xy^2}$"
+      },
+      {
+        "label": "C",
+        "text": "$-\\dfrac{2xy}{1+x^2y^4}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{2xy}{1+x^2y^4}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Use $\\frac{d}{du}\\arctan u=\\frac{1}{1+u^2}$ with $u=xy^2$. Then $\\frac{\\partial u}{\\partial y}=2xy$, so\n$$\\frac{\\partial f}{\\partial y}=\\frac{1}{1+(xy^2)^2}\\cdot 2xy=\\frac{2xy}{1+x^2y^4}.$$\nChoice A uses $\\frac{\\partial u}{\\partial x}=y^2$ instead of the derivative with respect to $y$. Choice B forgets to square $u$ in the denominator. Choice C has a spurious negative sign. The correct choice is D."
+  },
+  {
+    "id": "267-11.3-11",
+    "section": "§11.3. Partial Derivatives",
+    "type": "select-all",
+    "text": "Let $f(x,y)=x^2e^{y}$. Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$f_x(x,y)=2xe^{y}$"
+      },
+      {
+        "label": "B",
+        "text": "$f_y(x,y)=x^2e^{y}$"
+      },
+      {
+        "label": "C",
+        "text": "$f_{xy}(x,y)=f_{yx}(x,y)=2xe^{y}$"
+      },
+      {
+        "label": "D",
+        "text": "$f_{yy}(x,y)=2xe^{y}$"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "solution": "Differentiate with respect to $x$, treating $y$ as a constant: $f_x=2xe^{y}$, so A is true. Differentiate with respect to $y$, treating $x$ as a constant: $f_y=x^2e^{y}$, so B is true. For the mixed partials, $f_{xy}=\\frac{\\partial}{\\partial y}(2xe^{y})=2xe^{y}$ and $f_{yx}=\\frac{\\partial}{\\partial x}(x^2e^{y})=2xe^{y}$. They agree, as Clairaut's theorem predicts, so C is true. Finally $f_{yy}=\\frac{\\partial}{\\partial y}(x^2e^{y})=x^2e^{y}$, not $2xe^{y}$, so D is false (it confuses $f_{yy}$ with a mixed partial). The correct choices are A, B, and C."
+  },
+  {
+    "id": "267-11.3-12",
+    "section": "§11.3. Partial Derivatives",
+    "type": "free-response",
+    "text": "The volume of a right circular cone with base radius $r$ and height $h$ is $V(r,h)=\\dfrac{1}{3}\\pi r^2 h$. At the instant when $r=3$ and $h=4$, find the rate of change of volume with respect to radius while the height is held fixed, and the rate of change of volume with respect to height while the radius is held fixed. Enter $V_r(3,4)$ and $V_h(3,4)$ in the blanks.",
+    "solution": "Holding $h$ constant, $V_r=\\frac{2}{3}\\pi r h$. At $(3,4)$, $V_r=\\frac{2}{3}\\pi(3)(4)=8\\pi$. Holding $r$ constant, $V_h=\\frac{1}{3}\\pi r^2$. At $r=3$, $V_h=\\frac{1}{3}\\pi(9)=3\\pi$. Therefore $V_r(3,4)=8\\pi$ and $V_h(3,4)=3\\pi$.",
+    "answer": [
+      {
+        "label": "V_r(3,4):",
+        "value": "8\\pi"
+      },
+      {
+        "label": "V_h(3,4):",
+        "value": "3\\pi"
+      }
+    ]
+  },
+  {
+    "id": "267-11.3-13",
+    "section": "§11.3. Partial Derivatives",
+    "type": "multiple-choice",
+    "text": "The equation $e^{z}=xyz$ defines $z$ implicitly as a function of $x$ and $y$. Which expression equals $\\dfrac{\\partial z}{\\partial x}$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{yz}{e^{z}+xy}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{yz}{e^{z}}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{xz}{e^{z}-xy}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{yz}{e^{z}-xy}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Differentiate both sides with respect to $x$, treating $z$ as a function of $x$ and $y$. The left side gives $e^{z}z_x$. The right side needs the product rule: $\\frac{\\partial}{\\partial x}(xyz)=yz+xy\\,z_x$. So $$e^{z}z_x=yz+xy\\,z_x.$$ Collect the $z_x$ terms: $z_x(e^{z}-xy)=yz$, hence $$z_x=\\frac{yz}{e^{z}-xy}.$$ Choice A has a sign error when collecting terms. Choice B forgets the $z_x$ term from the product rule. Choice C uses $xz$ in the numerator, which would come from differentiating with respect to $y$. The answer is D."
+  },
+  {
+    "id": "267-11.3-14",
+    "section": "§11.3. Partial Derivatives",
+    "type": "multiple-choice",
+    "text": "Let $f(x,y)=\\ln(x^2+y^2)$. Which expression equals the second partial derivative $f_{xx}$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{2(y^2-x^2)}{(x^2+y^2)^2}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{2(x^2-y^2)}{(x^2+y^2)^2}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{2}{x^2+y^2}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{-4x^2}{(x^2+y^2)^2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $f_x=\\dfrac{2x}{x^2+y^2}$. Apply the quotient rule: $$f_{xx}=\\frac{2(x^2+y^2)-2x\\cdot 2x}{(x^2+y^2)^2}=\\frac{2y^2-2x^2}{(x^2+y^2)^2}=\\frac{2(y^2-x^2)}{(x^2+y^2)^2}.$$ Choice B has the sign reversed. Choice C forgets to differentiate the denominator. Choice D keeps only the denominator's derivative and drops the term $2(x^2+y^2)$ from the numerator. The answer is A."
+  },
+  {
+    "id": "267-11.3-15",
+    "section": "§11.3. Partial Derivatives",
+    "type": "free-response",
+    "text": "Let $f(x,y)=\\dfrac{x^2y}{x+y}$. Evaluate each of the following at the point $(1,1)$. Enter $f_x(1,1)$, $f_y(1,1)$, and the mixed second partial $f_{xy}(1,1)=\\dfrac{\\partial^2 f}{\\partial y\\,\\partial x}(1,1)$ in the blanks.",
+    "solution": "By the quotient rule, $$f_x=\\frac{2xy(x+y)-x^2y}{(x+y)^2}=\\frac{x^2y+2xy^2}{(x+y)^2}.$$ At $(1,1)$: $f_x=\\frac{1+2}{4}=\\frac{3}{4}$. Next, $$f_y=\\frac{x^2(x+y)-x^2y}{(x+y)^2}=\\frac{x^3}{(x+y)^2},$$ so $f_y(1,1)=\\frac{1}{4}$. For the mixed partial, differentiate $f_y$ with respect to $x$ (the order does not matter by Clairaut's theorem): $$f_{yx}=\\frac{3x^2(x+y)^2-x^3\\cdot 2(x+y)}{(x+y)^4}=\\frac{3x^2(x+y)-2x^3}{(x+y)^3}.$$ At $(1,1)$ this is $\\frac{3\\cdot 2-2}{8}=\\frac{1}{2}$. Check using $f_x$: $f_{xy}=\\frac{(x^2+4xy)(x+y)-2(x^2y+2xy^2)}{(x+y)^3}$, which at $(1,1)$ is $\\frac{10-6}{8}=\\frac12$. Therefore $f_x(1,1)=\\frac{3}{4}$, $f_y(1,1)=\\frac{1}{4}$, and $f_{xy}(1,1)=\\frac{1}{2}$.",
+    "answer": [
+      {
+        "label": "f_x(1,1):",
+        "value": "\\frac{3}{4}"
+      },
+      {
+        "label": "f_y(1,1):",
+        "value": "\\frac{1}{4}"
+      },
+      {
+        "label": "f_xy(1,1):",
+        "value": "\\frac{1}{2}"
+      }
+    ]
+  }
+]

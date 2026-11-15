@@ -1,0 +1,289 @@
+[
+  {
+    "id": "267-11.6-1",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "free-response",
+    "text": "Let $f(x,y,z)=x\\,e^{yz}$. Find the gradient $\\nabla f(2,0,3)$. Enter the three components: the $\\mathbf{i}$-component $f_x(2,0,3)$, the $\\mathbf{j}$-component $f_y(2,0,3)$, and the $\\mathbf{k}$-component $f_z(2,0,3)$.",
+    "solution": "The gradient is $\\nabla f=\\langle f_x,f_y,f_z\\rangle$. Compute the partial derivatives: $$f_x=e^{yz},\\quad f_y=xz\\,e^{yz},\\quad f_z=xy\\,e^{yz}.$$ At $(2,0,3)$ we have $yz=0$, so $e^{yz}=1$. Then $f_x=1$, $f_y=(2)(3)(1)=6$, and $f_z=(2)(0)(1)=0$. Thus $\\nabla f(2,0,3)=\\langle 1,6,0\\rangle$. The i-component is 1, the j-component is 6, and the k-component is 0.",
+    "answer": [
+      {
+        "label": "i-component:",
+        "value": "1"
+      },
+      {
+        "label": "j-component:",
+        "value": "6"
+      },
+      {
+        "label": "k-component:",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "267-11.6-2",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "free-response",
+    "text": "Let $f(x,y)=x^2y-y^3$. Find the directional derivative of $f$ at the point $(2,1)$ in the direction of the vector $\\mathbf{v}=\\langle 3,-4\\rangle$.",
+    "answer": "\\frac{8}{5}",
+    "solution": "First compute the gradient: $$\\nabla f=\\langle 2xy,\\;x^2-3y^2\\rangle.$$ At $(2,1)$, $\\nabla f(2,1)=\\langle 4,\\;4-3\\rangle=\\langle 4,1\\rangle$. The vector $\\mathbf{v}$ is not a unit vector, so normalize it: $|\\mathbf{v}|=\\sqrt{9+16}=5$, giving $\\mathbf{u}=\\left\\langle \\tfrac35,-\\tfrac45\\right\\rangle$. Then $$D_{\\mathbf{u}}f(2,1)=\\nabla f(2,1)\\cdot\\mathbf{u}=4\\cdot\\tfrac35+1\\cdot\\left(-\\tfrac45\\right)=\\tfrac{12-4}{5}=\\tfrac85.$$ $$\\boxed{\\frac{8}{5}}$$"
+  },
+  {
+    "id": "267-11.6-3",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "free-response",
+    "text": "A differentiable function $f(x,y)$ has, at the point $P=(1,1)$, a directional derivative of $3\\sqrt{2}$ in the direction of the unit vector $\\frac{1}{\\sqrt2}\\langle 1,1\\rangle$ and a directional derivative of $\\sqrt{2}$ in the direction of the unit vector $\\frac{1}{\\sqrt2}\\langle 1,-1\\rangle$. Find the gradient $\\nabla f(1,1)=\\langle a,b\\rangle$. Enter $a=f_x(1,1)$ and $b=f_y(1,1)$.",
+    "solution": "Let $\\nabla f(1,1)=\\langle a,b\\rangle$. Since $D_{\\mathbf{u}}f=\\nabla f\\cdot\\mathbf{u}$, the two conditions give $$\\frac{a+b}{\\sqrt2}=3\\sqrt2,\\qquad \\frac{a-b}{\\sqrt2}=\\sqrt2.$$ Multiplying each equation by $\\sqrt2$ gives $a+b=6$ and $a-b=2$. Adding yields $2a=8$, so $a=4$. Then $b=6-4=2$. Thus $\\nabla f(1,1)=\\langle 4,2\\rangle$, so $a=4$ and $b=2$.",
+    "answer": [
+      {
+        "label": "a = f_x:",
+        "value": "4"
+      },
+      {
+        "label": "b = f_y:",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "267-11.6-4",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "multiple-choice",
+    "text": "Find an equation of the tangent plane to the surface $x^2+2y^2+3z^2=21$ at the point $(1,2,2)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$x+4y+6z=21$"
+      },
+      {
+        "label": "B",
+        "text": "$x+2y+3z=11$"
+      },
+      {
+        "label": "C",
+        "text": "$2x+8y+12z=21$"
+      },
+      {
+        "label": "D",
+        "text": "$x+2y+2z=9$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $F(x,y,z)=x^2+2y^2+3z^2$, so the surface is the level surface $F=21$. Then $\\nabla F=\\langle 2x,4y,6z\\rangle$, and at $(1,2,2)$ this is $\\langle 2,8,12\\rangle$, which is parallel to $\\langle 1,4,6\\rangle$. The tangent plane is $$1(x-1)+4(y-2)+6(z-2)=0,$$ which simplifies to $x+4y+6z=1+8+12=21$. Choice B uses the coefficients $1,2,3$ of the surface equation instead of the gradient. Choice C uses the gradient $\\langle 2,8,12\\rangle$ but keeps the constant 21 instead of recomputing it (the correct constant is 42). Choice D uses the position vector $\\langle 1,2,2\\rangle$ as the normal. The answer is A."
+  },
+  {
+    "id": "267-11.6-5",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "multiple-choice",
+    "text": "Find parametric equations of the normal line to the surface $z=x^2+y^2$ at the point $(1,2,5)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$x=1+2t,\\; y=2+4t,\\; z=5+t$"
+      },
+      {
+        "label": "B",
+        "text": "$x=1+2t,\\; y=2+4t,\\; z=5-t$"
+      },
+      {
+        "label": "C",
+        "text": "$x=1+t,\\; y=2+2t,\\; z=5-t$"
+      },
+      {
+        "label": "D",
+        "text": "$x=2+t,\\; y=4+2t,\\; z=-1+5t$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Write the surface as a level surface of $F(x,y,z)=x^2+y^2-z=0$. Then $\\nabla F=\\langle 2x,2y,-1\\rangle$, and at $(1,2,5)$ this is $\\langle 2,4,-1\\rangle$. The normal line passes through $(1,2,5)$ with direction $\\langle 2,4,-1\\rangle$: $$x=1+2t,\\quad y=2+4t,\\quad z=5-t.$$ Choice A has the wrong sign on the $z$-component (it comes from using $z-x^2-y^2$ for only part of the gradient). Choice C drops the factors of 2 in the first two components. Choice D swaps the roles of the point and the gradient. The answer is B."
+  },
+  {
+    "id": "267-11.6-6",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "multiple-choice",
+    "text": "Let $f(x,y)=\\sqrt{x^2+3y}$. What is the maximum rate of change of $f$ at the point $(1,1)$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{13}{16}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{5}{4}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{\\sqrt{13}}{4}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{3}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The maximum rate of change at a point is $|\\nabla f|$. Compute the partial derivatives: $f_x=\\dfrac{x}{\\sqrt{x^2+3y}}$ and $f_y=\\dfrac{3}{2\\sqrt{x^2+3y}}$. At $(1,1)$, $\\sqrt{x^2+3y}=2$, so $f_x(1,1)=\\dfrac12$ and $f_y(1,1)=\\dfrac34$. Then $$|\\nabla f(1,1)|=\\sqrt{\\frac14+\\frac{9}{16}}=\\sqrt{\\frac{13}{16}}=\\frac{\\sqrt{13}}{4}.$$ Choice A forgets the square root, choice B adds the components instead of using the magnitude, and choice D uses only the larger component. The answer is C."
+  },
+  {
+    "id": "267-11.6-7",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "multiple-choice",
+    "text": "Find an equation of the tangent plane to the surface $xy+yz+zx=11$ at the point $(1,2,3)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$3x+4y+5z=26$"
+      },
+      {
+        "label": "B",
+        "text": "$5x+4y+3z=11$"
+      },
+      {
+        "label": "C",
+        "text": "$5x+4y+3z=22$"
+      },
+      {
+        "label": "D",
+        "text": "$x+2y+3z=14$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $F(x,y,z)=xy+yz+zx$. Then $\\nabla F=\\langle y+z,\\;x+z,\\;x+y\\rangle$, and at $(1,2,3)$ this is $\\langle 5,4,3\\rangle$. This vector is normal to the surface, so the tangent plane is $$5(x-1)+4(y-2)+3(z-3)=0,$$ which simplifies to $5x+4y+3z=22$. Choice A reverses the order of the normal components, choice B uses the constant $11$ from the surface equation instead of substituting the point, and choice D uses the point itself as the normal vector. The answer is C."
+  },
+  {
+    "id": "267-11.6-8",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "select-all",
+    "text": "Let $f(x,y)=x^2+4y^2$. Which of the following unit vectors $\\mathbf{u}$ satisfy $D_{\\mathbf{u}}f(2,1)=0$? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{1}{\\sqrt5}\\langle 1,2\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{1}{\\sqrt5}\\langle 2,-1\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{1}{\\sqrt5}\\langle -1,-2\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{1}{\\sqrt5}\\langle 1,-2\\rangle$"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "solution": "We have $\\nabla f=\\langle 2x,8y\\rangle$, so $\\nabla f(2,1)=\\langle 4,8\\rangle$. Since $D_{\\mathbf{u}}f=\\nabla f\\cdot\\mathbf{u}$, check each choice. A: $\\frac{4+16}{\\sqrt5}=4\\sqrt5$, the direction of fastest increase. B: $\\frac{8-8}{\\sqrt5}=0$. C: $-4\\sqrt5$, the direction of fastest decrease. D: $\\frac{4-16}{\\sqrt5}=-\\frac{12}{\\sqrt5}\\neq0$. Only B is perpendicular to the gradient, so the answer is B."
+  },
+  {
+    "id": "267-11.6-9",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "free-response",
+    "text": "The temperature in a room is $T(x,y,z)=x^2+xyz$ degrees Celsius, with distances in meters. A fly passes through the point $(1,2,3)$ with velocity $\\langle 2,-1,1\\rangle$ meters per second. Find the rate of change of the temperature experienced by the fly at that instant, in degrees per second. Enter only the number.",
+    "answer": "15",
+    "solution": "By the chain rule, $\\dfrac{dT}{dt}=\\nabla T\\cdot\\mathbf{v}$. First, $\\nabla T=\\langle 2x+yz,\\;xz,\\;xy\\rangle$. At $(1,2,3)$ this is $\\langle 2+6,\\;3,\\;2\\rangle=\\langle 8,3,2\\rangle$. The velocity is not normalized because we want the rate with respect to time, not distance. Then $$\\frac{dT}{dt}=8(2)+3(-1)+2(1)=16-3+2=15.$$ $$\\boxed{15}$$"
+  },
+  {
+    "id": "267-11.6-10",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "free-response",
+    "text": "Let $f(x,y,z)=x^2y-z^2$. At the point $(1,1,1)$, find the unit vector $\\mathbf{u}=\\langle u_1,u_2,u_3\\rangle$ in the direction of fastest decrease of $f$. Enter each component of $\\mathbf{u}$ in the blanks.",
+    "solution": "The function decreases fastest in the direction of $-\\nabla f$. We have $\\nabla f=\\langle 2xy,\\;x^2,\\;-2z\\rangle$, so $\\nabla f(1,1,1)=\\langle 2,1,-2\\rangle$. Its magnitude is $\\sqrt{4+1+4}=3$. The unit vector of fastest decrease is $$\\mathbf{u}=-\\frac{1}{3}\\langle 2,1,-2\\rangle=\\left\\langle -\\frac23,-\\frac13,\\frac23\\right\\rangle.$$ So the x-component is $-\\frac23$, the y-component is $-\\frac13$, and the z-component is $\\frac23$.",
+    "answer": [
+      {
+        "label": "x-component:",
+        "value": "-\\frac{2}{3}"
+      },
+      {
+        "label": "y-component:",
+        "value": "-\\frac{1}{3}"
+      },
+      {
+        "label": "z-component:",
+        "value": "\\frac{2}{3}"
+      }
+    ]
+  },
+  {
+    "id": "267-11.6-11",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "select-all",
+    "text": "Let $f(x,y)=x^2y$ and let $P=(1,2)$. Select all statements that are true.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The maximum rate of change of $f$ at $P$ is $\\sqrt{17}$."
+      },
+      {
+        "label": "B",
+        "text": "$f$ increases most rapidly at $P$ in the direction of the unit vector $\\frac{1}{\\sqrt{17}}\\langle 4,1\\rangle$."
+      },
+      {
+        "label": "C",
+        "text": "The tangent line to the level curve of $f$ through $P$ has direction vector $\\langle 1,-4\\rangle$."
+      },
+      {
+        "label": "D",
+        "text": "The directional derivative of $f$ at $P$ in the direction of the unit vector $\\frac{1}{\\sqrt{17}}\\langle 1,4\\rangle$ is $0$."
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "solution": "Compute the gradient: $\\nabla f=\\langle 2xy,\\;x^2\\rangle$, so $\\nabla f(1,2)=\\langle 4,1\\rangle$ and $|\\nabla f(1,2)|=\\sqrt{17}$. A is true: the maximum rate of change is $|\\nabla f|=\\sqrt{17}$. B is true: the maximum occurs in the direction of the gradient, $\\frac{1}{\\sqrt{17}}\\langle 4,1\\rangle$. C is true: the gradient is perpendicular to the level curve, and $\\langle 1,-4\\rangle\\cdot\\langle 4,1\\rangle=0$, so $\\langle 1,-4\\rangle$ is tangent to the level curve. D is false: $D_{\\mathbf u}f=\\langle 4,1\\rangle\\cdot\\frac{1}{\\sqrt{17}}\\langle 1,4\\rangle=\\frac{8}{\\sqrt{17}}\\neq 0$ (swapping the components of the gradient does not give a direction of zero change). The correct choices are A, B, C."
+  },
+  {
+    "id": "267-11.6-12",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "free-response",
+    "text": "Let $f(x,y)=e^{x}\\cos y$. Find the directional derivative of $f$ at the point $\\left(0,\\frac{\\pi}{3}\\right)$ in the direction that makes an angle $\\theta=\\frac{\\pi}{3}$ with the positive $x$-axis.",
+    "answer": "-\\frac{1}{2}",
+    "solution": "The gradient is $$\\nabla f=\\langle e^x\\cos y,\\,-e^x\\sin y\\rangle.$$ At $\\left(0,\\frac{\\pi}{3}\\right)$: $$\\nabla f=\\left\\langle \\tfrac12,\\,-\\tfrac{\\sqrt3}{2}\\right\\rangle.$$ The unit vector at angle $\\theta=\\frac{\\pi}{3}$ is $\\mathbf u=\\langle\\cos\\frac{\\pi}{3},\\sin\\frac{\\pi}{3}\\rangle=\\left\\langle\\tfrac12,\\tfrac{\\sqrt3}{2}\\right\\rangle$. Then $$D_{\\mathbf u}f=\\tfrac12\\cdot\\tfrac12+\\left(-\\tfrac{\\sqrt3}{2}\\right)\\left(\\tfrac{\\sqrt3}{2}\\right)=\\tfrac14-\\tfrac34=-\\tfrac12.$$ $$\\boxed{-\\frac{1}{2}}$$"
+  },
+  {
+    "id": "267-11.6-13",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "multiple-choice",
+    "text": "Find an equation of the tangent plane to the surface $x^2z+yz^2=3$ at the point $(1,2,1)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$2x+y+5z=3$"
+      },
+      {
+        "label": "B",
+        "text": "$2x+y+3z=7$"
+      },
+      {
+        "label": "C",
+        "text": "$2x-y+5z=5$"
+      },
+      {
+        "label": "D",
+        "text": "$2x+y+5z=9$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Let $F(x,y,z)=x^2z+yz^2$. Then $$\\nabla F=\\langle 2xz,\\;z^2,\\;x^2+2yz\\rangle,$$ and at $(1,2,1)$ this is $\\langle 2,1,5\\rangle$. The tangent plane is $$2(x-1)+1(y-2)+5(z-1)=0,$$ which simplifies to $2x+y+5z=9$. Choice A uses the level value $3$ as the constant instead of substituting the point. Choice B computes $F_z$ as $x^2+yz=3$, forgetting the factor of $2$ on $2yz$. Choice C has a sign error on the $y$ term. The answer is D."
+  },
+  {
+    "id": "267-11.6-14",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "free-response",
+    "text": "At a point $P$, a differentiable function $f(x,y,z)$ has maximum rate of change $6$, and this maximum occurs in the direction of the vector $\\langle 2,-1,2\\rangle$. Find the directional derivative of $f$ at $P$ in the direction of the vector $\\mathbf v=\\langle 2,3,6\\rangle$.",
+    "answer": "\\frac{26}{7}",
+    "solution": "The gradient points in the direction of maximum increase and has length equal to the maximum rate of change. The vector $\\langle 2,-1,2\\rangle$ has length $3$, so the unit vector in that direction is $\\frac13\\langle 2,-1,2\\rangle$, and $$\\nabla f(P)=6\\cdot\\tfrac13\\langle 2,-1,2\\rangle=\\langle 4,-2,4\\rangle.$$ Now $|\\mathbf v|=\\sqrt{4+9+36}=7$, so $\\mathbf u=\\frac17\\langle 2,3,6\\rangle$. Then $$D_{\\mathbf u}f=\\tfrac17(4\\cdot2+(-2)\\cdot3+4\\cdot6)=\\tfrac17(8-6+24)=\\tfrac{26}{7}.$$ $$\\boxed{\\frac{26}{7}}$$"
+  },
+  {
+    "id": "267-11.6-15",
+    "section": "§11.6. Directional Derivatives and the Gradient Vector",
+    "type": "free-response",
+    "text": "A hill has height (in meters) given by $h(x,y)=200-0.001x^2-0.002y^2$, where $x$ and $y$ are measured in meters. A hiker stands at the point where $x=25$ and $y=30$. If the hiker walks in the direction of steepest ascent, what is the slope of the path (vertical rise per unit of horizontal distance) at the start? Give the answer as an exact fraction.",
+    "answer": "\\frac{13}{100}",
+    "solution": "The slope in a given horizontal direction is the directional derivative of $h$. It is largest in the direction of $\\nabla h$, where it equals $|\\nabla h|$. Compute $$\\nabla h=\\langle -0.002x,\\,-0.004y\\rangle,$$ so at $(25,30)$: $$\\nabla h=\\langle -0.05,\\,-0.12\\rangle.$$ Then $$|\\nabla h|=\\sqrt{0.05^2+0.12^2}=\\sqrt{0.0025+0.0144}=\\sqrt{0.0169}=0.13.$$ The slope of the steepest ascent path is $0.13=\\frac{13}{100}$. $$\\boxed{\\frac{13}{100}}$$"
+  }
+]

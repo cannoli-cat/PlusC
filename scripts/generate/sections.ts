@@ -137,6 +137,120 @@ For T, N, and B, use multi-part with one blank per component.`,
 - Tangential and normal components of acceleration
 Vector answers use multi-part with one blank per component; components may be expressions in t.`,
     },
+    {
+        course: '267',
+        id: '11.1',
+        label: '§11.1. Multivariable Functions',
+        topics: `- Evaluating a function of two or three variables at a point
+- Domain of a function of two variables, described as a region of the plane (square roots, logarithms, denominators)
+- Range of a function of two variables
+- The equation of the level curve through a given point
+- Shapes of level curves (lines, circles, ellipses, parabolas, hyperbolas) and whether they are equally spaced
+- Matching a formula to a description in words of its graph or its level curves
+- Reading contour maps described in words: what closely spaced or widely spaced contours mean
+- Level surfaces of a function of three variables
+- Reading values and trends from a table of values of f(x, y)
+When a domain or a shape is the answer, use multiple-choice.`,
+    },
+    {
+        course: '267',
+        id: '11.3',
+        label: '§11.3. Partial Derivatives',
+        topics: `- First partial derivatives of functions of two or three variables (products, quotients, compositions, trig, exponential, logarithmic, and inverse trig functions, roots)
+- Partial derivatives evaluated at a point
+- Partial derivatives of a formula from science or geometry with several variables
+- Second partial derivatives and mixed partials; Clairaut's theorem
+- Implicit partial derivatives dz/dx and dz/dy for a surface given by an equation
+- Signs of partial derivatives from a description of how a function changes
+- Estimating a partial derivative from a table of values with difference quotients
+Free-response answers can be expressions in the function's variables.`,
+    },
+    {
+        course: '267',
+        id: '11.4',
+        label: '§11.4. Linearization and Tangent Planes',
+        topics: `- Tangent plane to a surface z = f(x, y) at a point
+- Linearization of a function at a point, and using it to approximate a nearby value
+- Estimating nearby values from a function's value and partial derivatives at a point
+- Total differential of a function of two or three variables
+- Applications of differentials: estimating a small change, the volume of a thin layer of material, or the maximum error in a computed quantity from measurement errors
+Ask for tangent planes as multiple-choice, or as the single coefficient or constant of z = ax + by + c.`,
+    },
+    {
+        course: '267',
+        id: '11.5',
+        label: '§11.5. The Chain Rule and Implicit Derivatives',
+        topics: `- Chain rule for z = f(x, y) where x and y depend on one variable t, and evaluating at a given t
+- Chain rule with two independent variables s and t
+- The general chain rule with more variables, using a tree diagram
+- Chain rule using given values of the functions and their partial derivatives at a point
+- Implicit differentiation dy/dx for a curve F(x, y) = 0, and the tangent line's slope at a point
+- Implicit partial derivatives for a surface F(x, y, z) = 0
+- Related rates with several changing quantities (geometric formulas, physical laws)`,
+    },
+    {
+        course: '267',
+        id: '11.6',
+        label: '§11.6. Directional Derivatives and the Gradient Vector',
+        topics: `- Gradient of a function of two or three variables, in general and at a point
+- Directional derivative in the direction of a vector (normalizing first) or of an angle
+- Maximum rate of change and the direction it occurs in; direction of fastest decrease; directions of zero change
+- Finding the gradient from directional derivatives in two known directions
+- Rate of change in a new direction from the maximum rate and its direction
+- Steepest ascent on a surface: the direction to move and the slope or angle of the path
+- Rate of change with respect to time for an object moving with a given velocity
+- Tangent plane and normal line to a level surface F(x, y, z) = k
+- The gradient is perpendicular to level curves; what level curves say about direction of travel
+Gradients and direction vectors use multi-part with one blank per component. Ask for tangent planes and normal lines as multiple-choice.`,
+    },
+    {
+        course: '267',
+        id: '11.7',
+        label: '§11.7. Minimum and Maximum Values',
+        topics: `- Second derivatives test at a critical point from given values of the second partial derivatives
+- Finding and classifying all critical points of a function
+- The value of the discriminant D at a critical point
+- Absolute maximum and minimum on a closed, bounded region (polygons, regions between curves, disks)
+- Optimization: the point on a plane or surface closest to a given point, largest box under a constraint, minimizing cost or surface area
+For a single point use multi-part with one blank per coordinate. For several points or classifications, use multiple-choice or select-all.`,
+    },
+    {
+        course: '267',
+        id: '12.1',
+        label: '§12.1. Double Integrals over Rectangular Regions',
+        topics: `- Riemann sums over a rectangle with given sample points (lower left, upper right, midpoints), from a formula or a table of values
+- Evaluating a double integral using geometry (as the volume of a familiar solid)
+- Iterated integrals over rectangles, including ones that need substitution or integration by parts
+- Choosing the easier order of integration (Fubini's theorem)
+- Separable integrands written as a product of two single integrals
+- Volume of a solid under a surface over a rectangle
+- Average value of a function over a rectangle`,
+    },
+    {
+        course: '267',
+        id: '12.2',
+        label: '§12.2. Double Integrals over General Regions',
+        topics: `- Iterated integrals with variable limits
+- Double integrals over regions bounded by curves, described in words (type I and type II regions)
+- Setting up the limits of integration for a region described in words
+- Reversing the order of integration, including to evaluate an integral that cannot be done in the given order
+- Combining a sum of two iterated integrals into one by reversing the order
+- Volume of a solid bounded by planes, or under a surface and above a region
+- Area of a region as a double integral
+When the answer is a set-up integral, use multiple-choice.`,
+    },
+    {
+        course: '267',
+        id: '12.3',
+        label: '§12.3. Double Integrals in Polar Coordinates',
+        topics: `- Evaluating double integrals over disks, annuli, and sectors with polar coordinates
+- Converting an iterated integral in rectangular coordinates to polar and evaluating it
+- Volumes of solids with circular symmetry bounded by two surfaces
+- Area of a region bounded by polar curves
+- Setting up an iterated integral in polar coordinates for a region described in words
+- Deciding whether rectangular or polar coordinates fit a region better
+When the answer is a set-up integral, use multiple-choice. Free-response answers are numbers, not expressions in r or theta. Mass and center of mass belong to a later section that this course skips, so leave them out.`,
+    },
 ]
 
 export function findSection(course: string, id: string): SectionSpec | undefined {
