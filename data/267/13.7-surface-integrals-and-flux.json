@@ -1,0 +1,354 @@
+[
+  {
+    "id": "267-13.7-1",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "multiple-choice",
+    "text": "Let $S$ be the portion of the plane $x+y+z=1$ lying in the first octant ($x\\ge 0$, $y\\ge 0$, $z\\ge 0$). Evaluate the scalar surface integral $$\\iint_S x\\,dS.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{\\sqrt{3}}{6}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{1}{6}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{\\sqrt{3}}{3}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{\\sqrt{2}}{6}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Write the plane as the graph $z=1-x-y$ over the triangle $D$: $x\\ge0$, $y\\ge0$, $x+y\\le1$. Then $z_x=-1$ and $z_y=-1$, so $$dS=\\sqrt{1+z_x^2+z_y^2}\\,dA=\\sqrt{3}\\,dA.$$ Therefore $$\\iint_S x\\,dS=\\sqrt{3}\\iint_D x\\,dA=\\sqrt{3}\\int_0^1\\int_0^{1-x}x\\,dy\\,dx=\\sqrt{3}\\int_0^1 x(1-x)\\,dx=\\sqrt{3}\\left(\\tfrac12-\\tfrac13\\right)=\\frac{\\sqrt{3}}{6}.$$ The correct choice is A. Choice B forgets the factor $\\sqrt{3}$ in $dS$. Choice D uses $\\sqrt{2}$ instead of $\\sqrt{3}$. Choice C comes from a miscalculated inner integral."
+  },
+  {
+    "id": "267-13.7-2",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "multiple-choice",
+    "text": "Let $S$ be the lateral surface of the cylinder $x^2+y^2=9$ with $0\\le z\\le 5$, oriented with the normal pointing away from the $z$-axis. Find the flux of $\\mathbf{F}=\\langle x,\\,y,\\,0\\rangle$ through $S$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$30\\pi$"
+      },
+      {
+        "label": "B",
+        "text": "$270\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$90\\pi$"
+      },
+      {
+        "label": "D",
+        "text": "$-90\\pi$"
+      }
+    ],
+    "answer": "C",
+    "solution": "On the cylinder the outward unit normal is $\\mathbf{n}=\\langle x/3,\\,y/3,\\,0\\rangle$. Then $$\\mathbf{F}\\cdot\\mathbf{n}=\\frac{x^2+y^2}{3}=\\frac{9}{3}=3,$$ which is constant on $S$. The area of $S$ is $2\\pi(3)(5)=30\\pi$. So $$\\text{Flux}=\\iint_S \\mathbf{F}\\cdot\\mathbf{n}\\,dS=3\\cdot 30\\pi=90\\pi.$$ The correct choice is C. Choice A forgets the factor $\\mathbf{F}\\cdot\\mathbf{n}=3$. Choice B multiplies by an extra factor of 3. Choice D uses the inward orientation."
+  },
+  {
+    "id": "267-13.7-3",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "multiple-choice",
+    "text": "Let $S$ be the part of the paraboloid $z=4-x^2-y^2$ that lies above the $xy$-plane, oriented with the normal pointing upward. Find the flux of $\\mathbf{F}=\\langle x,\\,y,\\,z\\rangle$ through $S$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-8\\pi$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{64\\pi}{3}$"
+      },
+      {
+        "label": "C",
+        "text": "$-24\\pi$"
+      },
+      {
+        "label": "D",
+        "text": "$24\\pi$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For the graph $z=g(x,y)=4-x^2-y^2$ with upward orientation, $\\mathbf{N}\\,dS=\\langle -g_x,\\,-g_y,\\,1\\rangle\\,dA=\\langle 2x,\\,2y,\\,1\\rangle\\,dA$. Then $$\\mathbf{F}\\cdot\\mathbf{N}=2x^2+2y^2+z=2x^2+2y^2+4-x^2-y^2=x^2+y^2+4.$$ The projection onto the $xy$-plane is the disk $x^2+y^2\\le4$. In polar coordinates, $$\\text{Flux}=\\int_0^{2\\pi}\\int_0^2 (r^2+4)\\,r\\,dr\\,d\\theta=2\\pi\\left[\\frac{r^4}{4}+2r^2\\right]_0^2=2\\pi(4+8)=24\\pi.$$ The correct choice is D. Choice C uses the downward orientation. Choice A uses the wrong signs on the partial derivative terms, giving $\\int(4-3r^2)\\,r\\,dr$. Choice B omits the factor $r$ from the polar area element."
+  },
+  {
+    "id": "267-13.7-4",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "free-response",
+    "text": "Water flows with velocity field $\\mathbf{v}=\\langle 0,\\,0,\\,z\\rangle$. Let $S$ be the part of the cone $z=\\sqrt{x^2+y^2}$ with $0\\le z\\le 2$, oriented with the normal pointing away from the $z$-axis (so it points outward and downward). Find the flux of $\\mathbf{v}$ through $S$.",
+    "answer": "-\\frac{16\\pi}{3}",
+    "solution": "Parametrize the cone by $\\mathbf{r}(r,\\theta)=\\langle r\\cos\\theta,\\,r\\sin\\theta,\\,r\\rangle$ for $0\\le r\\le2$, $0\\le\\theta\\le2\\pi$. Then $$\\mathbf{r}_r=\\langle\\cos\\theta,\\sin\\theta,1\\rangle,\\qquad \\mathbf{r}_\\theta=\\langle -r\\sin\\theta,\\,r\\cos\\theta,\\,0\\rangle,$$ $$\\mathbf{r}_r\\times\\mathbf{r}_\\theta=\\langle -r\\cos\\theta,\\,-r\\sin\\theta,\\,r\\rangle.$$ This vector points toward the $z$-axis and upward, which is the wrong orientation. So we use $$\\mathbf{N}=\\mathbf{r}_\\theta\\times\\mathbf{r}_r=\\langle r\\cos\\theta,\\,r\\sin\\theta,\\,-r\\rangle,$$ which points away from the $z$-axis. On $S$, $\\mathbf{v}=\\langle0,0,r\\rangle$, so $\\mathbf{v}\\cdot\\mathbf{N}=-r^2$. Then $$\\text{Flux}=\\int_0^{2\\pi}\\int_0^2(-r^2)\\,dr\\,d\\theta=2\\pi\\left(-\\frac{8}{3}\\right)=-\\frac{16\\pi}{3}.$$ $$\\boxed{-\\frac{16\\pi}{3}}$$"
+  },
+  {
+    "id": "267-13.7-5",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "multiple-choice",
+    "text": "Let $S$ be the upper hemisphere $x^2+y^2+z^2=4$, $z\\ge0$, oriented with the outward normal (pointing away from the origin). Let $\\mathbf{F}=\\langle 0,\\,0,\\,z-3\\rangle$. Which statement about the flux of $\\mathbf{F}$ through $S$ is correct?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The flux is positive, because the outward normal on the hemisphere points mostly upward."
+      },
+      {
+        "label": "B",
+        "text": "The flux is negative, because $\\mathbf{F}$ points downward on all of $S$ while the normal has a nonnegative $z$-component, so $\\mathbf{F}\\cdot\\mathbf{n}\\le0$ on $S$."
+      },
+      {
+        "label": "C",
+        "text": "The flux is zero, because the hemisphere is symmetric about the $z$-axis."
+      },
+      {
+        "label": "D",
+        "text": "The sign cannot be determined without computing the integral."
+      }
+    ],
+    "answer": "B",
+    "solution": "On $S$ we have $0\\le z\\le2$, so $z-3\\le -1<0$ and $\\mathbf{F}$ points downward everywhere on $S$. The outward unit normal is $\\mathbf{n}=\\langle x,y,z\\rangle/2$, whose $z$-component $z/2$ is nonnegative on the upper hemisphere. Hence $$\\mathbf{F}\\cdot\\mathbf{n}=\\frac{z(z-3)}{2}\\le 0,$$ with equality only along the boundary circle $z=0$. The integrand is negative on most of $S$ and never positive, so the flux is negative. The correct choice is B. Choice A ignores the direction of $\\mathbf{F}$. Choice C confuses symmetry in the angle with cancellation of the integrand, but $\\mathbf{F}\\cdot\\mathbf{n}$ does not change sign. Choice D is wrong because the sign argument above settles it."
+  },
+  {
+    "id": "267-13.7-6",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "free-response",
+    "text": "Let $S$ be the part of the plane $z=1+x+2y$ lying over the rectangle $0\\le x\\le 1$, $0\\le y\\le 2$ in the $xy$-plane. Consider the scalar surface integral $$\\iint_S (x+y)\\,dS.$$ Write $dS = c\\,dA$, where $dA=dx\\,dy$. Find the constant $c$ in the first blank and the value of the surface integral in the second blank.",
+    "solution": "For a graph $z=g(x,y)$ we have $dS=\\sqrt{1+g_x^2+g_y^2}\\,dA$. Here $g_x=1$ and $g_y=2$, so $$c=\\sqrt{1+1+4}=\\sqrt{6}.$$ Then $$\\iint_S (x+y)\\,dS=\\sqrt{6}\\int_0^1\\int_0^2 (x+y)\\,dy\\,dx.$$ The inner integral is $\\int_0^2 (x+y)\\,dy = 2x+2$. The outer integral is $\\int_0^1 (2x+2)\\,dx = 1+2=3$. So the integral equals $3\\sqrt{6}$. Final values: $c=\\sqrt{6}$ and the integral is $3\\sqrt{6}$.",
+    "answer": [
+      {
+        "label": "c:",
+        "value": "\\sqrt{6}"
+      },
+      {
+        "label": "Integral:",
+        "value": "3\\sqrt{6}"
+      }
+    ]
+  },
+  {
+    "id": "267-13.7-7",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "free-response",
+    "text": "Let $S$ be the boundary of the unit cube $0\\le x\\le 1$, $0\\le y\\le 1$, $0\\le z\\le 1$, made of its six square faces and oriented with the outward normal. Let $\\mathbf{F}=\\langle x+1,\\,2y,\\,3z\\rangle$. Compute the flux of $\\mathbf{F}$ through three of the faces and through the whole surface. In the first blank give the flux through the face $x=1$, in the second the flux through the face $x=0$, in the third the flux through the face $z=1$, and in the fourth the total flux through all six faces.",
+    "solution": "On each face the flux is $\\iint \\mathbf{F}\\cdot\\mathbf{n}\\,dS$, and each face has area $1$.\n\nFace $x=1$: $\\mathbf{n}=\\langle 1,0,0\\rangle$ and $\\mathbf{F}\\cdot\\mathbf{n}=x+1=2$. The flux is $2\\cdot 1=2$.\n\nFace $x=0$: $\\mathbf{n}=\\langle -1,0,0\\rangle$ and $\\mathbf{F}\\cdot\\mathbf{n}=-(x+1)=-1$. The flux is $-1$.\n\nFace $y=1$: $\\mathbf{n}=\\langle 0,1,0\\rangle$ and $\\mathbf{F}\\cdot\\mathbf{n}=2y=2$. The flux is $2$.\n\nFace $y=0$: $\\mathbf{n}=\\langle 0,-1,0\\rangle$ and $\\mathbf{F}\\cdot\\mathbf{n}=-2y=0$. The flux is $0$.\n\nFace $z=1$: $\\mathbf{n}=\\langle 0,0,1\\rangle$ and $\\mathbf{F}\\cdot\\mathbf{n}=3z=3$. The flux is $3$.\n\nFace $z=0$: $\\mathbf{n}=\\langle 0,0,-1\\rangle$ and $\\mathbf{F}\\cdot\\mathbf{n}=-3z=0$. The flux is $0$.\n\nTotal: $2+(-1)+2+0+3+0=6$. Final values: face $x=1$ gives $2$, face $x=0$ gives $-1$, face $z=1$ gives $3$, and the total is $6$.",
+    "answer": [
+      {
+        "label": "Face x=1:",
+        "value": "2"
+      },
+      {
+        "label": "Face x=0:",
+        "value": "-1"
+      },
+      {
+        "label": "Face z=1:",
+        "value": "3"
+      },
+      {
+        "label": "Total:",
+        "value": "6"
+      }
+    ]
+  },
+  {
+    "id": "267-13.7-8",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "multiple-choice",
+    "text": "A point charge at the origin produces the electric field $$\\mathbf{E}=5\\,\\frac{\\langle x,y,z\\rangle}{(x^2+y^2+z^2)^{3/2}}.$$ Let $S$ be the sphere $x^2+y^2+z^2=9$, oriented with the normal pointing toward the origin (inward). What is the flux of $\\mathbf{E}$ through $S$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-20\\pi$"
+      },
+      {
+        "label": "B",
+        "text": "$20\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$-\\dfrac{20\\pi}{9}$"
+      },
+      {
+        "label": "D",
+        "text": "$-60\\pi$"
+      }
+    ],
+    "answer": "A",
+    "solution": "On the sphere of radius $3$, the outward unit normal is $\\mathbf{n}_{out}=\\langle x,y,z\\rangle/3$ and $|\\langle x,y,z\\rangle|=3$. Then $$\\mathbf{E}\\cdot\\mathbf{n}_{out}=5\\,\\frac{x^2+y^2+z^2}{3^3\\cdot 3}=5\\cdot\\frac{9}{81}=\\frac{5}{9}.$$ The area of the sphere is $4\\pi\\cdot 9=36\\pi$, so the outward flux is $\\frac{5}{9}\\cdot 36\\pi=20\\pi$. The given orientation is inward, which reverses the sign, so the flux is $-20\\pi$. Choice B forgets the inward orientation. Choice C uses $4\\pi$ instead of the area $36\\pi$. Choice D uses $|\\mathbf{r}|^2$ instead of $|\\mathbf{r}|^3$ in the denominator, giving $\\mathbf{E}\\cdot\\mathbf{n}=5/3$, and then applies the inward sign. The answer is A."
+  },
+  {
+    "id": "267-13.7-9",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "free-response",
+    "text": "Let $S$ be the part of the sphere $x^2+y^2+z^2=4$ lying in the first octant ($x\\ge0$, $y\\ge0$, $z\\ge0$), oriented with the normal pointing away from the origin. Find the flux of $\\mathbf{F}=\\langle 0,\\,0,\\,z\\rangle$ through $S$.",
+    "answer": "\\frac{4\\pi}{3}",
+    "solution": "Parametrize the sphere by $\\mathbf{r}(\\varphi,\\theta)=\\langle 2\\sin\\varphi\\cos\\theta,\\,2\\sin\\varphi\\sin\\theta,\\,2\\cos\\varphi\\rangle$ with $0\\le\\varphi\\le\\pi/2$ and $0\\le\\theta\\le\\pi/2$. The outward unit normal is $\\mathbf{n}=\\langle x,y,z\\rangle/2$, and $dS=4\\sin\\varphi\\,d\\varphi\\,d\\theta$. Then $$\\mathbf{F}\\cdot\\mathbf{n}=z\\cdot\\frac{z}{2}=\\frac{z^2}{2}=\\frac{4\\cos^2\\varphi}{2}=2\\cos^2\\varphi.$$ So $$\\text{Flux}=\\int_0^{\\pi/2}\\int_0^{\\pi/2} 2\\cos^2\\varphi\\cdot 4\\sin\\varphi\\,d\\varphi\\,d\\theta = 8\\cdot\\frac{\\pi}{2}\\int_0^{\\pi/2}\\cos^2\\varphi\\sin\\varphi\\,d\\varphi.$$ With $u=\\cos\\varphi$, the last integral equals $\\int_0^1 u^2\\,du=\\frac13$. Therefore the flux is $8\\cdot\\frac{\\pi}{2}\\cdot\\frac13=\\frac{4\\pi}{3}$.\n\n$$\\boxed{\\frac{4\\pi}{3}}$$"
+  },
+  {
+    "id": "267-13.7-10",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "select-all",
+    "text": "Let $S$ be the unit sphere $x^2+y^2+z^2=1$, oriented with the normal pointing toward the origin (inward). Which of the following statements about the flux through $S$ is true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The flux of $\\mathbf{F}=\\langle x,y,z\\rangle$ through $S$ is positive."
+      },
+      {
+        "label": "B",
+        "text": "The flux of the constant field $\\mathbf{F}=\\langle 1,0,0\\rangle$ through $S$ is positive."
+      },
+      {
+        "label": "C",
+        "text": "The flux of $\\mathbf{F}=\\langle -x,-y,-z\\rangle$ through $S$ is negative."
+      },
+      {
+        "label": "D",
+        "text": "The flux of $\\mathbf{F}=\\langle y,-x,0\\rangle$ through $S$ is zero."
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "solution": "The inward unit normal is $\\mathbf{n}=-\\langle x,y,z\\rangle$ on the unit sphere.\n\nA: $\\mathbf{F}\\cdot\\mathbf{n}=-(x^2+y^2+z^2)=-1$ everywhere, so the flux is $-4\\pi$, which is negative. False.\n\nB: $\\mathbf{F}\\cdot\\mathbf{n}=-x$. This is positive on the half with $x<0$ and negative on the half with $x>0$, and by symmetry the flux is $0$, not positive. False.\n\nC: $\\mathbf{F}\\cdot\\mathbf{n}=(-\\langle x,y,z\\rangle)\\cdot(-\\langle x,y,z\\rangle)=1$ everywhere, so the flux is $4\\pi$, which is positive. False.\n\nD: $\\mathbf{F}\\cdot\\mathbf{n}=-(xy-yx+0)=0$ everywhere, so the field is tangent to the sphere and the flux is $0$. True.\n\nThe only correct choice is D."
+  },
+  {
+    "id": "267-13.7-11",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "multiple-choice",
+    "text": "Let $S$ be the part of the paraboloid $z=x^2+y^2$ lying below the plane $z=1$. Find the surface area of $S$, that is, evaluate $$\\iint_S dS.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{\\pi\\,(5\\sqrt5-1)}{6}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{2\\pi\\,(2\\sqrt2-1)}{3}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{\\pi\\,(5\\sqrt5-1)}{12}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For the graph $z=f(x,y)=x^2+y^2$ we have $dS=\\sqrt{1+f_x^2+f_y^2}\\,dA=\\sqrt{1+4x^2+4y^2}\\,dA$. The surface lies over the disk $x^2+y^2\\le 1$. In polar coordinates $$\\iint_S dS=\\int_0^{2\\pi}\\int_0^1 \\sqrt{1+4r^2}\\,r\\,dr\\,d\\theta.$$ Let $u=1+4r^2$, so $du=8r\\,dr$. Then $$\\int_0^1 r\\sqrt{1+4r^2}\\,dr=\\frac18\\int_1^5 u^{1/2}\\,du=\\frac18\\cdot\\frac23\\left(5^{3/2}-1\\right)=\\frac{5\\sqrt5-1}{12}.$$ Multiplying by $2\\pi$ gives $$\\frac{\\pi(5\\sqrt5-1)}{6}.$$ Choice B is the area of the flat disk, which omits the factor $\\sqrt{1+4r^2}$. Choice C uses $\\sqrt{1+r^2}$ by forgetting the factor 2 in each partial derivative. Choice D uses $\\pi$ in place of $2\\pi$ for the angular integral. The answer is A."
+  },
+  {
+    "id": "267-13.7-12",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "select-all",
+    "text": "Let $S$ be the lateral surface of the cylinder $x^2+y^2=1$, $0\\le z\\le 2$, oriented with the normal pointing away from the $z$-axis. Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The flux of $\\langle x,\\,y,\\,0\\rangle$ through $S$ is negative."
+      },
+      {
+        "label": "B",
+        "text": "The flux of $\\langle y,\\,-x,\\,0\\rangle$ through $S$ is $0$."
+      },
+      {
+        "label": "C",
+        "text": "The flux of $\\langle 0,\\,0,\\,z\\rangle$ through $S$ is positive."
+      },
+      {
+        "label": "D",
+        "text": "If the orientation of $S$ is reversed (normal pointing toward the $z$-axis), the flux of $\\langle 2x,\\,2y,\\,5\\rangle$ through $S$ is $-8\\pi$."
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "solution": "On the cylinder $x^2+y^2=1$ the outward unit normal is $\\mathbf n=\\langle x,y,0\\rangle$, and $dS=d\\theta\\,dz$ with $0\\le\\theta\\le2\\pi$, $0\\le z\\le 2$. The area of $S$ is $2\\pi\\cdot 1\\cdot 2=4\\pi$.\n\nA: $\\langle x,y,0\\rangle\\cdot\\mathbf n=x^2+y^2=1>0$, so the flux is $4\\pi$, which is positive. The statement is false.\n\nB: $\\langle y,-x,0\\rangle\\cdot\\mathbf n=xy-xy=0$ everywhere on $S$, so the flux is $0$. True.\n\nC: $\\langle 0,0,z\\rangle\\cdot\\mathbf n=0$ because the normal has no $z$-component, so the flux is $0$, not positive. False.\n\nD: With the outward normal, $\\langle 2x,2y,5\\rangle\\cdot\\mathbf n=2(x^2+y^2)=2$, so the flux is $2\\cdot 4\\pi=8\\pi$. Reversing the orientation changes the sign, giving $-8\\pi$. True.\n\nThe correct choices are B and D."
+  },
+  {
+    "id": "267-13.7-13",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "multiple-choice",
+    "text": "Let $S$ be the graph of $z=xy$ over the rectangle $0\\le x\\le 1$, $0\\le y\\le 2$, oriented with the normal pointing upward. Find the flux of the constant field $\\mathbf F=\\langle 1,\\,2,\\,3\\rangle$ through $S$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$2$"
+      },
+      {
+        "label": "B",
+        "text": "$-2$"
+      },
+      {
+        "label": "C",
+        "text": "$6$"
+      },
+      {
+        "label": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For an upward-oriented graph $z=g(x,y)$ and $\\mathbf F=\\langle P,Q,R\\rangle$, $$\\iint_S \\mathbf F\\cdot d\\mathbf S=\\iint_D\\left(-P\\,g_x-Q\\,g_y+R\\right)dA.$$ Here $g_x=y$ and $g_y=x$, so the integrand is $-y-2x+3$. Then $$\\int_0^1\\int_0^2 (3-y-2x)\\,dy\\,dx=\\int_0^1\\left(6-2-4x\\right)dx=\\int_0^1(4-4x)\\,dx=4-2=2.$$ Choice B is the flux for the downward orientation. Choice C comes from a sign error on the $x$-term, giving $3-y+2x$. Choice D comes from using $+y+2x+3$, with both signs wrong. The answer is A."
+  },
+  {
+    "id": "267-13.7-14",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "multiple-choice",
+    "text": "Gas flows with velocity field $\\mathbf v=\\langle x,\\,y,\\,2z\\rangle$. Let $S$ be the closed surface consisting of the cone $z=\\sqrt{x^2+y^2}$ for $0\\le z\\le 1$ together with the flat disk $x^2+y^2\\le 1$ in the plane $z=1$. Orient $S$ with the normal pointing out of the region enclosed by the cone and the disk. Compute the total flux of $\\mathbf v$ through $S$, piece by piece.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{4\\pi}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$2\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{8\\pi}{3}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{2\\pi}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Top disk: the outward normal is $\\mathbf k$, and $\\mathbf v\\cdot\\mathbf k=2z=2$ on $z=1$. The flux is $2\\cdot\\pi(1)^2=2\\pi$.\n\nCone: for $z=\\sqrt{x^2+y^2}=r$, the upward-pointing normal vector is $\\langle -x/r,\\,-y/r,\\,1\\rangle$. Then $$\\mathbf v\\cdot\\langle -x/r,-y/r,1\\rangle=-\\frac{x^2+y^2}{r}+2z=-r+2r=r.$$ The outward normal on the cone points downward and away from the axis, which is opposite to the upward normal. So the cone flux is $$-\\iint_{x^2+y^2\\le1} r\\,dA=-\\int_0^{2\\pi}\\int_0^1 r\\cdot r\\,dr\\,d\\theta=-\\frac{2\\pi}{3}.$$\n\nTotal: $2\\pi-\\dfrac{2\\pi}{3}=\\dfrac{4\\pi}{3}$. Choice B omits the cone. Choice C uses the wrong orientation on the cone, giving $2\\pi+2\\pi/3$. Choice D is only the magnitude of the cone piece. The answer is A."
+  },
+  {
+    "id": "267-13.7-15",
+    "section": "§13.7. Surface Integrals and Flux",
+    "type": "select-all",
+    "text": "Let $S$ be the flat disk $x^2+y^2\\le 1$ in the plane $z=1$. Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "With the normal pointing upward, the flux of $\\langle 0,\\,0,\\,-z\\rangle$ through $S$ is positive."
+      },
+      {
+        "label": "B",
+        "text": "With the normal pointing upward, the flux of $\\langle y,\\,x,\\,2\\rangle$ through $S$ is $2\\pi$."
+      },
+      {
+        "label": "C",
+        "text": "With the normal pointing downward, the flux of $\\langle 0,\\,0,\\,3\\rangle$ through $S$ is $-3\\pi$."
+      },
+      {
+        "label": "D",
+        "text": "With the normal pointing upward, the flux of $\\langle x,\\,y,\\,0\\rangle$ through $S$ is positive."
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "solution": "The disk has area $\\pi$, and its unit normal is $\\mathbf n=\\mathbf k$ (upward) or $\\mathbf n=-\\mathbf k$ (downward). The flux is $\\iint_S \\mathbf F\\cdot\\mathbf n\\,dS$.\n\nA: With $\\mathbf n=\\mathbf k$, $\\langle 0,0,-z\\rangle\\cdot\\mathbf k=-z=-1$. The flux is $-\\pi$, which is negative. False.\n\nB: $\\langle y,x,2\\rangle\\cdot\\mathbf k=2$, so the flux is $2\\pi$. True.\n\nC: With $\\mathbf n=-\\mathbf k$, $\\langle 0,0,3\\rangle\\cdot(-\\mathbf k)=-3$, so the flux is $-3\\pi$. True.\n\nD: $\\langle x,y,0\\rangle\\cdot\\mathbf k=0$, so the flux is $0$, not positive. False.\n\nThe correct choices are B and C."
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "267-13.3-1",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "free-response",
+    "text": "Let $\\mathbf{F}(x,y,z)=\\langle 2xy,\\; x^2+z,\\; y+3z^2\\rangle$, which is conservative on $\\mathbb{R}^3$. Let $C$ be the curve $\\mathbf{r}(t)=\\langle 1+t,\\; t,\\; 2-t\\rangle$ for $0\\le t\\le 1$. Evaluate $$\\int_C \\mathbf{F}\\cdot d\\mathbf{r}.$$",
+    "answer": "-2",
+    "solution": "Look for a potential $f$ with $f_x=2xy$, $f_y=x^2+z$, $f_z=y+3z^2$. Integrating $f_x$ with respect to $x$ gives $f=x^2y+g(y,z)$. Then $f_y=x^2+g_y=x^2+z$, so $g_y=z$ and $g=yz+h(z)$. Then $f_z=y+h'(z)=y+3z^2$, so $h(z)=z^3$ (up to a constant). Hence $$f(x,y,z)=x^2y+yz+z^3.$$ The curve starts at $\\mathbf{r}(0)=(1,0,2)$ and ends at $\\mathbf{r}(1)=(2,1,1)$. By the Fundamental Theorem of Line Integrals, $$\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=f(2,1,1)-f(1,0,2).$$ We have $f(2,1,1)=4+1+1=6$ and $f(1,0,2)=0+0+8=8$. Therefore the integral is $6-8=\\boxed{-2}$."
+  },
+  {
+    "id": "267-13.3-2",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "multiple-choice",
+    "text": "Which of the following vector fields is conservative on $\\mathbb{R}^2$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\mathbf{F}=\\langle y^2,\\; x^2\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\mathbf{F}=\\langle -y,\\; x\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\mathbf{F}=\\langle x^2y,\\; x^3\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\mathbf{F}=\\langle 2xy+3,\\; x^2-2y\\rangle$"
+      }
+    ],
+    "answer": "D",
+    "solution": "On $\\mathbb{R}^2$, which is simply connected, a field $\\langle P,Q\\rangle$ with continuous partial derivatives is conservative exactly when $P_y=Q_x$. For A, $P_y=2y$ and $Q_x=2x$, which are not equal. For B, $P_y=-1$ and $Q_x=1$, which are not equal; this choice comes from a sign error in the rotation field. For C, $P_y=x^2$ and $Q_x=3x^2$, which are not equal. For D, $P_y=2x$ and $Q_x=2x$, which are equal. So the answer is D. Indeed, $f=x^2y+3x-y^2$ is a potential."
+  },
+  {
+    "id": "267-13.3-3",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "free-response",
+    "text": "The vector field $\\mathbf{F}(x,y)=\\langle 2xy+\\sin y,\\; x^2+x\\cos y+2y\\rangle$ is conservative on $\\mathbb{R}^2$. Let $f$ be the potential function with $\\nabla f=\\mathbf{F}$ and $f(0,0)=0$. Find $f\\left(2,\\tfrac{\\pi}{2}\\right)$.",
+    "answer": "2\\pi+2+\\frac{\\pi^2}{4}",
+    "solution": "Integrate $f_x=2xy+\\sin y$ with respect to $x$: $f=x^2y+x\\sin y+g(y)$. Then $f_y=x^2+x\\cos y+g'(y)$. Matching this with $x^2+x\\cos y+2y$ gives $g'(y)=2y$, so $g(y)=y^2+C$. Thus $f=x^2y+x\\sin y+y^2+C$. The condition $f(0,0)=0$ gives $C=0$, so $$f(x,y)=x^2y+x\\sin y+y^2.$$ Now evaluate at $\\left(2,\\tfrac{\\pi}{2}\\right)$: $$f\\left(2,\\tfrac{\\pi}{2}\\right)=4\\cdot\\tfrac{\\pi}{2}+2\\cdot 1+\\tfrac{\\pi^2}{4}=\\boxed{2\\pi+2+\\frac{\\pi^2}{4}}.$$"
+  },
+  {
+    "id": "267-13.3-4",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "select-all",
+    "text": "Which of the following statements are true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "If $\\mathbf{F}$ is conservative on an open connected region $D$, then $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}=0$ for every closed curve $C$ in $D$."
+      },
+      {
+        "label": "B",
+        "text": "If $\\mathbf{F}=\\nabla f$ and $C$ is a smooth curve from $P$ to $Q$, then $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}=f(P)-f(Q)$."
+      },
+      {
+        "label": "C",
+        "text": "The field $\\mathbf{F}=\\left\\langle \\dfrac{-y}{x^2+y^2},\\dfrac{x}{x^2+y^2}\\right\\rangle$ is conservative on the punctured plane $\\mathbb{R}^2\\setminus\\{(0,0)\\}$, because $P_y=Q_x$ there."
+      },
+      {
+        "label": "D",
+        "text": "If two paths $C_1$ and $C_2$ in an open connected region $D$ have the same endpoints but $\\int_{C_1}\\mathbf{F}\\cdot d\\mathbf{r}\\neq\\int_{C_2}\\mathbf{F}\\cdot d\\mathbf{r}$, then $\\mathbf{F}$ is not conservative on $D$."
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "solution": "A is true: for a conservative field the line integral depends only on the endpoints, and for a closed curve the endpoints coincide, so the integral is $f(P)-f(P)=0$. B is false: the Fundamental Theorem gives $f(Q)-f(P)$, so the stated sign is reversed. C is false: although $P_y=Q_x$ on the punctured plane, that region is not simply connected, and the integral around the unit circle is $\\int_0^{2\\pi}1\\,dt=2\\pi\\neq 0$, so the field is not conservative there. D is true: it is the contrapositive of path independence, since a conservative field must give equal integrals along any two paths with the same endpoints. The correct choices are A and D."
+  },
+  {
+    "id": "267-13.3-5",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "free-response",
+    "text": "The force field $\\mathbf{F}(x,y)=\\langle 3x^2y+2x,\\; x^3+4y\\rangle$ is conservative on $\\mathbb{R}^2$. Let $f$ be the potential function with $\\nabla f=\\mathbf{F}$ and $f(0,0)=0$. Find $f(1,1)$, find $f(2,-1)$, and find the work done by $\\mathbf{F}$ in moving an object along any smooth path from $(1,1)$ to $(2,-1)$.",
+    "solution": "Integrate $f_x=3x^2y+2x$ with respect to $x$: $f=x^3y+x^2+g(y)$. Then $f_y=x^3+g'(y)$. Matching this with $x^3+4y$ gives $g'(y)=4y$, so $g(y)=2y^2+C$. The condition $f(0,0)=0$ gives $C=0$, so $$f(x,y)=x^3y+x^2+2y^2.$$ Then $f(1,1)=1+1+2=4$ and $f(2,-1)=8(-1)+4+2=-2$. By the Fundamental Theorem of Line Integrals, the work along any smooth path from $(1,1)$ to $(2,-1)$ is $f(2,-1)-f(1,1)=-2-4=-6$. So $f(1,1)=4$, $f(2,-1)=-2$, and the work is $-6$.",
+    "answer": [
+      {
+        "label": "f(1,1):",
+        "value": "4"
+      },
+      {
+        "label": "f(2,-1):",
+        "value": "-2"
+      },
+      {
+        "label": "Work from (1,1) to (2,-1):",
+        "value": "-6"
+      }
+    ]
+  },
+  {
+    "id": "267-13.3-6",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "free-response",
+    "text": "Consider the vector field $$\\mathbf{F}(x,y)=\\langle axy+y^3,\\; 3x^2+bxy^2\\rangle,$$ where $a$ and $b$ are constants. Suppose $\\mathbf{F}$ is conservative on $\\mathbb{R}^2$. Find the value of $a$, find the value of $b$, and then, using these values, evaluate $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}$, where $C$ is any smooth curve from $(0,0)$ to $(1,2)$.",
+    "solution": "Write $P=axy+y^3$ and $Q=3x^2+bxy^2$. A conservative field on $\\mathbb{R}^2$ must satisfy $P_y=Q_x$. Here $$P_y=ax+3y^2,\\qquad Q_x=6x+by^2.$$ Matching coefficients gives $a=6$ and $b=3$.\n\nNow $\\mathbf{F}=\\langle 6xy+y^3,\\;3x^2+3xy^2\\rangle$. Integrate $f_x=6xy+y^3$ with respect to $x$: $$f(x,y)=3x^2y+xy^3+g(y).$$ Then $f_y=3x^2+3xy^2+g'(y)$, which must equal $3x^2+3xy^2$, so $g'(y)=0$. Take $f(x,y)=3x^2y+xy^3$.\n\nBy the Fundamental Theorem of Line Integrals, $$\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=f(1,2)-f(0,0)=(3\\cdot1\\cdot2+1\\cdot8)-0=14.$$\n\nThus $a=6$, $b=3$, and the integral equals $14$.",
+    "answer": [
+      {
+        "label": "a:",
+        "value": "6"
+      },
+      {
+        "label": "b:",
+        "value": "3"
+      },
+      {
+        "label": "Integral:",
+        "value": "14"
+      }
+    ]
+  },
+  {
+    "id": "267-13.3-7",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "multiple-choice",
+    "text": "Let $\\mathbf{F}(x,y)=\\langle y,\\;2x\\rangle$. Let $C_1$ be the line segment from $(0,0)$ to $(1,1)$. Let $C_2$ be the path that goes along the $x$-axis from $(0,0)$ to $(1,0)$ and then straight up from $(1,0)$ to $(1,1)$. Which statement is correct?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\int_{C_1}\\mathbf{F}\\cdot d\\mathbf{r}=\\int_{C_2}\\mathbf{F}\\cdot d\\mathbf{r}=\\tfrac{3}{2}$, so the line integral is path independent."
+      },
+      {
+        "label": "B",
+        "text": "$\\int_{C_1}\\mathbf{F}\\cdot d\\mathbf{r}=\\tfrac{3}{2}$ and $\\int_{C_2}\\mathbf{F}\\cdot d\\mathbf{r}=1$, so $\\mathbf{F}$ is not conservative."
+      },
+      {
+        "label": "C",
+        "text": "$\\int_{C_1}\\mathbf{F}\\cdot d\\mathbf{r}=\\tfrac{3}{2}$ and $\\int_{C_2}\\mathbf{F}\\cdot d\\mathbf{r}=2$, so $\\mathbf{F}$ is conservative."
+      },
+      {
+        "label": "D",
+        "text": "$\\int_{C_1}\\mathbf{F}\\cdot d\\mathbf{r}=\\tfrac{3}{2}$ and $\\int_{C_2}\\mathbf{F}\\cdot d\\mathbf{r}=2$, so the line integral is not path independent and $\\mathbf{F}$ is not conservative."
+      }
+    ],
+    "answer": "D",
+    "solution": "On $C_1$: $x=t$, $y=t$ for $0\\le t\\le 1$, so $dx=dy=dt$. $$\\int_{C_1}y\\,dx+2x\\,dy=\\int_0^1 (t+2t)\\,dt=\\tfrac{3}{2}.$$\n\nOn the horizontal piece of $C_2$, $y=0$ and $dy=0$, so the integral is $0$. On the vertical piece, $x=1$ and $dx=0$, so $$\\int_{C_2}y\\,dx+2x\\,dy=0+\\int_0^1 2\\,dy=2.$$\n\nSince $\\tfrac{3}{2}\\ne 2$, two paths with the same endpoints give different values. The line integral is not path independent, so $\\mathbf{F}$ is not conservative. (Check: $P_y=1\\ne 2=Q_x$.) Choice A assumes the first value holds for both paths. Choice B drops the factor $2$ on the vertical piece. Choice C reaches the wrong conclusion from the correct values. The correct choice is D."
+  },
+  {
+    "id": "267-13.3-8",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "select-all",
+    "text": "Which of the following statements are true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The field $\\mathbf{F}(x,y)=\\left\\langle \\dfrac{-y}{x^2+y^2},\\dfrac{x}{x^2+y^2}\\right\\rangle$ satisfies $P_y=Q_x$ on its domain $\\mathbb{R}^2\\setminus\\{(0,0)\\}$, so it is conservative there."
+      },
+      {
+        "label": "B",
+        "text": "If $\\mathbf{F}$ is conservative on a region $D$, then $\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}=0$ for every piecewise smooth closed curve $C$ in $D$."
+      },
+      {
+        "label": "C",
+        "text": "The region $\\{(x,y):x^2+y^2>9\\}$ is open and connected but not simply connected."
+      },
+      {
+        "label": "D",
+        "text": "If $\\mathbf{F}=\\nabla f$ with $f(1,0)=3$ and $f(2,4)=10$, then $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=7$ for every piecewise smooth curve $C$ from $(1,0)$ to $(2,4)$."
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "solution": "A: False. Direct computation gives $P_y=Q_x=\\dfrac{y^2-x^2}{(x^2+y^2)^2}$, but the domain is not simply connected. Around the unit circle $\\mathbf{r}(t)=\\langle\\cos t,\\sin t\\rangle$, $0\\le t\\le 2\\pi$, we get $\\oint\\mathbf{F}\\cdot d\\mathbf{r}=\\int_0^{2\\pi}1\\,dt=2\\pi\\ne 0$, so $\\mathbf{F}$ is not conservative.\n\nB: True. A conservative field is path independent, so the integral around any closed curve (same start and end point) is $0$.\n\nC: True. The region does not contain its boundary circle, so it is open, and any two points can be joined by a path inside it, so it is connected. It has a hole, so a loop around the hole cannot be shrunk to a point inside the region. It is not simply connected.\n\nD: True. By the Fundamental Theorem of Line Integrals, $\\int_C\\nabla f\\cdot d\\mathbf{r}=f(2,4)-f(1,0)=10-3=7$ for every such curve.\n\nThe true statements are B, C, and D."
+  },
+  {
+    "id": "267-13.3-9",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "free-response",
+    "text": "A particle moves in the force field $$\\mathbf{F}(x,y,z)=\\langle e^{yz},\\; xz\\,e^{yz},\\; xy\\,e^{yz}\\rangle,$$ which is conservative on $\\mathbb{R}^3$. Let $A=(1,0,3)$ and $B=(2,1,1)$. Find the work done by $\\mathbf{F}$ in moving the particle along any smooth path from $A$ to $B$, then the work done along any smooth path from $B$ back to $A$, and finally the work done around any closed curve that starts and ends at $A$.",
+    "solution": "Find a potential function. Integrating $f_x=e^{yz}$ gives $f=xe^{yz}+g(y,z)$. Then $f_y=xze^{yz}+g_y$ must equal $xze^{yz}$, so $g_y=0$. Likewise $f_z=xye^{yz}+g_z$ must equal $xye^{yz}$, so $g_z=0$. Take $f(x,y,z)=xe^{yz}$.\n\nThen $f(A)=1\\cdot e^{0}=1$ and $f(B)=2e^{1}=2e$.\n\nWork from $A$ to $B$: $f(B)-f(A)=2e-1$.\n\nWork from $B$ to $A$: $f(A)-f(B)=1-2e$.\n\nWork around any closed curve: the start and end points coincide, so the work is $f(A)-f(A)=0$.\n\nThe values are $2e-1$, $1-2e$, and $0$.",
+    "answer": [
+      {
+        "label": "Work from A to B:",
+        "value": "2e-1"
+      },
+      {
+        "label": "Work from B to A:",
+        "value": "1-2e"
+      },
+      {
+        "label": "Work around closed curve:",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "id": "267-13.3-10",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "free-response",
+    "text": "Let $\\mathbf{F}(x,y)=\\left\\langle \\dfrac{y}{1+x^2y^2},\\;\\dfrac{x}{1+x^2y^2}\\right\\rangle$, which is the gradient of a function defined on $\\mathbb{R}^2$. Let $C$ be the curve $\\mathbf{r}(t)=\\langle 1+t,\\;1+t^2\\rangle$ for $0\\le t\\le 1$. Evaluate $$\\int_C\\mathbf{F}\\cdot d\\mathbf{r}.$$",
+    "answer": "\\arctan 4-\\frac{\\pi}{4}",
+    "solution": "Look for $f$ with $\\nabla f=\\mathbf{F}$. Try $f(x,y)=\\arctan(xy)$. Then $$f_x=\\frac{y}{1+x^2y^2},\\qquad f_y=\\frac{x}{1+x^2y^2},$$ so $\\nabla f=\\mathbf{F}$.\n\nThe curve starts at $\\mathbf{r}(0)=(1,1)$ and ends at $\\mathbf{r}(1)=(2,2)$. By the Fundamental Theorem of Line Integrals, $$\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=f(2,2)-f(1,1)=\\arctan 4-\\arctan 1=\\arctan 4-\\frac{\\pi}{4}.$$\n\n$$\\boxed{\\arctan 4-\\frac{\\pi}{4}}$$"
+  },
+  {
+    "id": "267-13.3-11",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "multiple-choice",
+    "text": "Let $f$ be a function of two variables whose gradient $\\nabla f$ is continuous on $\\mathbb{R}^2$. Suppose $f(0,0)=3$, $f(2,1)=8$, and $f(1,4)=-2$. Let $C$ be any piecewise smooth curve from $(1,4)$ to $(2,1)$. Evaluate $$\\int_C \\nabla f\\cdot d\\mathbf{r}.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-10$"
+      },
+      {
+        "label": "B",
+        "text": "$5$"
+      },
+      {
+        "label": "C",
+        "text": "$10$"
+      },
+      {
+        "label": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the Fundamental Theorem of Line Integrals, $$\\int_C \\nabla f\\cdot d\\mathbf{r}=f(\\text{end})-f(\\text{start})=f(2,1)-f(1,4)=8-(-2)=10.$$ The value $-10$ comes from reversing the endpoints. The value $5$ uses the wrong point $(0,0)$ as the start. The value $6$ adds the two values instead of subtracting. The correct answer is C."
+  },
+  {
+    "id": "267-13.3-12",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "select-all",
+    "text": "Which of the following statements about regions in the plane are true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The set $\\{(x,y): 0<(x-3)^2+y^2<25\\}$ is open and connected, but it is not simply connected."
+      },
+      {
+        "label": "B",
+        "text": "The closed disk $\\{(x,y): x^2+y^2\\le 1\\}$ is open and simply connected."
+      },
+      {
+        "label": "C",
+        "text": "The union of the open disks $(x-2)^2+y^2<1$ and $(x+2)^2+y^2<1$ is a connected region."
+      },
+      {
+        "label": "D",
+        "text": "The set $\\mathbb{R}^2$ with the origin removed is simply connected."
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "solution": "A: This is an open disk with its center $(3,0)$ removed. It contains none of its boundary points, so it is open. Any two points can be joined by a path inside it, so it is connected. A closed curve circling the missing center cannot be shrunk to a point within the region, so it is not simply connected. True.\n\nB: The closed disk includes its boundary circle, so it is not open. False.\n\nC: The two open disks have centers $4$ apart and radii $1$, so they are disjoint. A path between them must leave the union, so the union is not connected. False.\n\nD: A circle around the origin cannot be shrunk to a point without passing through the removed origin, so the set is not simply connected. False.\n\nOnly A is true."
+  },
+  {
+    "id": "267-13.3-13",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "free-response",
+    "text": "The force field $$\\mathbf{F}(x,y,z)=\\langle 2xy+z,\\; x^2+2yz,\\; x+y^2\\rangle$$ is conservative on $\\mathbb{R}^3$. Let $f$ be the potential function with $\\nabla f=\\mathbf{F}$ and $f(0,0,0)=0$. Let $C$ be the curve $\\mathbf{r}(t)=\\langle 2-t,\\,-1+3t,\\,1+2t^2\\rangle$ for $0\\le t\\le 1$. Find $f(1,2,3)$, find $f(2,-1,1)$, and find $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "solution": "Integrate $f_x=2xy+z$ with respect to $x$: $f=x^2y+xz+g(y,z)$. Then $f_y=x^2+g_y=x^2+2yz$, so $g_y=2yz$ and $g=y^2z+h(z)$. Then $f_z=x+y^2+h'(z)=x+y^2$, so $h'(z)=0$. Since $f(0,0,0)=0$, the constant is $0$, and $$f(x,y,z)=x^2y+xz+y^2z.$$ Then $f(1,2,3)=2+3+12=17$ and $f(2,-1,1)=-4+2+1=-1$. The curve starts at $\\mathbf{r}(0)=(2,-1,1)$ and ends at $\\mathbf{r}(1)=(1,2,3)$, so $$\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=f(1,2,3)-f(2,-1,1)=17-(-1)=18.$$ So $f(1,2,3)=17$, $f(2,-1,1)=-1$, and the line integral equals $18$.",
+    "answer": [
+      {
+        "label": "f(1,2,3):",
+        "value": "17"
+      },
+      {
+        "label": "f(2,-1,1):",
+        "value": "-1"
+      },
+      {
+        "label": "Line integral:",
+        "value": "18"
+      }
+    ]
+  },
+  {
+    "id": "267-13.3-14",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "select-all",
+    "text": "Let $\\mathbf{F}(x,y)=\\langle P,Q\\rangle=\\langle xy,\\; x+y\\rangle$ on $\\mathbb{R}^2$. Which of the following computations would correctly prove that $\\mathbf{F}$ is not conservative?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Show that $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}\\neq 0$ for the line segment $C$ from $(0,0)$ to $(1,1)$."
+      },
+      {
+        "label": "B",
+        "text": "Find two different paths from $(0,0)$ to $(1,1)$ along which the line integrals of $\\mathbf{F}$ are equal."
+      },
+      {
+        "label": "C",
+        "text": "Show that $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}\\neq 0$ for the counterclockwise boundary $C$ of the unit square $[0,1]\\times[0,1]$."
+      },
+      {
+        "label": "D",
+        "text": "Show that $\\dfrac{\\partial P}{\\partial x}\\neq\\dfrac{\\partial Q}{\\partial y}$."
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "solution": "A: A conservative field can have a nonzero integral along a non-closed path, since the value is $f(\\text{end})-f(\\text{start})$. This proves nothing.\n\nB: Equal integrals along two particular paths do not show path independence for all paths. This proves nothing.\n\nC: A conservative field has zero integral around every closed curve. Computing around the square: the bottom side ($y=0$) gives $\\int P\\,dx=0$. The right side ($x=1$) gives $\\int_0^1 (1+y)\\,dy=\\tfrac32$. The top side ($y=1$, from $x=1$ to $0$) gives $\\int_1^0 x\\,dx=-\\tfrac12$. The left side ($x=0$, from $y=1$ to $0$) gives $\\int_1^0 y\\,dy=-\\tfrac12$. The total is $0+\\tfrac32-\\tfrac12-\\tfrac12=\\tfrac12\\neq 0$, so $\\mathbf{F}$ is not conservative. Valid.\n\nD: The correct test compares $\\partial P/\\partial y$ with $\\partial Q/\\partial x$, not $\\partial P/\\partial x$ with $\\partial Q/\\partial y$. (Here $P_y=x$ and $Q_x=1$, which differ, but the stated comparison is not the right criterion.)\n\nOnly C is correct."
+  },
+  {
+    "id": "267-13.3-15",
+    "section": "§13.3. The Fundamental Theorem of Line Integrals",
+    "type": "free-response",
+    "text": "On the upper half-plane $\\{(x,y): y>0\\}$, the vector field $$\\mathbf{F}(x,y)=\\left\\langle 2x\\ln y,\\; \\frac{x^2}{y}+1\\right\\rangle$$ is conservative. Let $f$ be the potential function with $\\nabla f=\\mathbf{F}$ and $f(0,1)=0$. Find $f(2,e)$, find $f(1,e^2)$, and find $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}$, where $C$ is any smooth curve in the upper half-plane from $(2,e)$ to $(1,e^2)$.",
+    "solution": "Integrate $f_x=2x\\ln y$ with respect to $x$: $f=x^2\\ln y+g(y)$. Then $f_y=\\frac{x^2}{y}+g'(y)=\\frac{x^2}{y}+1$, so $g'(y)=1$ and $g(y)=y+K$. Thus $f=x^2\\ln y+y+K$. The condition $f(0,1)=0+1+K=0$ gives $K=-1$, so $$f(x,y)=x^2\\ln y+y-1.$$ Then $f(2,e)=4\\cdot 1+e-1=3+e$ and $f(1,e^2)=1\\cdot 2+e^2-1=1+e^2$. The upper half-plane is open, connected, and simply connected, and $f$ is defined on it, so $$\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=f(1,e^2)-f(2,e)=(1+e^2)-(3+e)=e^2-e-2.$$ So $f(2,e)=3+e$, $f(1,e^2)=1+e^2$, and the line integral equals $e^2-e-2$.",
+    "answer": [
+      {
+        "label": "f(2,e):",
+        "value": "3+e"
+      },
+      {
+        "label": "f(1,e^2):",
+        "value": "1+e^2"
+      },
+      {
+        "label": "Line integral:",
+        "value": "e^2-e-2"
+      }
+    ]
+  }
+]

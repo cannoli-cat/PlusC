@@ -21,9 +21,9 @@ function normalizeAsciiMath(expr: string): string {
     let s = expr
 
     s = s.replace(/\bln\b/g, 'log')
-    s = s.replace(/\barcsin\b/g, 'asin')
-    s = s.replace(/\barccos\b/g, 'acos')
-    s = s.replace(/\barctan\b/g, 'atan')
+    s = s.replace(/(?<![a-zA-Z])arcsin\b/g, 'asin')
+    s = s.replace(/(?<![a-zA-Z])arccos\b/g, 'acos')
+    s = s.replace(/(?<![a-zA-Z])arctan\b/g, 'atan')
 
     let result = ''
     let i = 0
@@ -59,11 +59,14 @@ function normalizeAsciiMath(expr: string): string {
     return s
 }
 
+// Writes every inverse trig spelling one way. \arctan and friends parse with or without
+// parentheses (\arctan 4), but the engine has no \arccot, so that one needs \operatorname.
 function normalizeLatex(s: string): string {
     return s
-        .replace(/\\(?:text|operatorname)\{arc(sin|cos|tan|sec|csc|cot)\}/g, '\\operatorname{Arc$1}')
-        .replace(/\\arc(sin|cos|tan|sec|csc|cot)(?![a-z])/g, '\\operatorname{Arc$1}')
-        .replace(/\\(sin|cos|tan|sec|csc|cot)\^\{-1\}/g, '\\operatorname{Arc$1}')
+        .replace(/\\(?:text|operatorname)\{arc(sin|cos|tan|sec|csc|cot)\}/g, '\\arc$1 ')
+        .replace(/\\(sin|cos|tan|sec|csc|cot)\^\{-1\}/g, '\\arc$1 ')
+        .replace(/\\arc(sin|cos|tan|sec|csc)(?![a-z])/g, '\\arc$1 ')
+        .replace(/\\arccot(?![a-z])/g, '\\operatorname{Arccot}')
 }
 
 function asciiMathToLatex(ascii: string): string {

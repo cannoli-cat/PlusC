@@ -55,11 +55,11 @@
       },
       {
         "label": "C",
-        "text": "$\\displaystyle\\int_0^{2\\pi} \\sqrt{5 - 4\\cos\\theta}\\;d\\theta$"
+        "text": "$\\displaystyle\\int_0^{2\\pi} (2 + \\cos\\theta)\\;d\\theta$"
       },
       {
         "label": "D",
-        "text": "$\\displaystyle\\int_0^{2\\pi} \\sqrt{5 + 4\\sin\\theta}\\;d\\theta$"
+        "text": "$\\displaystyle\\int_0^{2\\pi} (5 + 4\\cos\\theta)\\;d\\theta$"
       }
     ],
     "answer": "A",

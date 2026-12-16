@@ -1,0 +1,282 @@
+[
+  {
+    "id": "267-12.6-1",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "Convert the rectangular point $(1,-\\sqrt{3},2)$ to cylindrical coordinates $(r,\\theta,z)$ with $r\\ge 0$ and $0\\le\\theta<2\\pi$. Enter $r$, $\\theta$ (in radians), and $z$.",
+    "solution": "We use $r=\\sqrt{x^2+y^2}$, $\\tan\\theta=y/x$, and $z=z$.\n\n$$r=\\sqrt{1^2+(-\\sqrt{3})^2}=\\sqrt{4}=2.$$\n\nThe point $(x,y)=(1,-\\sqrt{3})$ lies in quadrant IV, and $\\tan\\theta=-\\sqrt{3}$. The angle in $[0,2\\pi)$ in quadrant IV with this tangent is $\\theta=\\frac{5\\pi}{3}$.\n\nThe height is unchanged: $z=2$.\n\nSo $r=2$, $\\theta=\\frac{5\\pi}{3}$, $z=2$.",
+    "answer": [
+      {
+        "label": "r:",
+        "value": "2"
+      },
+      {
+        "label": "theta:",
+        "value": "\\frac{5\\pi}{3}"
+      },
+      {
+        "label": "z:",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "267-12.6-2",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "multiple-choice",
+    "text": "Which iterated integral in cylindrical coordinates equals the rectangular integral\n$$\\int_{-2}^{2}\\int_{-\\sqrt{4-x^2}}^{\\sqrt{4-x^2}}\\int_{x^2+y^2}^{4}(x^2+y^2)\\,dz\\,dy\\,dx\\,?$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_{0}^{2\\pi}\\int_{0}^{2}\\int_{r^2}^{4} r^2\\,dz\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_{0}^{\\pi}\\int_{0}^{2}\\int_{r^2}^{4} r^3\\,dz\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_{0}^{2\\pi}\\int_{0}^{2}\\int_{r^2}^{4} r^3\\,dz\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_{0}^{2\\pi}\\int_{0}^{4}\\int_{r^2}^{4} r^3\\,dz\\,dr\\,d\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The $x$- and $y$-limits describe the disk $x^2+y^2\\le 4$, so $0\\le\\theta\\le 2\\pi$ and $0\\le r\\le 2$. The $z$-limits become $r^2\\le z\\le 4$. The integrand is $x^2+y^2=r^2$, and $dV=r\\,dz\\,dr\\,d\\theta$, so the integrand becomes $r^2\\cdot r=r^3$.\n\n$$\\int_{0}^{2\\pi}\\int_{0}^{2}\\int_{r^2}^{4} r^3\\,dz\\,dr\\,d\\theta$$\n\nChoice A forgets the factor $r$ in $dV$. Choice B uses only half the circle, $0\\le\\theta\\le\\pi$. Choice D uses $0\\le r\\le 4$, confusing the $z$-value $4$ with the radius $2$. The correct choice is C."
+  },
+  {
+    "id": "267-12.6-3",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "A point has cylindrical coordinates $(r,\\theta,z)=\\left(6,\\frac{2\\pi}{3},-1\\right)$. Find its rectangular coordinates $(x,y,z)$. Enter the value of each coordinate.",
+    "solution": "We use $x=r\\cos\\theta$, $y=r\\sin\\theta$, $z=z$.\n\n$$x=6\\cos\\frac{2\\pi}{3}=6\\left(-\\frac12\\right)=-3,$$\n$$y=6\\sin\\frac{2\\pi}{3}=6\\cdot\\frac{\\sqrt{3}}{2}=3\\sqrt{3},$$\n$$z=-1.$$\n\nSo $x=-3$, $y=3\\sqrt{3}$, $z=-1$.",
+    "answer": [
+      {
+        "label": "x:",
+        "value": "-3"
+      },
+      {
+        "label": "y:",
+        "value": "3\\sqrt{3}"
+      },
+      {
+        "label": "z:",
+        "value": "-1"
+      }
+    ]
+  },
+  {
+    "id": "267-12.6-4",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "Use cylindrical coordinates to find the volume of the solid bounded below by the paraboloid $z=x^2+y^2$ and above by the paraboloid $z=12-2x^2-2y^2$.",
+    "answer": "24\\pi",
+    "solution": "In cylindrical coordinates the surfaces are $z=r^2$ and $z=12-2r^2$. They meet where $r^2=12-2r^2$, so $r^2=4$ and $r=2$. The solid lies over the disk $0\\le r\\le 2$, $0\\le\\theta\\le 2\\pi$, with $r^2\\le z\\le 12-2r^2$.\n\n$$V=\\int_0^{2\\pi}\\int_0^2\\int_{r^2}^{12-2r^2} r\\,dz\\,dr\\,d\\theta=2\\pi\\int_0^2 (12-3r^2)\\,r\\,dr.$$\n\n$$\\int_0^2 (12r-3r^3)\\,dr=\\left[6r^2-\\frac{3r^4}{4}\\right]_0^2=24-12=12.$$\n\nTherefore $V=2\\pi\\cdot 12=\\boxed{24\\pi}$."
+  },
+  {
+    "id": "267-12.6-5",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "Let $E$ be the solid above the cone $z=\\sqrt{x^2+y^2}$ and below the plane $z=3$. Using cylindrical coordinates, find the volume of $E$ in the first blank and the value of $\\iiint_E z\\,dV$ in the second blank.",
+    "solution": "In cylindrical coordinates the cone is $z=r$. It meets the plane $z=3$ at $r=3$, so $E$ is described by $0\\le\\theta\\le 2\\pi$, $0\\le r\\le 3$, $r\\le z\\le 3$.\n\nVolume:\n$$V=\\int_0^{2\\pi}\\int_0^3\\int_r^3 r\\,dz\\,dr\\,d\\theta=2\\pi\\int_0^3 (3-r)\\,r\\,dr=2\\pi\\left[\\frac{3r^2}{2}-\\frac{r^3}{3}\\right]_0^3=2\\pi\\left(\\frac{27}{2}-9\\right)=9\\pi.$$\n\nIntegral of $z$:\n$$\\iiint_E z\\,dV=\\int_0^{2\\pi}\\int_0^3 r\\int_r^3 z\\,dz\\,dr\\,d\\theta=2\\pi\\int_0^3 r\\cdot\\frac{9-r^2}{2}\\,dr=\\pi\\int_0^3 (9r-r^3)\\,dr=\\pi\\left(\\frac{81}{2}-\\frac{81}{4}\\right)=\\frac{81\\pi}{4}.$$\n\nSo $V=9\\pi$ and $\\iiint_E z\\,dV=\\frac{81\\pi}{4}$.",
+    "answer": [
+      {
+        "label": "Volume:",
+        "value": "9\\pi"
+      },
+      {
+        "label": "Integral of z over E:",
+        "value": "\\frac{81\\pi}{4}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.6-6",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "multiple-choice",
+    "text": "Which of the following gives the cylindrical equation of the surface $x^2+y^2-4y=0$ and correctly identifies it?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$r=4\\sin\\theta$; a circular cylinder of radius $2$ whose axis is parallel to the $z$-axis and passes through $(0,2)$"
+      },
+      {
+        "label": "B",
+        "text": "$r=4\\cos\\theta$; a circular cylinder of radius $2$ whose axis is parallel to the $z$-axis and passes through $(2,0)$"
+      },
+      {
+        "label": "C",
+        "text": "$r=2\\sin\\theta$; a circular cylinder of radius $1$ whose axis is parallel to the $z$-axis and passes through $(0,1)$"
+      },
+      {
+        "label": "D",
+        "text": "$r=2$; a circular cylinder of radius $2$ whose axis is the $z$-axis"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substitute $x^2+y^2=r^2$ and $y=r\\sin\\theta$: $$r^2-4r\\sin\\theta=0 \\quad\\Rightarrow\\quad r(r-4\\sin\\theta)=0.$$ The factor $r=0$ is just the origin, which lies on the curve $r=4\\sin\\theta$, so the surface is $r=4\\sin\\theta$. Completing the square in rectangular form gives $x^2+(y-2)^2=4$, which does not involve $z$. This is a circular cylinder of radius $2$ with axis parallel to the $z$-axis through $(0,2)$. Choice B uses $x=r\\cos\\theta$ instead of $y=r\\sin\\theta$. Choice C divides $4$ by $2$ incorrectly. Choice D drops the $-4y$ term. The answer is A."
+  },
+  {
+    "id": "267-12.6-7",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "multiple-choice",
+    "text": "Let $E$ be the part of the solid ball $x^2+y^2+z^2\\le 9$ that lies in the first octant ($x\\ge0,\\ y\\ge0,\\ z\\ge0$) and outside the cylinder $x^2+y^2=1$. Which iterated integral gives the volume of $E$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$$\\int_0^{\\pi/2}\\int_0^{3}\\int_0^{\\sqrt{9-r^2}} r\\,dz\\,dr\\,d\\theta$$"
+      },
+      {
+        "label": "B",
+        "text": "$$\\int_0^{\\pi/2}\\int_1^{3}\\int_0^{\\sqrt{9-r^2}} r\\,dz\\,dr\\,d\\theta$$"
+      },
+      {
+        "label": "C",
+        "text": "$$\\int_0^{\\pi/2}\\int_1^{3}\\int_0^{\\sqrt{9-r^2}} dz\\,dr\\,d\\theta$$"
+      },
+      {
+        "label": "D",
+        "text": "$$\\int_0^{2\\pi}\\int_1^{3}\\int_0^{\\sqrt{9-r^2}} r\\,dz\\,dr\\,d\\theta$$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first octant means $0\\le\\theta\\le\\pi/2$ and $z\\ge0$. The upper boundary is the sphere $r^2+z^2=9$, so $0\\le z\\le\\sqrt{9-r^2}$. Being outside the cylinder $r=1$ means $r\\ge1$, and the sphere meets the plane $z=0$ at $r=3$, so $1\\le r\\le 3$. The volume element is $dV=r\\,dz\\,dr\\,d\\theta$. Therefore $$V=\\int_0^{\\pi/2}\\int_1^{3}\\int_0^{\\sqrt{9-r^2}} r\\,dz\\,dr\\,d\\theta.$$ Choice A ignores the cylinder by starting at $r=0$. Choice C omits the factor $r$. Choice D uses all of $0\\le\\theta\\le 2\\pi$ and ignores the octant restriction. The answer is B."
+  },
+  {
+    "id": "267-12.6-8",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "The rectangular point $(-3,-3,4)$ is given. Find its cylindrical coordinates $(r,\\theta,z)$ with $r\\ge 0$ and $0\\le\\theta<2\\pi$. Enter $r$, $\\theta$ (in radians), and $z$ in the blanks.",
+    "solution": "We have $r=\\sqrt{x^2+y^2}=\\sqrt{9+9}=3\\sqrt{2}$. For the angle, $\\tan\\theta=\\frac{y}{x}=\\frac{-3}{-3}=1$. The point $(-3,-3)$ is in the third quadrant, so $\\theta=\\frac{5\\pi}{4}$ (not $\\frac{\\pi}{4}$). The $z$-coordinate is unchanged, $z=4$. Thus $r=3\\sqrt{2}$, $\\theta=\\frac{5\\pi}{4}$, $z=4$.",
+    "answer": [
+      {
+        "label": "r:",
+        "value": "3\\sqrt{2}"
+      },
+      {
+        "label": "theta:",
+        "value": "\\frac{5\\pi}{4}"
+      },
+      {
+        "label": "z:",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "267-12.6-9",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "A machine part is a thick-walled pipe occupying the solid $E$ described by $1\\le x^2+y^2\\le 9$ and $0\\le z\\le 2$ (lengths in centimeters). Its density is $\\rho(x,y,z)=1+x^2+y^2$ grams per cubic centimeter. Using cylindrical coordinates, find the volume $V$ of $E$ in the first blank (as a multiple of $\\pi$) and the mass $M=\\iiint_E \\rho\\,dV$ in the second blank (as a multiple of $\\pi$). Enter numerical values without units.",
+    "solution": "In cylindrical coordinates $E$ is $0\\le\\theta\\le2\\pi$, $1\\le r\\le3$, $0\\le z\\le2$. Volume: $$V=\\int_0^{2\\pi}\\int_1^3\\int_0^2 r\\,dz\\,dr\\,d\\theta=2\\pi\\cdot 2\\cdot\\left[\\frac{r^2}{2}\\right]_1^3=4\\pi\\cdot 4=16\\pi.$$ Mass, using $\\rho=1+r^2$: $$M=\\int_0^{2\\pi}\\int_1^3\\int_0^2 (1+r^2)\\,r\\,dz\\,dr\\,d\\theta=2\\pi\\cdot 2\\int_1^3 (r+r^3)\\,dr.$$ Now $$\\int_1^3 (r+r^3)\\,dr=\\left[\\frac{r^2}{2}+\\frac{r^4}{4}\\right]_1^3=\\left(\\frac92+\\frac{81}{4}\\right)-\\left(\\frac12+\\frac14\\right)=4+20=24.$$ So $M=4\\pi\\cdot 24=96\\pi$. Thus $V=16\\pi$ and $M=96\\pi$.",
+    "answer": [
+      {
+        "label": "Volume V:",
+        "value": "16\\pi"
+      },
+      {
+        "label": "Mass M:",
+        "value": "96\\pi"
+      }
+    ]
+  },
+  {
+    "id": "267-12.6-10",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "Convert the iterated integral to cylindrical coordinates and evaluate it: $$\\int_0^{2}\\int_0^{\\sqrt{4-x^2}}\\int_0^{4-x^2-y^2} x\\,dz\\,dy\\,dx.$$",
+    "answer": "\\frac{64}{15}",
+    "solution": "The region of integration in the $xy$-plane is $0\\le x\\le2$, $0\\le y\\le\\sqrt{4-x^2}$, which is the quarter disk of radius $2$ in the first quadrant. So $0\\le\\theta\\le\\frac{\\pi}{2}$ and $0\\le r\\le 2$. The upper limit on $z$ is $4-x^2-y^2=4-r^2$. With $x=r\\cos\\theta$ and $dV=r\\,dz\\,dr\\,d\\theta$, $$\\int_0^{\\pi/2}\\int_0^2\\int_0^{4-r^2} (r\\cos\\theta)\\,r\\,dz\\,dr\\,d\\theta=\\int_0^{\\pi/2}\\cos\\theta\\,d\\theta\\int_0^2 r^2(4-r^2)\\,dr.$$ We have $\\int_0^{\\pi/2}\\cos\\theta\\,d\\theta=1$ and $$\\int_0^2 (4r^2-r^4)\\,dr=\\left[\\frac{4r^3}{3}-\\frac{r^5}{5}\\right]_0^2=\\frac{32}{3}-\\frac{32}{5}=\\frac{160-96}{15}=\\frac{64}{15}.$$ Therefore the value is $$\\boxed{\\frac{64}{15}}.$$"
+  },
+  {
+    "id": "267-12.6-11",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "Let $E$ be the solid bounded below by the $xy$-plane and above by the paraboloid $z=9-x^2-y^2$. Use cylindrical coordinates to evaluate $$\\iiint_E \\sqrt{x^2+y^2}\\,dV.$$",
+    "answer": "\\frac{324\\pi}{5}",
+    "solution": "The paraboloid meets the $xy$-plane where $9-r^2=0$, so $r=3$. Hence $E$ is described by $0\\le\\theta\\le 2\\pi$, $0\\le r\\le 3$, $0\\le z\\le 9-r^2$. Since $\\sqrt{x^2+y^2}=r$ and $dV=r\\,dz\\,dr\\,d\\theta$, $$\\iiint_E \\sqrt{x^2+y^2}\\,dV=\\int_0^{2\\pi}\\int_0^3\\int_0^{9-r^2} r\\cdot r\\,dz\\,dr\\,d\\theta.$$ The inner integral gives $r^2(9-r^2)=9r^2-r^4$. Then $$\\int_0^3 (9r^2-r^4)\\,dr=\\left[3r^3-\\frac{r^5}{5}\\right]_0^3=81-\\frac{243}{5}=\\frac{162}{5}.$$ Multiplying by $\\int_0^{2\\pi}d\\theta=2\\pi$ gives $$\\boxed{\\frac{324\\pi}{5}}$$"
+  },
+  {
+    "id": "267-12.6-12",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "Convert the rectangular point $(-2\\sqrt{3},\\,2,\\,-4)$ to cylindrical coordinates $(r,\\theta,z)$, where $r\\ge 0$ and $0\\le\\theta<2\\pi$. Enter $r$ in the first blank, $\\theta$ (in radians) in the second blank, and $z$ in the third blank.",
+    "solution": "The radius is $r=\\sqrt{x^2+y^2}=\\sqrt{12+4}=4$. For the angle, $\\tan\\theta=\\frac{y}{x}=\\frac{2}{-2\\sqrt3}=-\\frac{1}{\\sqrt3}$. The point has $x<0$ and $y>0$, so it lies in the second quadrant, and $\\theta=\\pi-\\frac{\\pi}{6}=\\frac{5\\pi}{6}$. The height is unchanged: $z=-4$. Therefore $r=4$, $\\theta=\\frac{5\\pi}{6}$, $z=-4$.",
+    "answer": [
+      {
+        "label": "r:",
+        "value": "4"
+      },
+      {
+        "label": "theta:",
+        "value": "\\frac{5\\pi}{6}"
+      },
+      {
+        "label": "z:",
+        "value": "-4"
+      }
+    ]
+  },
+  {
+    "id": "267-12.6-13",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "multiple-choice",
+    "text": "Which of the following gives the cylindrical equation of the surface $x^2+y^2+z^2+4z=0$ and correctly identifies it?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$r^2+z^2=4z$; a sphere with center $(0,0,2)$ and radius $2$"
+      },
+      {
+        "label": "B",
+        "text": "$r^2+z^2+4z=0$; a sphere with center $(0,0,-2)$ and radius $2$"
+      },
+      {
+        "label": "C",
+        "text": "$r^2+z^2+4z=0$; a sphere with center $(0,0,-2)$ and radius $4$"
+      },
+      {
+        "label": "D",
+        "text": "$r^2+4z=0$; a paraboloid opening downward"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substitute $x^2+y^2=r^2$ to get $r^2+z^2+4z=0$. Complete the square in $z$: $$r^2+(z+2)^2=4.$$ In rectangular form this is $x^2+y^2+(z+2)^2=4$, a sphere with center $(0,0,-2)$ and radius $\\sqrt4=2$. Choice A has a sign error in the $z$ term, which moves the center to $(0,0,2)$. Choice C uses the right center but takes the radius to be $4$, the right-hand side before taking the square root. Choice D drops the $z^2$ term. The correct choice is B."
+  },
+  {
+    "id": "267-12.6-14",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "free-response",
+    "text": "Use cylindrical coordinates to find the volume of the solid that lies inside the cylinder $x^2+y^2=9$, above the $xy$-plane, and below the cone $z=\\sqrt{x^2+y^2}$.",
+    "answer": "18\\pi",
+    "solution": "In cylindrical coordinates the cylinder is $r=3$ and the cone is $z=r$. The solid is described by $0\\le\\theta\\le2\\pi$, $0\\le r\\le3$, $0\\le z\\le r$. Then $$V=\\int_0^{2\\pi}\\int_0^3\\int_0^{r} r\\,dz\\,dr\\,d\\theta=2\\pi\\int_0^3 r^2\\,dr=2\\pi\\cdot 9.$$ Therefore $$V=\\boxed{18\\pi}$$"
+  },
+  {
+    "id": "267-12.6-15",
+    "section": "§12.6. Triple Integrals in Cylindrical Coordinates",
+    "type": "multiple-choice",
+    "text": "Which iterated integral in cylindrical coordinates equals the rectangular integral $$\\int_{0}^{2}\\int_{-\\sqrt{2x-x^2}}^{\\sqrt{2x-x^2}}\\int_{0}^{x^2+y^2} dz\\,dy\\,dx\\,?$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\int_0^{2\\cos\\theta}\\int_0^{r^2} dz\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\int_0^{2\\cos\\theta}\\int_0^{r^2} r\\,dz\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_{0}^{\\pi/2}\\int_0^{2\\cos\\theta}\\int_0^{r^2} r\\,dz\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\int_0^{2}\\int_0^{r^2} r\\,dz\\,dr\\,d\\theta$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The limits $-\\sqrt{2x-x^2}\\le y\\le\\sqrt{2x-x^2}$ with $0\\le x\\le2$ describe the disk $(x-1)^2+y^2\\le1$, that is $x^2+y^2\\le 2x$. In polar form this is $r^2\\le 2r\\cos\\theta$, so $0\\le r\\le 2\\cos\\theta$. We need $\\cos\\theta\\ge0$, so $-\\frac{\\pi}{2}\\le\\theta\\le\\frac{\\pi}{2}$. The $z$-limits become $0\\le z\\le r^2$, and $dz\\,dy\\,dx$ becomes $r\\,dz\\,dr\\,d\\theta$. This gives $$\\int_{-\\pi/2}^{\\pi/2}\\int_0^{2\\cos\\theta}\\int_0^{r^2} r\\,dz\\,dr\\,d\\theta.$$ Choice A forgets the factor $r$. Choice C uses $0\\le\\theta\\le\\frac{\\pi}{2}$, which covers only the half of the disk above the $x$-axis. Choice D treats the region as a disk of radius $2$ centered at the origin. The correct choice is B."
+  }
+]

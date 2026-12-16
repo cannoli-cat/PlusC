@@ -1,0 +1,329 @@
+[
+  {
+    "id": "267-12.5-1",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "Let $E$ be the solid bounded below by the paraboloid $z=x^2+y^2$ and above by the plane $z=4$. Which iterated integral gives the volume of $E$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_{-2}^{2}\\int_{-\\sqrt{4-x^2}}^{\\sqrt{4-x^2}}\\int_{x^2+y^2}^{4} dz\\,dy\\,dx$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_{-2}^{2}\\int_{-\\sqrt{4-x^2}}^{\\sqrt{4-x^2}}\\int_{0}^{4} dz\\,dy\\,dx$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_{-2}^{2}\\int_{0}^{\\sqrt{4-x^2}}\\int_{x^2+y^2}^{4} dz\\,dy\\,dx$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_{-2}^{2}\\int_{-(4-x^2)}^{4-x^2}\\int_{x^2+y^2}^{4} dz\\,dy\\,dx$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For fixed $(x,y)$, $z$ runs from the paraboloid $z=x^2+y^2$ up to the plane $z=4$. The paraboloid meets the plane where $x^2+y^2=4$, so the projection of $E$ onto the $xy$-plane is the disk $x^2+y^2\\le 4$. Describing this disk, $x$ runs from $-2$ to $2$ and $y$ runs from $-\\sqrt{4-x^2}$ to $\\sqrt{4-x^2}$. Therefore $$V=\\int_{-2}^{2}\\int_{-\\sqrt{4-x^2}}^{\\sqrt{4-x^2}}\\int_{x^2+y^2}^{4} dz\\,dy\\,dx,$$ which is choice A. Choice B ignores the paraboloid and gives the whole cylinder, choice C covers only half the disk, and choice D forgets the square root in the $y$-limits."
+  },
+  {
+    "id": "267-12.5-2",
+    "section": "§12.5. Triple Integrals",
+    "type": "free-response",
+    "text": "Let $T$ be the tetrahedron in the first octant bounded by the coordinate planes and the plane $\\dfrac{x}{1}+\\dfrac{y}{2}+\\dfrac{z}{3}=1$. Evaluate $$\\iiint_T z\\,dV.$$",
+    "answer": "\\frac{3}{4}",
+    "solution": "The tetrahedron is described by $0\\le x\\le 1$, $0\\le y\\le 2(1-x)$, $0\\le z\\le 3\\left(1-x-\\frac{y}{2}\\right)$. Then $$\\iiint_T z\\,dV=\\int_0^1\\int_0^{2(1-x)}\\int_0^{3(1-x-y/2)} z\\,dz\\,dy\\,dx.$$ The inner integral is $\\frac{9}{2}\\left(1-x-\\frac{y}{2}\\right)^2$. Let $s=1-x-\\frac{y}{2}$, so $dy=-2\\,ds$, and $s$ goes from $1-x$ down to $0$ as $y$ goes from $0$ to $2(1-x)$. Then $$\\int_0^{2(1-x)}\\frac{9}{2}s^2\\,dy=\\int_0^{1-x}9s^2\\,ds=3(1-x)^3.$$ Finally $$\\int_0^1 3(1-x)^3\\,dx=3\\cdot\\frac14=\\frac34.$$ $$\\boxed{\\frac{3}{4}}$$"
+  },
+  {
+    "id": "267-12.5-3",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "The triple integral $$\\int_0^1\\int_0^x\\int_0^y f(x,y,z)\\,dz\\,dy\\,dx$$ is taken over the solid $0\\le z\\le y\\le x\\le 1$. Which integral equals it with the order of integration $dx\\,dy\\,dz$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^1\\int_0^z\\int_y^1 f(x,y,z)\\,dx\\,dy\\,dz$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^1\\int_z^1\\int_y^1 f(x,y,z)\\,dx\\,dy\\,dz$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^1\\int_z^1\\int_0^y f(x,y,z)\\,dx\\,dy\\,dz$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^1\\int_z^1\\int_z^y f(x,y,z)\\,dx\\,dy\\,dz$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The solid is $0\\le z\\le y\\le x\\le 1$. With $x$ integrated first, $x$ is bounded below by $y$ and above by $1$. Next, $y$ is bounded below by $z$ and above by $1$ (since $y\\le x\\le 1$ and $y\\ge z$). Finally, $z$ ranges from $0$ to $1$. So $$\\int_0^1\\int_z^1\\int_y^1 f\\,dx\\,dy\\,dz,$$ which is choice B. Choice A reverses the inequality between $y$ and $z$, choice C uses $0\\le x\\le y$ which reverses the inequality between $x$ and $y$, and choice D uses $z\\le x\\le y$, which also violates $y\\le x$."
+  },
+  {
+    "id": "267-12.5-4",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "Evaluate $$\\iiint_B (x+2yz)\\,dV,$$ where $B$ is the box $0\\le x\\le 2$, $0\\le y\\le 1$, $0\\le z\\le 3$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$6$"
+      },
+      {
+        "label": "B",
+        "text": "$9$"
+      },
+      {
+        "label": "C",
+        "text": "$15$"
+      },
+      {
+        "label": "D",
+        "text": "$24$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because the region is a box, split the integral. For the first term, $$\\int_0^2\\int_0^1\\int_0^3 x\\,dz\\,dy\\,dx=\\left(\\int_0^2 x\\,dx\\right)(1)(3)=2\\cdot 3=6.$$ For the second term, $$\\int_0^2\\int_0^1\\int_0^3 2yz\\,dz\\,dy\\,dx=2\\cdot\\left(\\int_0^2dx\\right)\\left(\\int_0^1 y\\,dy\\right)\\left(\\int_0^3 z\\,dz\\right)=2\\cdot 2\\cdot\\frac12\\cdot\\frac92=9.$$ The total is $6+9=15$, choice C. Choice A drops the second term, choice B drops the first term, and choice D uses $\\int_0^1 y\\,dy=1$ instead of $\\frac12$, giving $6+18=24$."
+  },
+  {
+    "id": "267-12.5-5",
+    "section": "§12.5. Triple Integrals",
+    "type": "free-response",
+    "text": "Let $T$ be the solid tetrahedron in the first octant bounded by the coordinate planes and the plane $2x+y+z=4$. Find the volume of $T$ and the value of $\\iiint_T x\\,dV$. Enter the volume in the first blank and the value of the integral of $x$ in the second blank.",
+    "solution": "Slice the solid by planes perpendicular to the $x$-axis. For $0\\le x\\le 2$, the cross-section is the triangle $y\\ge0$, $z\\ge0$, $y+z\\le 4-2x$, which has area $\\frac12(4-2x)^2=2(2-x)^2$. Volume: $$V=\\int_0^2 2(2-x)^2\\,dx=2\\cdot\\frac{8}{3}=\\frac{16}{3}.$$ Integral of $x$: $$\\iiint_T x\\,dV=\\int_0^2 x\\cdot 2(2-x)^2\\,dx.$$ With $t=2-x$ this equals $2\\int_0^2(2-t)t^2\\,dt=2\\left(\\frac{16}{3}-4\\right)=\\frac{8}{3}.$ The volume is $\\frac{16}{3}$ and $\\iiint_T x\\,dV=\\frac{8}{3}$.",
+    "answer": [
+      {
+        "label": "Volume:",
+        "value": "\\frac{16}{3}"
+      },
+      {
+        "label": "Integral of x:",
+        "value": "\\frac{8}{3}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.5-6",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "Let $E$ be the solid bounded by the parabolic cylinder $y=x^2$, the plane $y+z=4$, and the plane $z=0$. Which iterated integral gives the volume of $E$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$$\\int_{0}^{2}\\int_{x^2}^{4}\\int_{0}^{4-y} dz\\,dy\\,dx$$"
+      },
+      {
+        "label": "B",
+        "text": "$$\\int_{-2}^{2}\\int_{x^2}^{4}\\int_{0}^{4-y} dz\\,dy\\,dx$$"
+      },
+      {
+        "label": "C",
+        "text": "$$\\int_{-2}^{2}\\int_{0}^{x^2}\\int_{0}^{4-y} dz\\,dy\\,dx$$"
+      },
+      {
+        "label": "D",
+        "text": "$$\\int_{-2}^{2}\\int_{x^2}^{4}\\int_{0}^{4} dz\\,dy\\,dx$$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The solid lies above the plane $z=0$ and below the plane $z=4-y$, so $0\\le z\\le 4-y$. Its projection onto the $xy$-plane is bounded below by the parabola $y=x^2$ and above by the line $y=4$, because $z=4-y$ must be nonnegative. The curves $y=x^2$ and $y=4$ meet where $x^2=4$, so $x$ runs from $-2$ to $2$. This gives $$V=\\int_{-2}^{2}\\int_{x^2}^{4}\\int_{0}^{4-y} dz\\,dy\\,dx.$$ Choice A uses $0\\le x\\le 2$ and so covers only half the solid. Choice C uses $0\\le y\\le x^2$, which is the wrong side of the parabola. Choice D uses $z\\le 4$ and ignores the slanted plane $y+z=4$. The answer is B."
+  },
+  {
+    "id": "267-12.5-7",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "Evaluate $$\\int_0^1\\int_x^1\\int_0^2 z\\,e^{y^2}\\,dz\\,dy\\,dx.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{e-1}{2}$"
+      },
+      {
+        "label": "B",
+        "text": "$2(e-1)$"
+      },
+      {
+        "label": "C",
+        "text": "$e$"
+      },
+      {
+        "label": "D",
+        "text": "$e-1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The function $e^{y^2}$ has no elementary antiderivative in $y$, so integrate with respect to $x$ before $y$. The region is $0\\le x\\le y\\le 1$, $0\\le z\\le 2$, so the integral becomes $$\\int_0^1\\int_0^y\\int_0^2 z\\,e^{y^2}\\,dz\\,dx\\,dy.$$ The inner integral is $\\int_0^2 z\\,dz=2$. Then $$\\int_0^1\\int_0^y 2e^{y^2}\\,dx\\,dy=\\int_0^1 2y\\,e^{y^2}\\,dy=\\left[e^{y^2}\\right]_0^1=e-1.$$ Choice A takes $\\int_0^2 z\\,dz=1$ and then also halves. Choice B loses the factor $\\tfrac12$ in $\\int y e^{y^2}dy$. Choice C forgets to subtract the value at $y=0$. The answer is D."
+  },
+  {
+    "id": "267-12.5-8",
+    "section": "§12.5. Triple Integrals",
+    "type": "free-response",
+    "text": "Let $E$ be the solid bounded above by the parabolic cylinder $z=4-y^2$, below by the plane $z=0$, and between the planes $x=0$ and $x=3$. Find the volume of $E$ in the first blank, and the value of $\\iiint_E z\\,dV$ in the second blank.",
+    "solution": "The cylinder meets $z=0$ where $y=\\pm 2$, so $E=\\{0\\le x\\le 3,\\ -2\\le y\\le 2,\\ 0\\le z\\le 4-y^2\\}.$ Volume: $$V=\\int_0^3\\int_{-2}^{2}\\int_0^{4-y^2}dz\\,dy\\,dx=3\\int_{-2}^{2}(4-y^2)\\,dy=3\\left[4y-\\frac{y^3}{3}\\right]_{-2}^{2}=3\\cdot\\frac{32}{3}=32.$$ Integral of $z$: $$\\iiint_E z\\,dV=\\int_0^3\\int_{-2}^2\\int_0^{4-y^2}z\\,dz\\,dy\\,dx=3\\int_{-2}^2\\frac{(4-y^2)^2}{2}\\,dy=\\frac32\\int_{-2}^2(16-8y^2+y^4)\\,dy.$$ By symmetry, $\\int_{-2}^2(16-8y^2+y^4)\\,dy=2\\left(32-\\frac{64}{3}+\\frac{32}{5}\\right)=\\frac{512}{15}$. Therefore the integral equals $\\frac32\\cdot\\frac{512}{15}=\\frac{256}{5}$. The volume is $32$ and the integral of $z$ is $\\frac{256}{5}$.",
+    "answer": [
+      {
+        "label": "Volume:",
+        "value": "32"
+      },
+      {
+        "label": "Integral of z:",
+        "value": "\\frac{256}{5}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.5-9",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "Let $E$ be the solid in the first octant ($x\\ge0$, $y\\ge0$, $z\\ge0$) that lies inside the cylinder $x^2+z^2=1$ and below the plane $x+y=2$. Which iterated integral gives the volume of $E$, integrating first with respect to $y$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$$\\int_0^1\\int_0^{1-x^2}\\int_0^{2-x} dy\\,dz\\,dx$$"
+      },
+      {
+        "label": "B",
+        "text": "$$\\int_0^1\\int_0^{\\sqrt{1-x^2}}\\int_0^{2} dy\\,dz\\,dx$$"
+      },
+      {
+        "label": "C",
+        "text": "$$\\int_0^2\\int_0^{\\sqrt{1-x^2}}\\int_0^{2-x} dy\\,dz\\,dx$$"
+      },
+      {
+        "label": "D",
+        "text": "$$\\int_0^1\\int_0^{\\sqrt{1-x^2}}\\int_0^{2-x} dy\\,dz\\,dx$$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For fixed $(x,z)$, $y$ runs from the plane $y=0$ up to the plane $y=2-x$, so $0\\le y\\le 2-x$. The projection onto the $xz$-plane is the quarter disk $x^2+z^2\\le 1$ with $x\\ge 0$, $z\\ge 0$. This gives $0\\le x\\le 1$ and $0\\le z\\le\\sqrt{1-x^2}$. Therefore $$V=\\int_0^1\\int_0^{\\sqrt{1-x^2}}\\int_0^{2-x} dy\\,dz\\,dx.$$ Choice A uses $z\\le 1-x^2$ instead of $z\\le\\sqrt{1-x^2}$. Choice B uses the upper limit $2$ for $y$, which ignores the slant of the plane $y=2-x$. Choice C lets $x$ run to $2$, which lies outside the cylinder. The answer is D."
+  },
+  {
+    "id": "267-12.5-10",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "Let $E$ be the solid described by $0\\le x\\le 1$, $x\\le y\\le 1$, $0\\le z\\le x+y$. Evaluate $$\\iiint_E y\\,dV.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{1}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{5}{24}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{1}{2}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{3}{8}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Set up the integral and integrate in the order $dz\\,dy\\,dx$: $$\\iiint_E y\\,dV=\\int_0^1\\int_x^1\\int_0^{x+y}y\\,dz\\,dy\\,dx=\\int_0^1\\int_x^1 y(x+y)\\,dy\\,dx.$$ The inner integral is $$\\int_x^1(xy+y^2)\\,dy=\\frac{x(1-x^2)}{2}+\\frac{1-x^3}{3}=\\frac13+\\frac{x}{2}-\\frac{x^3}{2}-\\frac{x^3}{3}.$$ Integrating over $x$ from $0$ to $1$ gives $$\\frac13+\\frac14-\\frac18-\\frac1{12}=\\frac{8+6-3-2}{24}=\\frac{9}{24}=\\frac38.$$ Choice A omits the $z$-integration, which leaves only $\\iint y\\,dy\\,dx$. Choice B uses the wrong limits $0\\le y\\le x$. Choice C is the volume of $E$, without the factor $y$. The answer is D."
+  },
+  {
+    "id": "267-12.5-11",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "Let $T$ be the solid tetrahedron in the first octant bounded by the coordinate planes and the plane $x+y+z=1$. The triple integral $$\\int_0^1\\int_0^{1-x}\\int_0^{1-x-y} f(x,y,z)\\,dz\\,dy\\,dx$$ is taken over $T$. Which iterated integral equals it when the order of integration is $dy\\,dx\\,dz$ (innermost variable $y$, then $x$, then $z$)?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^1\\int_0^{1-z}\\int_0^{1-z} f\\,dy\\,dx\\,dz$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^1\\int_0^{1-z}\\int_0^{1-x-z} f\\,dy\\,dx\\,dz$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^1\\int_0^{1}\\int_0^{1-x-z} f\\,dy\\,dx\\,dz$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^1\\int_0^{1-z}\\int_0^{1-x} f\\,dy\\,dx\\,dz$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The solid is $T=\\{x\\ge0,\\ y\\ge0,\\ z\\ge0,\\ x+y+z\\le1\\}$. With $y$ innermost, hold $x$ and $z$ fixed. Then $y$ runs from the plane $y=0$ up to the plane $x+y+z=1$, so $0\\le y\\le 1-x-z$. The projection of $T$ onto the $xz$-plane is the triangle $x\\ge0$, $z\\ge0$, $x+z\\le1$. Taking $z$ outermost, $0\\le z\\le1$ and then $0\\le x\\le 1-z$. Hence $$\\int_0^1\\int_0^{1-z}\\int_0^{1-x-z} f\\,dy\\,dx\\,dz.$$ Choice A forgets the $x$ in the bound for $y$. Choice C lets $x$ run over $[0,1]$ regardless of $z$, which ignores the constraint $x+z\\le1$. Choice D drops $z$ from the upper bound of $y$. The answer is B."
+  },
+  {
+    "id": "267-12.5-12",
+    "section": "§12.5. Triple Integrals",
+    "type": "free-response",
+    "text": "Let $E$ be the solid bounded by the parabolic cylinder $z=y^2$, the plane $x=0$, and the plane $x+z=1$. Find the volume of $E$ in the first blank and the value of $$\\iiint_E z\\,dV$$ in the second blank.",
+    "solution": "Since $x$ runs from the plane $x=0$ to the plane $x=1-z$, we need $z\\ge y^2$ and $1-z\\ge0$. So $y^2\\le z\\le1$, which gives $-1\\le y\\le1$ (equivalently $-\\sqrt z\\le y\\le\\sqrt z$ for $0\\le z\\le1$). Using the order $dx\\,dy\\,dz$: $$V=\\int_0^1\\int_{-\\sqrt z}^{\\sqrt z}\\int_0^{1-z}dx\\,dy\\,dz=\\int_0^1 2\\sqrt z\\,(1-z)\\,dz=2\\left(\\frac23-\\frac25\\right)=\\frac{8}{15}.$$ For the second integral, $$\\iiint_E z\\,dV=\\int_0^1 2\\sqrt z\\,z(1-z)\\,dz=2\\int_0^1\\left(z^{3/2}-z^{5/2}\\right)dz=2\\left(\\frac25-\\frac27\\right)=\\frac{8}{35}.$$ The volume is $\\frac{8}{15}$ and $\\iiint_E z\\,dV=\\frac{8}{35}$.",
+    "answer": [
+      {
+        "label": "Volume:",
+        "value": "\\frac{8}{15}"
+      },
+      {
+        "label": "Integral of z:",
+        "value": "\\frac{8}{35}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.5-13",
+    "section": "§12.5. Triple Integrals",
+    "type": "multiple-choice",
+    "text": "Let $E$ be the solid bounded above by the paraboloid $z=4-x^2-y^2$ and below by the plane $z=0$. Which iterated integral gives the volume of $E$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_{-2}^{2}\\int_{0}^{\\sqrt{4-x^2}}\\int_0^{4-x^2-y^2} dz\\,dy\\,dx$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_{-2}^{2}\\int_{-\\sqrt{4-x^2}}^{\\sqrt{4-x^2}}\\int_{0}^{4} dz\\,dy\\,dx$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_{-2}^{2}\\int_{-\\sqrt{4-x^2}}^{\\sqrt{4-x^2}}\\int_0^{4-x^2-y^2} dz\\,dy\\,dx$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_{-2}^{2}\\int_{-(4-x^2)}^{4-x^2}\\int_0^{4-x^2-y^2} dz\\,dy\\,dx$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The paraboloid meets the plane $z=0$ where $x^2+y^2=4$, so the projection of $E$ onto the $xy$-plane is the disk $x^2+y^2\\le4$. For fixed $(x,y)$ in the disk, $z$ runs from $0$ up to $4-x^2-y^2$. The disk is described by $-2\\le x\\le2$ and $-\\sqrt{4-x^2}\\le y\\le\\sqrt{4-x^2}$. Therefore $$V=\\int_{-2}^{2}\\int_{-\\sqrt{4-x^2}}^{\\sqrt{4-x^2}}\\int_0^{4-x^2-y^2} dz\\,dy\\,dx.$$ Choice A covers only the upper half of the disk. Choice B ignores the paraboloid and gives the whole cylinder of height $4$. Choice D uses $\\pm(4-x^2)$ instead of $\\pm\\sqrt{4-x^2}$ for the $y$-limits. The answer is C."
+  },
+  {
+    "id": "267-12.5-14",
+    "section": "§12.5. Triple Integrals",
+    "type": "free-response",
+    "text": "A solid block occupies the box $0\\le x\\le2$, $0\\le y\\le3$, $0\\le z\\le1$ (in meters). The temperature at a point of the block is $f(x,y,z)=xz+y^2$ degrees. Compute $\\iiint_B f\\,dV$ in the first blank and the average value of $f$ over $B$ in the second blank.",
+    "solution": "Because the region is a box and $f$ is a sum of terms that each separate into a product of single-variable functions, $$\\iiint_B xz\\,dV=\\int_0^2x\\,dx\\int_0^3dy\\int_0^1z\\,dz=2\\cdot3\\cdot\\frac12=3,$$ $$\\iiint_B y^2\\,dV=\\int_0^2dx\\int_0^3y^2\\,dy\\int_0^1dz=2\\cdot9\\cdot1=18.$$ So $\\iiint_B f\\,dV=3+18=21$. The volume of $B$ is $2\\cdot3\\cdot1=6$, so the average value is $$\\frac{1}{6}\\cdot21=\\frac72.$$ The integral is $21$ and the average value is $\\frac72$.",
+    "answer": [
+      {
+        "label": "Integral:",
+        "value": "21"
+      },
+      {
+        "label": "Average value:",
+        "value": "\\frac{7}{2}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.5-15",
+    "section": "§12.5. Triple Integrals",
+    "type": "free-response",
+    "text": "Let $E$ be the solid in the first octant ($x\\ge0$, $y\\ge0$, $z\\ge0$) that lies below the parabolic cylinder $z=4-y^2$ and on the origin side of the plane $x+y=2$ (so $x+y\\le2$). Find the volume of $E$ in the first blank and the value of $$\\iiint_E x\\,dV$$ in the second blank.",
+    "solution": "In the first octant, $z$ runs from $0$ to $4-y^2$, which requires $y\\le2$. The condition $x+y\\le2$ gives $0\\le x\\le2-y$, and then $0\\le y\\le2$. Volume: $$V=\\int_0^2\\int_0^{2-y}\\int_0^{4-y^2}dz\\,dx\\,dy=\\int_0^2(2-y)(4-y^2)\\,dy=\\int_0^2\\left(8-4y-2y^2+y^3\\right)dy=16-8-\\frac{16}{3}+4=\\frac{20}{3}.$$ For the second integral, $$\\iiint_E x\\,dV=\\int_0^2\\int_0^{2-y}x(4-y^2)\\,dx\\,dy=\\int_0^2\\frac{(2-y)^2}{2}(4-y^2)\\,dy.$$ Expanding, $(2-y)^2(4-y^2)=16-16y+4y^3-y^4$, so $$\\frac12\\int_0^2\\left(16-16y+4y^3-y^4\\right)dy=\\frac12\\left(32-32+16-\\frac{32}{5}\\right)=\\frac12\\cdot\\frac{48}{5}=\\frac{24}{5}.$$ The volume is $\\frac{20}{3}$ and $\\iiint_E x\\,dV=\\frac{24}{5}$.",
+    "answer": [
+      {
+        "label": "Volume:",
+        "value": "\\frac{20}{3}"
+      },
+      {
+        "label": "Integral of x:",
+        "value": "\\frac{24}{5}"
+      }
+    ]
+  }
+]

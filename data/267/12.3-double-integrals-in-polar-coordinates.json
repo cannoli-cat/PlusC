@@ -156,7 +156,7 @@
       },
       {
         "label": "C",
-        "text": "$\\displaystyle\\int_{0}^{\\pi/4}\\int_0^3 r^3\\cos\\theta\\sin\\theta\\,dr\\,d\\theta$"
+        "text": "$\\displaystyle\\int_{0}^{\\pi/2}\\int_0^3 r^3\\cos\\theta\\sin\\theta\\,dr\\,d\\theta$"
       },
       {
         "label": "D",
@@ -164,7 +164,7 @@
       }
     ],
     "answer": "D",
-    "solution": "In polar coordinates the disk has $0\\le r\\le 3$. The first quadrant on or above $y=x$ means $\\tan\\theta\\ge 1$, so $\\pi/4\\le\\theta\\le\\pi/2$. The integrand is $xy=(r\\cos\\theta)(r\\sin\\theta)=r^2\\cos\\theta\\sin\\theta$, and $dA=r\\,dr\\,d\\theta$, so the integrand becomes $r^3\\cos\\theta\\sin\\theta$. Hence $$\\iint_R xy\\,dA=\\int_{\\pi/4}^{\\pi/2}\\int_0^3 r^3\\cos\\theta\\sin\\theta\\,dr\\,d\\theta.$$ Choices A and B omit the factor $r$ from $dA$. Choices B and C use $0\\le\\theta\\le\\pi/4$, which is the region below the line $y=x$. The answer is D."
+    "solution": "In polar coordinates the disk has $0\\le r\\le 3$. The first quadrant on or above $y=x$ means $\\tan\\theta\\ge 1$, so $\\pi/4\\le\\theta\\le\\pi/2$. The integrand is $xy=(r\\cos\\theta)(r\\sin\\theta)=r^2\\cos\\theta\\sin\\theta$, and $dA=r\\,dr\\,d\\theta$, so the integrand becomes $r^3\\cos\\theta\\sin\\theta$. Hence $$\\iint_R xy\\,dA=\\int_{\\pi/4}^{\\pi/2}\\int_0^3 r^3\\cos\\theta\\sin\\theta\\,dr\\,d\\theta.$$ Choices A and B omit the factor $r$ from $dA$. Choice B also uses $0\\le\\theta\\le\\pi/4$, which is the region below the line $y=x$. Choice C covers the whole quarter disk. The answer is D."
   },
   {
     "id": "267-12.3-9",

@@ -11,7 +11,7 @@
       },
       {
         "label": "B",
-        "text": "$W = \\int_0^5 9800 \\cdot 9\\pi \\cdot y \\, dy$"
+        "text": "$W = \\int_0^5 9800 \\cdot 9\\pi \\cdot 5 \\, dy$"
       },
       {
         "label": "C",
@@ -71,7 +71,7 @@
       },
       {
         "label": "D",
-        "text": "$W = \\int_0^4 9800\\pi (16 - y^2) \\cdot y \\, dy$"
+        "text": "$W = \\int_0^4 9800\\pi (16 - (y-4)^2) \\cdot y \\, dy$"
       }
     ],
     "answer": "B",

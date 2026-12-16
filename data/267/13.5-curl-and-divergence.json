@@ -1,0 +1,326 @@
+[
+  {
+    "id": "267-13.5-1",
+    "section": "§13.5. Curl and Divergence",
+    "type": "select-all",
+    "text": "Let $f$ be a smooth scalar function and let $\\mathbf{F}$ be a smooth vector field on $\\mathbb{R}^3$. Select all of the following expressions that are meaningful (that is, that are defined as a scalar function or a vector field).",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\operatorname{div}(\\operatorname{curl}\\mathbf{F})$"
+      },
+      {
+        "label": "B",
+        "text": "$\\operatorname{curl}(\\operatorname{div}\\mathbf{F})$"
+      },
+      {
+        "label": "C",
+        "text": "$\\nabla(\\operatorname{curl}\\mathbf{F})$"
+      },
+      {
+        "label": "D",
+        "text": "$\\operatorname{div}(\\operatorname{div}\\mathbf{F})$"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "solution": "Recall the types: $\\nabla f$ is a vector field, $\\operatorname{curl}\\mathbf{F}$ is a vector field, and $\\operatorname{div}\\mathbf{F}$ is a scalar function.\n\nA. $\\operatorname{curl}\\mathbf{F}$ is a vector field, and divergence takes a vector field to a scalar function, so $\\operatorname{div}(\\operatorname{curl}\\mathbf{F})$ is meaningful (in fact it equals $0$).\n\nB. $\\operatorname{div}\\mathbf{F}$ is a scalar function, but curl requires a vector field. Not meaningful.\n\nC. $\\operatorname{curl}\\mathbf{F}$ is a vector field, but the gradient requires a scalar function. Not meaningful.\n\nD. $\\operatorname{div}\\mathbf{F}$ is a scalar function, but divergence requires a vector field. Not meaningful.\n\nOnly A is correct."
+  },
+  {
+    "id": "267-13.5-2",
+    "section": "§13.5. Curl and Divergence",
+    "type": "select-all",
+    "text": "Select all of the following vector fields on $\\mathbb{R}^3$ that are conservative.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\mathbf{F}=\\langle y,\\ z,\\ x\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\mathbf{F}=\\langle yz,\\ xz,\\ xy\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\mathbf{F}=\\langle 2xy+z,\\ x^2,\\ x\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\mathbf{F}=\\langle y^2,\\ x^2,\\ z^2\\rangle$"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "solution": "Each field is defined on all of $\\mathbb{R}^3$, so it is conservative exactly when its curl is $\\mathbf{0}$. For $\\mathbf{F}=\\langle P,Q,R\\rangle$ we need $R_y=Q_z$, $P_z=R_x$, and $Q_x=P_y$.\n\nA. $P=y$, $Q=z$, $R=x$: $R_y-Q_z=0-1=-1\\neq 0$. Not conservative.\n\nB. $P=yz$, $Q=xz$, $R=xy$: $R_y=x=Q_z$, $P_z=y=R_x$, $Q_x=z=P_y$. Conservative, with potential $f=xyz$.\n\nC. $P=2xy+z$, $Q=x^2$, $R=x$: $R_y=0=Q_z$, $P_z=1=R_x$, $Q_x=2x=P_y$. Conservative, with potential $f=x^2y+xz$.\n\nD. $P=y^2$, $Q=x^2$: $Q_x=2x\\neq 2y=P_y$. Not conservative.\n\nThe conservative fields are B and C."
+  },
+  {
+    "id": "267-13.5-3",
+    "section": "§13.5. Curl and Divergence",
+    "type": "multiple-choice",
+    "text": "Let $\\mathbf{F}(x,y,z)=\\langle x^2y,\\ yz^2,\\ xz\\rangle$. What is $\\operatorname{div}\\mathbf{F}$ at the point $(1,2,-1)$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$5$"
+      },
+      {
+        "label": "B",
+        "text": "$6$"
+      },
+      {
+        "label": "C",
+        "text": "$4$"
+      },
+      {
+        "label": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The divergence is $$\\operatorname{div}\\mathbf{F}=\\frac{\\partial}{\\partial x}(x^2y)+\\frac{\\partial}{\\partial y}(yz^2)+\\frac{\\partial}{\\partial z}(xz)=2xy+z^2+x.$$ At $(1,2,-1)$: $$2(1)(2)+(-1)^2+1=4+1+1=6.$$ The answer is B.\n\nThe other choices come from mistakes: $5$ drops the term $\\partial(xz)/\\partial z=x$; $4$ uses $xy$ instead of $2xy$ for the first term ($2+1+1$); $1$ differentiates $yz^2$ with respect to $z$ instead of $y$, giving $2yz=-4$, so $4-4+1=1$."
+  },
+  {
+    "id": "267-13.5-4",
+    "section": "§13.5. Curl and Divergence",
+    "type": "multiple-choice",
+    "text": "A gas is heated in a small region around a point $P$ in a container, so that it expands. The gas velocity field $\\mathbf{v}$ near $P$ is such that more gas leaves every small sphere centered at $P$ than enters it per unit time. Which statement must be true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\operatorname{div}\\mathbf{v}(P)>0$"
+      },
+      {
+        "label": "B",
+        "text": "$\\operatorname{div}\\mathbf{v}(P)<0$"
+      },
+      {
+        "label": "C",
+        "text": "$\\operatorname{div}\\mathbf{v}(P)=0$"
+      },
+      {
+        "label": "D",
+        "text": "$\\operatorname{curl}\\mathbf{v}(P)\\neq\\mathbf{0}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The divergence at $P$ is the limit of the net outward flux through small spheres around $P$ divided by the volume enclosed: $$\\operatorname{div}\\mathbf{v}(P)=\\lim_{r\\to0}\\frac{1}{V(B_r)}\\iint_{S_r}\\mathbf{v}\\cdot\\mathbf{n}\\,dS.$$ Since more gas leaves than enters, the net outward flux is positive, so $\\operatorname{div}\\mathbf{v}(P)>0$ and $P$ acts as a source. Negative divergence would mean a sink, zero divergence would mean equal inflow and outflow, and nothing in the description says the flow rotates, so the curl is not forced to be nonzero. The answer is A."
+  },
+  {
+    "id": "267-13.5-5",
+    "section": "§13.5. Curl and Divergence",
+    "type": "multiple-choice",
+    "text": "Which of the following vector fields on $\\mathbb{R}^3$ is the curl of some smooth vector field $\\mathbf{F}$ on $\\mathbb{R}^3$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\mathbf{G}=\\langle x,\\ y,\\ -2z\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\mathbf{G}=\\langle x,\\ y,\\ z\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\mathbf{G}=\\langle x^2,\\ y^2,\\ z^2\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\mathbf{G}=\\langle yz,\\ xz,\\ z\\rangle$"
+      }
+    ],
+    "answer": "A",
+    "solution": "If $\\mathbf{G}=\\operatorname{curl}\\mathbf{F}$, then $\\operatorname{div}\\mathbf{G}=\\operatorname{div}(\\operatorname{curl}\\mathbf{F})=0$. So we check the divergence of each field.\n\nA. $1+1-2=0$.\n\nB. $1+1+1=3\\neq0$.\n\nC. $2x+2y+2z$, which is not identically $0$.\n\nD. $0+0+1=1\\neq0$.\n\nOnly the field in A has zero divergence, so it is the only one that can be a curl (and since it is defined on all of $\\mathbb{R}^3$ with zero divergence, it is indeed a curl). The answer is A."
+  },
+  {
+    "id": "267-13.5-6",
+    "section": "§13.5. Curl and Divergence",
+    "type": "multiple-choice",
+    "text": "Let $\\mathbf{F}(x,y,z)=\\langle x^2y,\\ y^2z,\\ z^2x\\rangle$. Which of the following is $\\operatorname{curl}\\mathbf{F}$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\langle y^2,\\ z^2,\\ x^2\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\langle -x^2,\\ -y^2,\\ -z^2\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\langle -y^2,\\ -z^2,\\ -x^2\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\langle -z^2,\\ -x^2,\\ -y^2\\rangle$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Write $P=x^2y$, $Q=y^2z$, $R=z^2x$. Then $$\\operatorname{curl}\\mathbf{F}=\\langle R_y-Q_z,\\ P_z-R_x,\\ Q_x-P_y\\rangle.$$ Compute $R_y=0$, $Q_z=y^2$, so the first component is $-y^2$. Compute $P_z=0$, $R_x=z^2$, so the second component is $-z^2$. Compute $Q_x=0$, $P_y=x^2$, so the third component is $-x^2$. Hence $\\operatorname{curl}\\mathbf{F}=\\langle -y^2,-z^2,-x^2\\rangle$, which is choice C. Choice A has every sign reversed (the differences were taken in the wrong order). Choice B pairs each component with the wrong variable. Choice D permutes the components cyclically."
+  },
+  {
+    "id": "267-13.5-7",
+    "section": "§13.5. Curl and Divergence",
+    "type": "free-response",
+    "text": "The force field $\\mathbf{F}(x,y,z)=\\langle 2xy+z^3,\\ x^2+2yz,\\ 3xz^2+y^2\\rangle$ is conservative on $\\mathbb{R}^3$. Let $f$ be the potential function with $\\nabla f=\\mathbf{F}$ and $f(0,0,0)=0$. Find $f(1,2,-1)$.",
+    "answer": "-3",
+    "solution": "First confirm that $\\mathbf{F}$ is conservative. With $P=2xy+z^3$, $Q=x^2+2yz$, $R=3xz^2+y^2$ we get $R_y=2y=Q_z$, $P_z=3z^2=R_x$, and $Q_x=2x=P_y$, so $\\operatorname{curl}\\mathbf{F}=\\mathbf{0}$.\n\nIntegrate $f_x=2xy+z^3$ with respect to $x$: $$f=x^2y+xz^3+g(y,z).$$ Then $f_y=x^2+g_y$. Setting this equal to $x^2+2yz$ gives $g_y=2yz$, so $g=y^2z+h(z)$. Then $f_z=3xz^2+y^2+h'(z)$. Setting this equal to $3xz^2+y^2$ gives $h'(z)=0$, so $h$ is constant. The condition $f(0,0,0)=0$ gives that constant equal to $0$. Thus $$f(x,y,z)=x^2y+xz^3+y^2z.$$ Evaluate at $(1,2,-1)$: $$f(1,2,-1)=(1)(2)+(1)(-1)+(4)(-1)=2-1-4=-3.$$ $$\\boxed{-3}$$"
+  },
+  {
+    "id": "267-13.5-8",
+    "section": "§13.5. Curl and Divergence",
+    "type": "free-response",
+    "text": "Consider the vector field $\\mathbf{F}(x,y,z)=\\langle 3x^2y+az,\\ x^3+2z,\\ 2y+4x\\rangle$, where $a$ is a constant. Find the value of $a$ for which $\\mathbf{F}$ is conservative on $\\mathbb{R}^3$.",
+    "answer": "4",
+    "solution": "Since the domain is all of $\\mathbb{R}^3$, $\\mathbf{F}$ is conservative exactly when $\\operatorname{curl}\\mathbf{F}=\\mathbf{0}$. Let $P=3x^2y+az$, $Q=x^3+2z$, $R=2y+4x$. The components of the curl are $$R_y-Q_z=2-2=0,$$ $$P_z-R_x=a-4,$$ $$Q_x-P_y=3x^2-3x^2=0.$$ The curl is zero for all $(x,y,z)$ only if $a-4=0$. $$\\boxed{4}$$"
+  },
+  {
+    "id": "267-13.5-9",
+    "section": "§13.5. Curl and Divergence",
+    "type": "multiple-choice",
+    "text": "Let $f$ be a scalar function with continuous second partial derivatives on $\\mathbb{R}^3$, and let $\\mathbf{F}$ be a vector field with continuous second partial derivatives on $\\mathbb{R}^3$. Which of the following expressions is equal to zero for every such $f$ and $\\mathbf{F}$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\operatorname{div}(\\nabla f)$"
+      },
+      {
+        "label": "B",
+        "text": "$\\nabla(\\operatorname{div}\\mathbf{F})$"
+      },
+      {
+        "label": "C",
+        "text": "$\\operatorname{curl}(\\operatorname{curl}\\mathbf{F})$"
+      },
+      {
+        "label": "D",
+        "text": "$\\operatorname{curl}(\\nabla f)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The identity $\\operatorname{curl}(\\nabla f)=\\mathbf{0}$ holds because the mixed partial derivatives of $f$ are equal: for example, the first component of $\\operatorname{curl}(\\nabla f)$ is $f_{zy}-f_{yz}=0$, and the other components vanish the same way. So D is correct. Choice A, $\\operatorname{div}(\\nabla f)=f_{xx}+f_{yy}+f_{zz}$, is the Laplacian, which is not zero in general (for $f=x^2$ it equals $2$). Choice B, $\\nabla(\\operatorname{div}\\mathbf{F})$, is not zero in general (for $\\mathbf{F}=\\langle x^2,0,0\\rangle$ it equals $\\langle 2,0,0\\rangle$). Choice C, $\\operatorname{curl}(\\operatorname{curl}\\mathbf{F})$, is not zero in general; for $\\mathbf{F}=\\langle 0,x^2,0\\rangle$ we get $\\operatorname{curl}\\mathbf{F}=\\langle 0,0,2x\\rangle$ and $\\operatorname{curl}(\\operatorname{curl}\\mathbf{F})=\\langle 0,-2,0\\rangle\\neq\\mathbf{0}$."
+  },
+  {
+    "id": "267-13.5-10",
+    "section": "§13.5. Curl and Divergence",
+    "type": "select-all",
+    "text": "Let $\\mathbf{F}(x,y,z)=\\langle x^2-yz,\\ y^2-xz,\\ z^2-xy\\rangle$ on $\\mathbb{R}^3$. Select all statements that are true.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\mathbf{F}=\\operatorname{curl}\\mathbf{G}$ for some smooth vector field $\\mathbf{G}$ on $\\mathbb{R}^3$."
+      },
+      {
+        "label": "B",
+        "text": "$\\mathbf{F}$ is conservative."
+      },
+      {
+        "label": "C",
+        "text": "$\\operatorname{div}\\mathbf{F}$ is negative at the point $(-2,0,1)$."
+      },
+      {
+        "label": "D",
+        "text": "$\\operatorname{curl}\\mathbf{F}=\\langle 1,1,1\\rangle$ at the point $(1,1,1)$."
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "solution": "Let $P=x^2-yz$, $Q=y^2-xz$, $R=z^2-xy$. Curl: $R_y-Q_z=-x-(-x)=0$, $P_z-R_x=-y-(-y)=0$, $Q_x-P_y=-z-(-z)=0$. So $\\operatorname{curl}\\mathbf{F}=\\mathbf{0}$ everywhere on $\\mathbb{R}^3$, and $\\mathbf{F}$ is conservative. B is true and D is false.\n\nDivergence: $\\operatorname{div}\\mathbf{F}=2x+2y+2z$. At $(-2,0,1)$ this is $2(-2+0+1)=-2<0$, so C is true.\n\nFor A: if $\\mathbf{F}=\\operatorname{curl}\\mathbf{G}$ then $\\operatorname{div}\\mathbf{F}=0$ everywhere. But $\\operatorname{div}\\mathbf{F}=2x+2y+2z$ is not identically zero, so A is false."
+  },
+  {
+    "id": "267-13.5-11",
+    "section": "§13.5. Curl and Divergence",
+    "type": "free-response",
+    "text": "Let $\\mathbf{F}(x,y,z)=\\langle x^2z,\\ e^{yz},\\ x\\sin z\\rangle$. Find the divergence of $\\mathbf{F}$ at the point $(1,0,\\pi)$.",
+    "answer": "3\\pi-1",
+    "solution": "The divergence is $$\\operatorname{div}\\mathbf{F}=\\frac{\\partial}{\\partial x}(x^2z)+\\frac{\\partial}{\\partial y}(e^{yz})+\\frac{\\partial}{\\partial z}(x\\sin z)=2xz+ze^{yz}+x\\cos z.$$ At $(1,0,\\pi)$: $$2(1)(\\pi)+\\pi e^{0}+(1)\\cos\\pi=2\\pi+\\pi-1=3\\pi-1.$$ $$\\boxed{3\\pi-1}$$"
+  },
+  {
+    "id": "267-13.5-12",
+    "section": "§13.5. Curl and Divergence",
+    "type": "free-response",
+    "text": "The force field $\\mathbf{F}(x,y,z)=\\langle yz+2x,\\ xz+3y^2,\\ xy+e^{z}\\rangle$ is conservative on $\\mathbb{R}^3$. Let $f$ be the potential function with $\\nabla f=\\mathbf{F}$ and $f(0,0,0)=0$. Find $f(2,1,3)$.",
+    "answer": "10+e^{3}",
+    "solution": "Integrate $f_x=yz+2x$ with respect to $x$: $f=xyz+x^2+g(y,z)$. Then $f_y=xz+g_y=xz+3y^2$, so $g_y=3y^2$ and $g=y^3+h(z)$. Then $f_z=xy+h'(z)=xy+e^z$, so $h'(z)=e^z$ and $h(z)=e^z+C$. Hence $$f(x,y,z)=xyz+x^2+y^3+e^z+C.$$ The condition $f(0,0,0)=0$ gives $1+C=0$, so $C=-1$. Then $$f(2,1,3)=6+4+1+e^3-1=10+e^3.$$ $$\\boxed{10+e^{3}}$$"
+  },
+  {
+    "id": "267-13.5-13",
+    "section": "§13.5. Curl and Divergence",
+    "type": "multiple-choice",
+    "text": "Let $c$ be a constant and let $\\mathbf{F}(x,y,z)=\\langle cx+yz,\\ y+xz,\\ -3z+xy\\rangle$. For which value of $c$ is $\\mathbf{F}$ incompressible, that is, $\\operatorname{div}\\mathbf{F}=0$ everywhere?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$c=-4$"
+      },
+      {
+        "label": "B",
+        "text": "$c=3$"
+      },
+      {
+        "label": "C",
+        "text": "$c=2$"
+      },
+      {
+        "label": "D",
+        "text": "$c=-2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Compute $$\\operatorname{div}\\mathbf{F}=\\frac{\\partial}{\\partial x}(cx+yz)+\\frac{\\partial}{\\partial y}(y+xz)+\\frac{\\partial}{\\partial z}(-3z+xy)=c+1-3=c-2.$$ Setting this equal to zero gives $c=2$. The other choices come from mistakes: $c=-4$ treats the $z$-derivative as $+3$, $c=3$ forgets the $y$-term contribution, and $c=-2$ makes a sign error when solving $c+1-3=0$ (using $c=1-3$)."
+  },
+  {
+    "id": "267-13.5-14",
+    "section": "§13.5. Curl and Divergence",
+    "type": "select-all",
+    "text": "Select all of the following vector fields on $\\mathbb{R}^3$ that have zero divergence everywhere.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\langle x^2,\\ y^2,\\ z^2\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\langle xy,\\ yz,\\ zx\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\langle yz,\\ zx,\\ xy\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\langle x^2y,\\ -xy^2,\\ e^{x}\\rangle$"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "solution": "Compute each divergence. A: $2x+2y+2z\\neq 0$. B: $\\partial_x(xy)+\\partial_y(yz)+\\partial_z(zx)=y+z+x\\neq 0$. C: $\\partial_x(yz)+\\partial_y(zx)+\\partial_z(xy)=0+0+0=0$. D: $\\partial_x(x^2y)+\\partial_y(-xy^2)+\\partial_z(e^x)=2xy-2xy+0=0$. So the fields with zero divergence are C and D."
+  },
+  {
+    "id": "267-13.5-15",
+    "section": "§13.5. Curl and Divergence",
+    "type": "free-response",
+    "text": "Let $\\mathbf{F}(x,y,z)=\\langle xyz,\\ x^2+z^3,\\ ye^{z}\\rangle$. Find $\\operatorname{curl}\\mathbf{F}$ at the point $(1,2,1)$. Enter the $\\mathbf{i}$-, $\\mathbf{j}$-, and $\\mathbf{k}$-components in the blanks.",
+    "solution": "Write $P=xyz$, $Q=x^2+z^3$, $R=ye^z$. Then $$\\operatorname{curl}\\mathbf{F}=\\langle R_y-Q_z,\\ P_z-R_x,\\ Q_x-P_y\\rangle.$$ We have $R_y=e^z$, $Q_z=3z^2$, $P_z=xy$, $R_x=0$, $Q_x=2x$, $P_y=xz$. So $$\\operatorname{curl}\\mathbf{F}=\\langle e^z-3z^2,\\ xy,\\ 2x-xz\\rangle.$$ At $(1,2,1)$: the i-component is $e-3$, the j-component is $2$, and the k-component is $2-1=1$. So the curl is $\\langle e-3,\\ 2,\\ 1\\rangle$.",
+    "answer": [
+      {
+        "label": "i-component:",
+        "value": "e-3"
+      },
+      {
+        "label": "j-component:",
+        "value": "2"
+      },
+      {
+        "label": "k-component:",
+        "value": "1"
+      }
+    ]
+  }
+]

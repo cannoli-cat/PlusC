@@ -1,0 +1,313 @@
+[
+  {
+    "id": "267-13.2-1",
+    "section": "§13.2. Line Integrals",
+    "type": "multiple-choice",
+    "text": "Let $C$ be the line segment from $(0,0)$ to $(3,4)$. Evaluate the scalar line integral $$\\int_C xy\\,ds.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$4$"
+      },
+      {
+        "label": "B",
+        "text": "$60$"
+      },
+      {
+        "label": "C",
+        "text": "$20$"
+      },
+      {
+        "label": "D",
+        "text": "$100$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Parametrize the segment by $\\mathbf r(t)=\\langle 3t,4t\\rangle$, $0\\le t\\le 1$. Then $\\mathbf r'(t)=\\langle 3,4\\rangle$ and $|\\mathbf r'(t)|=5$, so $ds=5\\,dt$. Also $xy=(3t)(4t)=12t^2$. Therefore $$\\int_C xy\\,ds=\\int_0^1 12t^2\\cdot 5\\,dt=60\\int_0^1 t^2\\,dt=60\\cdot\\frac13=20.$$ The answer is C. Choice A comes from omitting the factor $|\\mathbf r'|=5$ (giving $12/3=4$). Choice B comes from forgetting to integrate $t^2$ (taking $60$ as the final value). Choice D comes from using $|\\mathbf r'|^2=25$ instead of $|\\mathbf r'|=5$ (giving $25\\cdot 4=100$)."
+  },
+  {
+    "id": "267-13.2-2",
+    "section": "§13.2. Line Integrals",
+    "type": "multiple-choice",
+    "text": "Let $\\mathbf F(x,y)=\\langle -y,\\,x\\rangle$ be a force field. Find the work done by $\\mathbf F$ on a particle that moves once around the circle $x^2+y^2=4$ in the clockwise direction, starting and ending at $(2,0)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-8\\pi$"
+      },
+      {
+        "label": "B",
+        "text": "$8\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$0$"
+      },
+      {
+        "label": "D",
+        "text": "$4\\pi$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The counterclockwise parametrization is $\\mathbf r(t)=\\langle 2\\cos t,2\\sin t\\rangle$, $0\\le t\\le 2\\pi$, with $\\mathbf r'(t)=\\langle -2\\sin t,2\\cos t\\rangle$. Along it, $\\mathbf F=\\langle -2\\sin t,2\\cos t\\rangle$, so $\\mathbf F\\cdot\\mathbf r'=4\\sin^2 t+4\\cos^2 t=4$. The counterclockwise work is $$\\int_0^{2\\pi}4\\,dt=8\\pi.$$ Since $\\mathbf F$ points counterclockwise, it does positive work in that direction. Reversing the orientation to clockwise changes the sign, so the work is $-8\\pi$. The answer is A. Choice B ignores the clockwise orientation. Choice C wrongly assumes a closed path gives zero (this field is not conservative). Choice D uses $|\\mathbf F|=2$ times a path length of $2\\pi$, which is incorrect since the length is $4\\pi$ and the sign is also wrong."
+  },
+  {
+    "id": "267-13.2-3",
+    "section": "§13.2. Line Integrals",
+    "type": "free-response",
+    "text": "Let $C$ be the helix given by $\\mathbf r(t)=\\langle \\cos t,\\sin t,t\\rangle$ for $0\\le t\\le \\pi$, oriented in the direction of increasing $t$. Evaluate the line integral of the vector field $\\mathbf F(x,y,z)=\\langle y,\\,x,\\,z\\rangle$ along $C$, that is, $\\int_C \\mathbf F\\cdot d\\mathbf r$.",
+    "answer": "\\frac{\\pi^2}{2}",
+    "solution": "We have $\\mathbf r'(t)=\\langle -\\sin t,\\cos t,1\\rangle$ and $\\mathbf F(\\mathbf r(t))=\\langle \\sin t,\\cos t,t\\rangle$. Then $$\\mathbf F\\cdot\\mathbf r'=-\\sin^2 t+\\cos^2 t+t=\\cos 2t+t.$$ So $$\\int_C\\mathbf F\\cdot d\\mathbf r=\\int_0^{\\pi}(\\cos 2t+t)\\,dt=\\left[\\frac{\\sin 2t}{2}+\\frac{t^2}{2}\\right]_0^{\\pi}=\\frac{\\pi^2}{2}.$$ $$\\boxed{\\frac{\\pi^2}{2}}$$"
+  },
+  {
+    "id": "267-13.2-4",
+    "section": "§13.2. Line Integrals",
+    "type": "free-response",
+    "text": "A thin wire is shaped like the helix $\\mathbf r(t)=\\langle 2\\cos t,\\,2\\sin t,\\,3t\\rangle$ for $0\\le t\\le 2$. Its linear density at the point $(x,y,z)$ is $\\rho(x,y,z)=z$ (grams per unit length, with $x,y,z$ measured in centimeters). Find the total mass of the wire, as a number of grams.",
+    "answer": "6\\sqrt{13}",
+    "solution": "The mass is $m=\\int_C \\rho\\,ds$. We have $\\mathbf r'(t)=\\langle -2\\sin t,2\\cos t,3\\rangle$, so $$|\\mathbf r'(t)|=\\sqrt{4\\sin^2 t+4\\cos^2 t+9}=\\sqrt{13}.$$ On the wire, $\\rho=z=3t$. Therefore $$m=\\int_0^2 3t\\,\\sqrt{13}\\,dt=3\\sqrt{13}\\left[\\frac{t^2}{2}\\right]_0^2=3\\sqrt{13}\\cdot 2=6\\sqrt{13}.$$ $$\\boxed{6\\sqrt{13}}$$"
+  },
+  {
+    "id": "267-13.2-5",
+    "section": "§13.2. Line Integrals",
+    "type": "free-response",
+    "text": "Let $\\mathbf F(x,y)=\\langle x+y,\\;xy\\rangle$. The path $C$ consists of two pieces: $C_1$ is the line segment from $(0,0)$ to $(2,0)$, followed by $C_2$, the line segment from $(2,0)$ to $(2,3)$. Both pieces are oriented in the direction of travel just described. Find the value of $\\int_{C_1}\\mathbf F\\cdot d\\mathbf r$, the value of $\\int_{C_2}\\mathbf F\\cdot d\\mathbf r$, and the value of the total $\\int_C\\mathbf F\\cdot d\\mathbf r$.",
+    "solution": "Write $\\int_C\\mathbf F\\cdot d\\mathbf r=\\int_C (x+y)\\,dx+xy\\,dy$. On $C_1$, $y=0$ and $dy=0$, with $x$ going from $0$ to $2$. Then $$\\int_{C_1}(x+0)\\,dx=\\int_0^2 x\\,dx=2.$$ On $C_2$, $x=2$ and $dx=0$, with $y$ going from $0$ to $3$. Then $$\\int_{C_2}2y\\,dy=\\left[y^2\\right]_0^3=9.$$ The total is the sum over the pieces: $2+9=11$. So the integral over $C_1$ is $2$, the integral over $C_2$ is $9$, and the total over $C$ is $11$.",
+    "answer": [
+      {
+        "label": "Integral over C1:",
+        "value": "2"
+      },
+      {
+        "label": "Integral over C2:",
+        "value": "9"
+      },
+      {
+        "label": "Total over C:",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "id": "267-13.2-6",
+    "section": "§13.2. Line Integrals",
+    "type": "free-response",
+    "text": "Let $C$ be the quarter of the circle $x^2+y^2=4$ in the first quadrant, traversed counterclockwise from $(2,0)$ to $(0,2)$. Evaluate three line integrals along $C$. First blank: $\\int_C y\\,dx$. Second blank: $\\int_C x\\,dy$. Third blank: the arc length integral $\\int_C xy\\,ds$.",
+    "solution": "Parametrize $C$ by $x=2\\cos t$, $y=2\\sin t$ for $0\\le t\\le \\pi/2$, which is counterclockwise from $(2,0)$ to $(0,2)$. Then $dx=-2\\sin t\\,dt$, $dy=2\\cos t\\,dt$, and $ds=\\sqrt{4\\sin^2 t+4\\cos^2 t}\\,dt=2\\,dt$.\n\nFirst: $$\\int_C y\\,dx=\\int_0^{\\pi/2}2\\sin t(-2\\sin t)\\,dt=-4\\int_0^{\\pi/2}\\sin^2 t\\,dt=-4\\cdot\\frac{\\pi}{4}=-\\pi.$$\n\nSecond: $$\\int_C x\\,dy=\\int_0^{\\pi/2}2\\cos t\\cdot 2\\cos t\\,dt=4\\int_0^{\\pi/2}\\cos^2 t\\,dt=4\\cdot\\frac{\\pi}{4}=\\pi.$$\n\nThird: $$\\int_C xy\\,ds=\\int_0^{\\pi/2}(2\\cos t)(2\\sin t)\\cdot 2\\,dt=8\\int_0^{\\pi/2}\\sin t\\cos t\\,dt=8\\cdot\\frac12=4.$$\n\nSo the values are $-\\pi$, $\\pi$, and $4$.",
+    "answer": [
+      {
+        "label": "Integral of y dx:",
+        "value": "-\\pi"
+      },
+      {
+        "label": "Integral of x dy:",
+        "value": "\\pi"
+      },
+      {
+        "label": "Integral of xy ds:",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "id": "267-13.2-7",
+    "section": "§13.2. Line Integrals",
+    "type": "multiple-choice",
+    "text": "A thin curve $C$ is given by $$\\mathbf r(t)=\\left\\langle t,\\ \\tfrac{2\\sqrt2}{3}t^{3/2},\\ \\tfrac{t^2}{2}\\right\\rangle,\\qquad 0\\le t\\le 1.$$ Evaluate the scalar line integral $\\int_C x\\,ds$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{1}{2}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{3}{4}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{5}{6}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{17}{12}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Differentiate: $\\mathbf r'(t)=\\langle 1,\\ \\sqrt2\\,t^{1/2},\\ t\\rangle$. Then $$|\\mathbf r'(t)|^2=1+2t+t^2=(1+t)^2,$$ so $|\\mathbf r'(t)|=1+t$ for $t\\ge 0$. On $C$, $x=t$, so $$\\int_C x\\,ds=\\int_0^1 t(1+t)\\,dt=\\frac12+\\frac13=\\frac56.$$ Choice A forgets the factor $|\\mathbf r'(t)|$ and integrates $t$ alone. Choice B wrongly uses $|\\mathbf r'|=1+t^2$. Choice D wrongly uses $(1+t)^2$ without the square root. The correct answer is C."
+  },
+  {
+    "id": "267-13.2-8",
+    "section": "§13.2. Line Integrals",
+    "type": "multiple-choice",
+    "text": "Let $\\mathbf F(x,y)=\\langle y^2,\\ x\\rangle$. The curve $C$ is the parabola $y=x^2$ traveled from $(0,0)$ to $(1,1)$. Let $-C$ be the same curve traveled in the opposite direction, from $(1,1)$ to $(0,0)$. Find $\\int_{-C}\\mathbf F\\cdot d\\mathbf r$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-\\dfrac{13}{15}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{13}{15}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{1}{5}$"
+      },
+      {
+        "label": "D",
+        "text": "$\\dfrac{6}{5}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First compute the integral along $C$. Parametrize $x=t$, $y=t^2$, $0\\le t\\le 1$, so $\\mathbf r'(t)=\\langle 1,2t\\rangle$ and $\\mathbf F(\\mathbf r(t))=\\langle t^4,\\ t\\rangle$. Then $$\\int_C\\mathbf F\\cdot d\\mathbf r=\\int_0^1\\left(t^4+2t^2\\right)dt=\\frac15+\\frac23=\\frac{13}{15}.$$ Reversing the orientation changes the sign of a line integral of a vector field, so $$\\int_{-C}\\mathbf F\\cdot d\\mathbf r=-\\frac{13}{15}.$$ Choice B forgets the reversal. Choice C drops the $dy$ contribution. Choice D integrates $t\\cdot 2t$ as $2t$ instead of $2t^2$. The correct answer is A."
+  },
+  {
+    "id": "267-13.2-9",
+    "section": "§13.2. Line Integrals",
+    "type": "free-response",
+    "text": "A particle is acted on by the force field $\\mathbf F(x,y)=\\langle y,\\ 2x\\rangle$ and moves from $(0,0)$ to $(1,1)$. Path $C_1$ is the straight line segment from $(0,0)$ to $(1,1)$. Path $C_2$ is the parabola $y=x^2$ from $(0,0)$ to $(1,1)$. First blank: the work done along $C_1$. Second blank: the work done along $C_2$. Third blank: the work along $C_2$ minus the work along $C_1$.",
+    "solution": "Along $C_1$, take $x=t$, $y=t$, $0\\le t\\le 1$. Then $\\mathbf r'=\\langle 1,1\\rangle$ and $\\mathbf F=\\langle t,2t\\rangle$, so $\\mathbf F\\cdot\\mathbf r'=3t$ and $$W_1=\\int_0^1 3t\\,dt=\\frac32.$$\n\nAlong $C_2$, take $x=t$, $y=t^2$, $0\\le t\\le 1$. Then $\\mathbf r'=\\langle 1,2t\\rangle$ and $\\mathbf F=\\langle t^2,2t\\rangle$, so $\\mathbf F\\cdot\\mathbf r'=t^2+4t^2=5t^2$ and $$W_2=\\int_0^1 5t^2\\,dt=\\frac53.$$\n\nThe difference is $$W_2-W_1=\\frac53-\\frac32=\\frac{10-9}{6}=\\frac16.$$ The work differs between the two paths, so $\\mathbf F$ is not conservative. The values are $\\frac32$, $\\frac53$, and $\\frac16$.",
+    "answer": [
+      {
+        "label": "Work along C1:",
+        "value": "\\frac{3}{2}"
+      },
+      {
+        "label": "Work along C2:",
+        "value": "\\frac{5}{3}"
+      },
+      {
+        "label": "Work along C2 minus work along C1:",
+        "value": "\\frac{1}{6}"
+      }
+    ]
+  },
+  {
+    "id": "267-13.2-10",
+    "section": "§13.2. Line Integrals",
+    "type": "multiple-choice",
+    "text": "A thin wire is bent into the upper semicircle $x^2+y^2=9$, $y\\ge 0$, from $(3,0)$ to $(-3,0)$. Coordinates are in centimeters. Its linear density at $(x,y)$ is $\\rho(x,y)=y$ grams per centimeter. Find the total mass of the wire.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$6$ grams"
+      },
+      {
+        "label": "B",
+        "text": "$9$ grams"
+      },
+      {
+        "label": "C",
+        "text": "$18$ grams"
+      },
+      {
+        "label": "D",
+        "text": "$9\\pi$ grams"
+      }
+    ],
+    "answer": "C",
+    "solution": "Parametrize the semicircle by $x=3\\cos t$, $y=3\\sin t$, $0\\le t\\le\\pi$. Then $ds=\\sqrt{9\\sin^2t+9\\cos^2t}\\,dt=3\\,dt$. The mass is $$m=\\int_C \\rho\\,ds=\\int_0^\\pi 3\\sin t\\cdot 3\\,dt=9\\int_0^\\pi\\sin t\\,dt=9\\cdot 2=18.$$ Choice A omits the factor $3$ from $ds$ and integrates $3\\sin t$ alone. Choice B integrates only over half the semicircle, $0\\le t\\le \\pi/2$. Choice D confuses the result with a quantity involving $\\pi$. The mass is $18$ grams, choice C."
+  },
+  {
+    "id": "267-13.2-11",
+    "section": "§13.2. Line Integrals",
+    "type": "free-response",
+    "text": "Let $C$ be the line segment in space given by $$\\mathbf r(t)=\\langle 1+2t,\\ 2+2t,\\ 2+t\\rangle,\\qquad 0\\le t\\le 1.$$ Evaluate the scalar line integral $$\\int_C xz\\,ds.$$",
+    "answer": "\\frac{31}{2}",
+    "solution": "First find the speed: $\\mathbf r'(t)=\\langle 2,2,1\\rangle$, so $|\\mathbf r'(t)|=\\sqrt{4+4+1}=3$ and $ds=3\\,dt$.\n\nOn the curve, $x=1+2t$ and $z=2+t$, so $$xz=(1+2t)(2+t)=2+5t+2t^2.$$\n\nThen $$\\int_C xz\\,ds=\\int_0^1 (2+5t+2t^2)\\cdot 3\\,dt=3\\left[2t+\\tfrac52 t^2+\\tfrac23 t^3\\right]_0^1=3\\left(2+\\tfrac52+\\tfrac23\\right)=3\\cdot\\tfrac{31}{6}=\\tfrac{31}{2}.$$\n\n$$\\boxed{\\frac{31}{2}}$$"
+  },
+  {
+    "id": "267-13.2-12",
+    "section": "§13.2. Line Integrals",
+    "type": "free-response",
+    "text": "Let $\\mathbf F(x,y,z)=\\langle z,\\ x,\\ y\\rangle$ and let $C$ be the curve $\\mathbf r(t)=\\langle t,\\ t^2,\\ t^3\\rangle$ for $0\\le t\\le 1$, oriented in the direction of increasing $t$ (from $(0,0,0)$ to $(1,1,1)$). Let $-C$ be the same curve traversed in the opposite direction. First blank: $\\int_C \\mathbf F\\cdot d\\mathbf r$. Second blank: $\\int_{-C} \\mathbf F\\cdot d\\mathbf r$. Third blank: the line integral of $\\mathbf F$ along only the first half of $C$, the portion with $0\\le t\\le \\tfrac12$, in the direction of increasing $t$.",
+    "solution": "On $C$, $\\mathbf F(\\mathbf r(t))=\\langle t^3,\\ t,\\ t^2\\rangle$ and $\\mathbf r'(t)=\\langle 1,\\ 2t,\\ 3t^2\\rangle$. So $$\\mathbf F\\cdot\\mathbf r'=t^3+2t^2+3t^4.$$\n\nFirst blank: $$\\int_0^1 (t^3+2t^2+3t^4)\\,dt=\\tfrac14+\\tfrac23+\\tfrac35=\\tfrac{15+40+36}{60}=\\tfrac{91}{60}.$$\n\nSecond blank: reversing the orientation changes the sign of a line integral of a vector field, so $\\int_{-C}\\mathbf F\\cdot d\\mathbf r=-\\tfrac{91}{60}$.\n\nThird blank: $$\\int_0^{1/2}(t^3+2t^2+3t^4)\\,dt=\\left[\\tfrac{t^4}{4}+\\tfrac{2t^3}{3}+\\tfrac{3t^5}{5}\\right]_0^{1/2}=\\tfrac1{64}+\\tfrac1{12}+\\tfrac3{160}=\\tfrac{15+80+18}{960}=\\tfrac{113}{960}.$$\n\nThe values are $\\tfrac{91}{60}$, $-\\tfrac{91}{60}$, and $\\tfrac{113}{960}$.",
+    "answer": [
+      {
+        "label": "Integral along C:",
+        "value": "\\frac{91}{60}"
+      },
+      {
+        "label": "Integral along -C:",
+        "value": "-\\frac{91}{60}"
+      },
+      {
+        "label": "Integral for 0 <= t <= 1/2:",
+        "value": "\\frac{113}{960}"
+      }
+    ]
+  },
+  {
+    "id": "267-13.2-13",
+    "section": "§13.2. Line Integrals",
+    "type": "multiple-choice",
+    "text": "Let $C_1$ and $C_2$ be two different paths from a point $P$ to a point $Q$, both oriented from $P$ to $Q$, and let $\\mathbf F$ be a vector field with $$\\int_{C_1}\\mathbf F\\cdot d\\mathbf r=7\\quad\\text{and}\\quad\\int_{C_2}\\mathbf F\\cdot d\\mathbf r=-3.$$ A closed loop $L$ goes along $C_1$ from $P$ to $Q$ and then returns from $Q$ to $P$ by traversing $C_2$ in the opposite direction. What is $\\oint_L\\mathbf F\\cdot d\\mathbf r$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$10$"
+      },
+      {
+        "label": "B",
+        "text": "$4$"
+      },
+      {
+        "label": "C",
+        "text": "$-10$"
+      },
+      {
+        "label": "D",
+        "text": "$-4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The loop is $C_1$ followed by $-C_2$. Reversing the direction of a path changes the sign of the line integral of a vector field, so $$\\int_{-C_2}\\mathbf F\\cdot d\\mathbf r=-\\int_{C_2}\\mathbf F\\cdot d\\mathbf r=-(-3)=3.$$ Therefore $$\\oint_L\\mathbf F\\cdot d\\mathbf r=7+3=10.$$\n\nThe wrong choices come from mistakes: $4$ adds $7+(-3)$ without reversing $C_2$, $-10$ reverses the sign of the whole answer, and $-4$ reverses $C_1$ instead of $C_2$ and mishandles the signs."
+  },
+  {
+    "id": "267-13.2-14",
+    "section": "§13.2. Line Integrals",
+    "type": "multiple-choice",
+    "text": "Let $C$ be the arc of the circle $x^2+y^2=9$ traversed counterclockwise from $(3,0)$ to the point at angle $\\theta=\\tfrac{\\pi}{3}$, that is, to $\\left(\\tfrac32,\\tfrac{3\\sqrt3}{2}\\right)$. Evaluate $$\\int_C y\\,ds.$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\dfrac{3}{2}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{9\\sqrt3}{2}$"
+      },
+      {
+        "label": "C",
+        "text": "$\\dfrac{9}{2}$"
+      },
+      {
+        "label": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Parametrize $\\mathbf r(t)=\\langle 3\\cos t,\\ 3\\sin t\\rangle$ for $0\\le t\\le \\tfrac{\\pi}{3}$. Then $|\\mathbf r'(t)|=3$, so $ds=3\\,dt$, and $y=3\\sin t$. Thus $$\\int_C y\\,ds=\\int_0^{\\pi/3}3\\sin t\\cdot 3\\,dt=9\\big[-\\cos t\\big]_0^{\\pi/3}=9\\left(1-\\tfrac12\\right)=\\tfrac92.$$\n\nThe wrong choices come from mistakes: $\\tfrac32$ forgets the factor $3$ from $ds$ (using only $3\\sin t\\,dt$), $\\tfrac{9\\sqrt3}{2}$ evaluates $9\\sin(\\pi/3)$ instead of integrating, and $9$ integrates up to $\\pi/2$ instead of $\\pi/3$."
+  },
+  {
+    "id": "267-13.2-15",
+    "section": "§13.2. Line Integrals",
+    "type": "free-response",
+    "text": "A thin wire is shaped like one arch of a cycloid, $$\\mathbf r(t)=\\langle t-\\sin t,\\ 1-\\cos t\\rangle,\\qquad 0\\le t\\le 2\\pi,$$ with coordinates in centimeters. Its linear density at $(x,y)$ is $\\rho(x,y)=y$ grams per centimeter. First blank: the length of the wire in centimeters. Second blank: the total mass of the wire in grams. Third blank: the average density of the wire in grams per centimeter, defined as the mass divided by the length.",
+    "solution": "We have $\\mathbf r'(t)=\\langle 1-\\cos t,\\ \\sin t\\rangle$, so $$|\\mathbf r'(t)|=\\sqrt{(1-\\cos t)^2+\\sin^2 t}=\\sqrt{2-2\\cos t}=2\\left|\\sin\\tfrac t2\\right|=2\\sin\\tfrac t2$$ for $0\\le t\\le 2\\pi$.\n\nLength: $$\\int_0^{2\\pi}2\\sin\\tfrac t2\\,dt=\\left[-4\\cos\\tfrac t2\\right]_0^{2\\pi}=4+4=8.$$\n\nMass: since $y=1-\\cos t=2\\sin^2\\tfrac t2$, $$m=\\int_0^{2\\pi}2\\sin^2\\tfrac t2\\cdot 2\\sin\\tfrac t2\\,dt=4\\int_0^{2\\pi}\\sin^3\\tfrac t2\\,dt.$$ Let $u=t/2$, so $dt=2\\,du$: $$m=8\\int_0^{\\pi}\\sin^3u\\,du=8\\int_0^\\pi(1-\\cos^2u)\\sin u\\,du=8\\left[-\\cos u+\\tfrac{\\cos^3u}{3}\\right]_0^\\pi=8\\cdot\\tfrac43=\\tfrac{32}{3}.$$\n\nAverage density: $\\dfrac{32/3}{8}=\\dfrac43$.\n\nThe values are length $8$, mass $\\tfrac{32}{3}$, and average density $\\tfrac43$.",
+    "answer": [
+      {
+        "label": "Length:",
+        "value": "8"
+      },
+      {
+        "label": "Mass:",
+        "value": "\\frac{32}{3}"
+      },
+      {
+        "label": "Average density:",
+        "value": "\\frac{4}{3}"
+      }
+    ]
+  }
+]

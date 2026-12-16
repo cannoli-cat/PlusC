@@ -161,7 +161,7 @@
       },
       {
         "label": "B",
-        "text": "$\\displaystyle\\int_0^{2\\pi} \\sqrt{2 + 2\\cos t}\\;dt$"
+        "text": "$\\displaystyle\\int_0^{2\\pi} (2 - 2\\cos t)\\;dt$"
       },
       {
         "label": "C",
@@ -169,7 +169,7 @@
       },
       {
         "label": "D",
-        "text": "$\\displaystyle\\int_0^{2\\pi} \\sqrt{2 - 2\\sin t}\\;dt$"
+        "text": "$\\displaystyle\\int_0^{2\\pi} \\sqrt{1 + \\sin^2 t}\\;dt$"
       }
     ],
     "answer": "A",

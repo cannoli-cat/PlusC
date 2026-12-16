@@ -1,0 +1,304 @@
+[
+  {
+    "id": "267-12.7-1",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "multiple-choice",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Which spherical equation describes the surface $x^2+y^2+z^2=4z$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\rho=4\\sin\\phi$"
+      },
+      {
+        "label": "B",
+        "text": "$\\rho=2\\cos\\phi$"
+      },
+      {
+        "label": "C",
+        "text": "$\\rho=4\\cos\\phi$"
+      },
+      {
+        "label": "D",
+        "text": "$\\rho=4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substitute $x^2+y^2+z^2=\\rho^2$ and $z=\\rho\\cos\\phi$:\n$$\\rho^2=4\\rho\\cos\\phi.$$\nDividing by $\\rho$ (the origin $\\rho=0$ is also on the curve $\\rho=4\\cos\\phi$ when $\\phi=\\pi/2$) gives $\\rho=4\\cos\\phi$. This is a sphere of radius 2 centered at $(0,0,2)$. Choice A uses $z=\\rho\\sin\\phi$ by mistake, choice B uses the radius 2 instead of the diameter 4, and choice D drops the $z$ term and describes a sphere centered at the origin. The answer is C."
+  },
+  {
+    "id": "267-12.7-2",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "multiple-choice",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Which iterated integral in spherical coordinates equals\n$$\\int_{-2}^{2}\\int_{-\\sqrt{4-x^2}}^{\\sqrt{4-x^2}}\\int_{0}^{\\sqrt{4-x^2-y^2}}(x^2+y^2+z^2)\\,dz\\,dy\\,dx\\,?$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_{0}^{2\\pi}\\int_{0}^{\\pi/2}\\int_{0}^{2}\\rho^4\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_{0}^{2\\pi}\\int_{0}^{\\pi/2}\\int_{0}^{2}\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_{0}^{2\\pi}\\int_{0}^{\\pi/2}\\int_{0}^{2}\\rho^4\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_{0}^{2\\pi}\\int_{0}^{\\pi}\\int_{0}^{2}\\rho^4\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The limits describe the region where $x^2+y^2\\le 4$ and $0\\le z\\le\\sqrt{4-x^2-y^2}$, which is the upper half of the ball of radius 2 centered at the origin. In spherical coordinates this is $0\\le\\rho\\le 2$, $0\\le\\phi\\le\\pi/2$, $0\\le\\theta\\le 2\\pi$. The integrand is $x^2+y^2+z^2=\\rho^2$ and the volume element is $\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$, so the integrand becomes $\\rho^2\\cdot\\rho^2\\sin\\phi=\\rho^4\\sin\\phi$. Choice B forgets to convert the integrand, choice C drops the factor $\\sin\\phi$ from the volume element, and choice D uses $0\\le\\phi\\le\\pi$, which covers the whole ball. The answer is A."
+  },
+  {
+    "id": "267-12.7-3",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis, with $\\rho\\ge 0$, $0\\le\\theta<2\\pi$, $0\\le\\phi\\le\\pi$. Convert the rectangular point $(1,-1,\\sqrt{2})$ to spherical coordinates. Enter $\\rho$, $\\theta$, and $\\phi$ in the blanks below (give angles in radians as exact expressions in terms of $\\pi$).",
+    "solution": "First, $$\\rho=\\sqrt{x^2+y^2+z^2}=\\sqrt{1+1+2}=2.$$ Next, $\\cos\\phi=z/\\rho=\\sqrt{2}/2$, so $\\phi=\\pi/4$. For $\\theta$, we need $\\tan\\theta=y/x=-1$ with $x>0$ and $y<0$, so the point is in the fourth quadrant of the $xy$-plane, and $\\theta=7\\pi/4$. Thus $\\rho=2$, $\\theta=\\frac{7\\pi}{4}$, $\\phi=\\frac{\\pi}{4}$.",
+    "answer": [
+      {
+        "label": "rho:",
+        "value": "2"
+      },
+      {
+        "label": "theta:",
+        "value": "\\frac{7\\pi}{4}"
+      },
+      {
+        "label": "phi:",
+        "value": "\\frac{\\pi}{4}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.7-4",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. A point has spherical coordinates $(\\rho,\\theta,\\phi)=\\left(6,\\frac{2\\pi}{3},\\frac{\\pi}{3}\\right)$. Find its rectangular coordinates. Enter $x$, $y$, and $z$ in the blanks below as exact values.",
+    "solution": "Use $x=\\rho\\sin\\phi\\cos\\theta$, $y=\\rho\\sin\\phi\\sin\\theta$, $z=\\rho\\cos\\phi$. With $\\sin(\\pi/3)=\\sqrt{3}/2$, $\\cos(\\pi/3)=1/2$, $\\cos(2\\pi/3)=-1/2$, $\\sin(2\\pi/3)=\\sqrt{3}/2$:\n$$x=6\\cdot\\frac{\\sqrt{3}}{2}\\cdot\\left(-\\frac12\\right)=-\\frac{3\\sqrt{3}}{2},$$\n$$y=6\\cdot\\frac{\\sqrt{3}}{2}\\cdot\\frac{\\sqrt{3}}{2}=\\frac{9}{2},$$\n$$z=6\\cdot\\frac12=3.$$\nThus $x=-\\frac{3\\sqrt{3}}{2}$, $y=\\frac{9}{2}$, $z=3$.",
+    "answer": [
+      {
+        "label": "x:",
+        "value": "-\\frac{3\\sqrt{3}}{2}"
+      },
+      {
+        "label": "y:",
+        "value": "\\frac{9}{2}"
+      },
+      {
+        "label": "z:",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "267-12.7-5",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. An ice-cream-cone-shaped solid $E$ consists of all points inside the sphere $\\rho=2$ and above the cone $\\phi=\\pi/4$ (that is, $0\\le\\phi\\le\\pi/4$). Find the volume of $E$.",
+    "answer": "\\frac{8\\pi(2-\\sqrt{2})}{3}",
+    "solution": "In spherical coordinates the solid is described by $0\\le\\rho\\le 2$, $0\\le\\phi\\le\\pi/4$, $0\\le\\theta\\le 2\\pi$. Then\n$$V=\\int_0^{2\\pi}\\int_0^{\\pi/4}\\int_0^2\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta.$$\nThe $\\rho$-integral is $\\int_0^2\\rho^2\\,d\\rho=\\frac{8}{3}$. The $\\phi$-integral is $\\int_0^{\\pi/4}\\sin\\phi\\,d\\phi=1-\\cos\\frac{\\pi}{4}=1-\\frac{\\sqrt{2}}{2}$. The $\\theta$-integral gives $2\\pi$. Therefore\n$$V=2\\pi\\cdot\\frac{8}{3}\\left(1-\\frac{\\sqrt{2}}{2}\\right)=\\frac{16\\pi}{3}\\cdot\\frac{2-\\sqrt{2}}{2}=\\boxed{\\frac{8\\pi(2-\\sqrt{2})}{3}}.$$"
+  },
+  {
+    "id": "267-12.7-6",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "multiple-choice",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Which surface is described by the spherical equation $\\rho\\sin\\phi=3$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The sphere $x^2+y^2+z^2=9$"
+      },
+      {
+        "label": "B",
+        "text": "The plane $z=3$"
+      },
+      {
+        "label": "C",
+        "text": "The cone $z^2=9(x^2+y^2)$"
+      },
+      {
+        "label": "D",
+        "text": "The cylinder $x^2+y^2=9$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $x=\\rho\\sin\\phi\\cos\\theta$ and $y=\\rho\\sin\\phi\\sin\\theta$, we have $x^2+y^2=\\rho^2\\sin^2\\phi(\\cos^2\\theta+\\sin^2\\theta)=\\rho^2\\sin^2\\phi$. Squaring $\\rho\\sin\\phi=3$ gives $x^2+y^2=9$, a circular cylinder of radius 3 about the $z$-axis. Choice A comes from confusing the equation with $\\rho=3$. Choice B comes from confusing it with $\\rho\\cos\\phi=3$. Choice C comes from confusing it with a constant-$\\phi$ equation. The answer is D."
+  },
+  {
+    "id": "267-12.7-7",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Let $E$ be the solid in the upper half-space consisting of all points with $1\\le\\rho\\le2$ and $0\\le\\phi\\le\\pi/2$. Evaluate $$\\iiint_E z\\,dV.$$",
+    "answer": "\\frac{15\\pi}{4}",
+    "solution": "In spherical coordinates $z=\\rho\\cos\\phi$ and $dV=\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$. The solid has $0\\le\\theta\\le2\\pi$, $0\\le\\phi\\le\\pi/2$, $1\\le\\rho\\le2$, so $$\\iiint_E z\\,dV=\\int_0^{2\\pi}\\int_0^{\\pi/2}\\int_1^2 \\rho^3\\cos\\phi\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta.$$ The integral separates into three factors: $\\int_0^{2\\pi}d\\theta=2\\pi$, $\\int_0^{\\pi/2}\\cos\\phi\\sin\\phi\\,d\\phi=\\tfrac12$, and $\\int_1^2\\rho^3\\,d\\rho=\\frac{16-1}{4}=\\frac{15}{4}$. Multiplying, $$2\\pi\\cdot\\frac12\\cdot\\frac{15}{4}=\\boxed{\\frac{15\\pi}{4}}.$$"
+  },
+  {
+    "id": "267-12.7-8",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "multiple-choice",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. A solid lies between the spheres $x^2+y^2+z^2=1$ and $x^2+y^2+z^2=9$ and above the cone $z=\\sqrt{3}\\sqrt{x^2+y^2}$ (that is, $z\\ge\\sqrt3\\sqrt{x^2+y^2}$). Which iterated integral gives its volume?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^{\\pi/6}\\int_1^3 \\rho\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^{\\pi/6}\\int_1^3 \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_{\\pi/6}^{\\pi/2}\\int_1^3 \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^{\\pi/3}\\int_1^3 \\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On the cone $z=\\sqrt3\\sqrt{x^2+y^2}$ we have $\\tan\\phi=\\frac{\\sqrt{x^2+y^2}}{z}=\\frac1{\\sqrt3}$, so $\\phi=\\pi/6$. Points above the cone are closer to the positive $z$-axis, so $0\\le\\phi\\le\\pi/6$. The spheres give $1\\le\\rho\\le3$, and the solid is symmetric about the $z$-axis, so $0\\le\\theta\\le2\\pi$. The volume element is $\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$. This gives choice B. Choice A omits a factor of $\\rho$ in the volume element. Choice C takes the region below the cone. Choice D uses $\\phi=\\pi/3$, which comes from taking $\\tan\\phi=\\sqrt3$. The answer is B."
+  },
+  {
+    "id": "267-12.7-9",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "multiple-choice",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Which iterated integral in spherical coordinates equals $$\\int_{-1}^{1}\\int_{-\\sqrt{1-x^2}}^{\\sqrt{1-x^2}}\\int_{\\sqrt{x^2+y^2}}^{\\sqrt{2-x^2-y^2}} z\\,dz\\,dy\\,dx\\,?$$",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^{\\pi/4}\\int_0^{\\sqrt2}\\rho^2\\cos\\phi\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^{\\pi/4}\\int_0^{\\sqrt2}\\rho^3\\cos\\phi\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^{\\pi/4}\\int_0^{2}\\rho^3\\cos\\phi\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^{\\pi/2}\\int_0^{\\sqrt2}\\rho^3\\cos\\phi\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The upper limit $z=\\sqrt{2-x^2-y^2}$ is the upper hemisphere of $x^2+y^2+z^2=2$, so $\\rho\\le\\sqrt2$. The lower limit $z=\\sqrt{x^2+y^2}$ is the cone $\\phi=\\pi/4$, and $z\\ge\\sqrt{x^2+y^2}$ means $0\\le\\phi\\le\\pi/4$. The cone meets the sphere where $2z^2=2$, that is $z=1$, at $x^2+y^2=1$, which matches the disk of radius 1 in the $x,y$ limits. So $0\\le\\theta\\le2\\pi$. The integrand is $z=\\rho\\cos\\phi$ and $dV=\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$, so the integrand becomes $\\rho^3\\cos\\phi\\sin\\phi$. This gives choice B. Choice A forgets the $\\rho$ in $z=\\rho\\cos\\phi$. Choice C uses $\\rho\\le2$ instead of $\\sqrt2$. Choice D ignores the cone and covers the whole upper half of the ball. The answer is B."
+  },
+  {
+    "id": "267-12.7-10",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Find the volume of the solid that lies inside the sphere $\\rho=3$ and between the cones $\\phi=\\pi/6$ and $\\phi=\\pi/3$ (that is, $\\pi/6\\le\\phi\\le\\pi/3$).",
+    "answer": "9\\pi(\\sqrt{3}-1)",
+    "solution": "The solid is described by $0\\le\\rho\\le3$, $0\\le\\theta\\le2\\pi$, $\\pi/6\\le\\phi\\le\\pi/3$. Then $$V=\\int_0^{2\\pi}\\int_{\\pi/6}^{\\pi/3}\\int_0^3\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta.$$ The factors are $\\int_0^{2\\pi}d\\theta=2\\pi$, $\\int_0^3\\rho^2\\,d\\rho=9$, and $\\int_{\\pi/6}^{\\pi/3}\\sin\\phi\\,d\\phi=\\cos\\frac{\\pi}{6}-\\cos\\frac{\\pi}{3}=\\frac{\\sqrt3-1}{2}$. Multiplying, $$V=2\\pi\\cdot9\\cdot\\frac{\\sqrt3-1}{2}=\\boxed{9\\pi(\\sqrt{3}-1)}.$$"
+  },
+  {
+    "id": "267-12.7-11",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis, with $\\rho\\ge 0$, $0\\le\\theta<2\\pi$, $0\\le\\phi\\le\\pi$. A point has cylindrical coordinates $(r,\\theta,z)=\\left(2,\\frac{3\\pi}{4},2\\sqrt{3}\\right)$. Find its spherical coordinates. Enter $\\rho$, $\\theta$, and $\\phi$ in the blanks below (give angles in radians as exact expressions in terms of $\\pi$).",
+    "solution": "The angle $\\theta$ is the same in cylindrical and spherical coordinates, so $\\theta=\\frac{3\\pi}{4}$. The distance from the origin is $$\\rho=\\sqrt{r^2+z^2}=\\sqrt{4+12}=4.$$ The angle from the positive $z$-axis satisfies $$\\cos\\phi=\\frac{z}{\\rho}=\\frac{2\\sqrt{3}}{4}=\\frac{\\sqrt{3}}{2},$$ and since $0\\le\\phi\\le\\pi$ we get $\\phi=\\frac{\\pi}{6}$. Check: $r=\\rho\\sin\\phi=4\\cdot\\frac12=2$, as required. Thus $\\rho=4$, $\\theta=\\frac{3\\pi}{4}$, $\\phi=\\frac{\\pi}{6}$.",
+    "answer": [
+      {
+        "label": "rho:",
+        "value": "4"
+      },
+      {
+        "label": "theta:",
+        "value": "\\frac{3\\pi}{4}"
+      },
+      {
+        "label": "phi:",
+        "value": "\\frac{\\pi}{6}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.7-12",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Let $E$ be the solid upper half of the ball of radius $2$ centered at the origin, that is, $0\\le\\rho\\le 2$, $0\\le\\theta\\le 2\\pi$, $0\\le\\phi\\le\\frac{\\pi}{2}$. Enter the volume of $E$ in the first blank and the value of $\\iiint_E z\\,dV$ in the second blank.",
+    "solution": "Volume: $$V=\\int_0^{2\\pi}\\int_0^{\\pi/2}\\int_0^2\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta=2\\pi\\cdot 1\\cdot\\frac{8}{3}=\\frac{16\\pi}{3}.$$ Integral of $z$: with $z=\\rho\\cos\\phi$, $$\\iiint_E z\\,dV=\\int_0^{2\\pi}\\int_0^{\\pi/2}\\int_0^2\\rho^3\\cos\\phi\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta=2\\pi\\cdot\\frac12\\cdot\\frac{16}{4}=4\\pi,$$ since $\\int_0^{\\pi/2}\\sin\\phi\\cos\\phi\\,d\\phi=\\frac12$ and $\\int_0^2\\rho^3\\,d\\rho=4$. So the volume is $\\frac{16\\pi}{3}$ and the integral of $z$ is $4\\pi$.",
+    "answer": [
+      {
+        "label": "Volume:",
+        "value": "\\frac{16\\pi}{3}"
+      },
+      {
+        "label": "Integral of z over E:",
+        "value": "4\\pi"
+      }
+    ]
+  },
+  {
+    "id": "267-12.7-13",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "multiple-choice",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Which spherical equation describes the surface $x^2+y^2-z^2=1$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\rho^2\\cos 2\\phi=1$"
+      },
+      {
+        "label": "B",
+        "text": "$\\rho^2\\cos 2\\phi=-1$"
+      },
+      {
+        "label": "C",
+        "text": "$\\rho^2=1$"
+      },
+      {
+        "label": "D",
+        "text": "$\\rho^2\\sin 2\\phi=-1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substitute $x^2+y^2=\\rho^2\\sin^2\\phi$ and $z^2=\\rho^2\\cos^2\\phi$: $$\\rho^2\\sin^2\\phi-\\rho^2\\cos^2\\phi=1.$$ Since $\\sin^2\\phi-\\cos^2\\phi=-\\cos 2\\phi$, this becomes $-\\rho^2\\cos 2\\phi=1$, that is, $\\rho^2\\cos2\\phi=-1$. Choice A has a sign error (it uses $\\cos^2\\phi-\\sin^2\\phi$). Choice C wrongly treats $x^2+y^2-z^2$ as $x^2+y^2+z^2$. Choice D confuses $\\cos 2\\phi$ with $\\sin 2\\phi$. The answer is B."
+  },
+  {
+    "id": "267-12.7-14",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. Consider $$\\int_0^2\\int_0^{\\sqrt{4-x^2}}\\int_0^{\\sqrt{4-x^2-y^2}}xyz\\,dz\\,dy\\,dx.$$ When converted to spherical coordinates, every lower limit is $0$. Enter the upper limit for $\\rho$, the upper limit for $\\theta$, the upper limit for $\\phi$, and the value of the integral.",
+    "solution": "The region is $x\\ge0$, $y\\ge0$, $z\\ge0$, $x^2+y^2+z^2\\le4$, the part of the ball of radius $2$ in the first octant. So $0\\le\\rho\\le2$, $0\\le\\theta\\le\\frac{\\pi}{2}$, $0\\le\\phi\\le\\frac{\\pi}{2}$. With $x=\\rho\\sin\\phi\\cos\\theta$, $y=\\rho\\sin\\phi\\sin\\theta$, $z=\\rho\\cos\\phi$ we have $xyz=\\rho^3\\sin^2\\phi\\cos\\phi\\sin\\theta\\cos\\theta$, and $dV=\\rho^2\\sin\\phi\\,d\\rho\\,d\\phi\\,d\\theta$. Then $$\\int_0^{\\pi/2}\\int_0^{\\pi/2}\\int_0^2\\rho^5\\sin^3\\phi\\cos\\phi\\sin\\theta\\cos\\theta\\,d\\rho\\,d\\phi\\,d\\theta.$$ The three factors are $\\int_0^2\\rho^5\\,d\\rho=\\frac{64}{6}=\\frac{32}{3}$, $\\int_0^{\\pi/2}\\sin^3\\phi\\cos\\phi\\,d\\phi=\\frac14$, and $\\int_0^{\\pi/2}\\sin\\theta\\cos\\theta\\,d\\theta=\\frac12$. The product is $\\frac{32}{3}\\cdot\\frac14\\cdot\\frac12=\\frac43$. So the upper limits are $2$, $\\frac{\\pi}{2}$, $\\frac{\\pi}{2}$ and the value is $\\frac43$.",
+    "answer": [
+      {
+        "label": "Upper limit of rho:",
+        "value": "2"
+      },
+      {
+        "label": "Upper limit of theta:",
+        "value": "\\frac{\\pi}{2}"
+      },
+      {
+        "label": "Upper limit of phi:",
+        "value": "\\frac{\\pi}{2}"
+      },
+      {
+        "label": "Value of the integral:",
+        "value": "\\frac{4}{3}"
+      }
+    ]
+  },
+  {
+    "id": "267-12.7-15",
+    "section": "§12.7. Triple Integrals in Spherical Coordinates",
+    "type": "free-response",
+    "text": "Use the convention $(\\rho,\\theta,\\phi)$ for spherical coordinates, where $\\phi$ is the angle from the positive $z$-axis. A solid $E$ is the thick band of a spherical shell around the equator, described by $1\\le\\rho\\le2$, $0\\le\\theta\\le2\\pi$, $\\frac{\\pi}{4}\\le\\phi\\le\\frac{3\\pi}{4}$. Enter the volume of $E$ in the first blank and the value of $\\iiint_E\\sqrt{x^2+y^2+z^2}\\,dV$ in the second blank.",
+    "solution": "The angular integral is $$\\int_{\\pi/4}^{3\\pi/4}\\sin\\phi\\,d\\phi=\\left[-\\cos\\phi\\right]_{\\pi/4}^{3\\pi/4}=\\frac{\\sqrt2}{2}+\\frac{\\sqrt2}{2}=\\sqrt2,$$ and $\\int_0^{2\\pi}d\\theta=2\\pi$. Volume: $$V=2\\pi\\cdot\\sqrt2\\cdot\\int_1^2\\rho^2\\,d\\rho=2\\sqrt2\\pi\\cdot\\frac{7}{3}=\\frac{14\\sqrt2\\,\\pi}{3}.$$ Integral: since $\\sqrt{x^2+y^2+z^2}=\\rho$, the radial integrand is $\\rho\\cdot\\rho^2=\\rho^3$, so $$\\iiint_E\\sqrt{x^2+y^2+z^2}\\,dV=2\\pi\\cdot\\sqrt2\\cdot\\int_1^2\\rho^3\\,d\\rho=2\\sqrt2\\pi\\cdot\\frac{15}{4}=\\frac{15\\sqrt2\\,\\pi}{2}.$$ So the volume is $\\frac{14\\sqrt2\\pi}{3}$ and the integral is $\\frac{15\\sqrt2\\pi}{2}$.",
+    "answer": [
+      {
+        "label": "Volume:",
+        "value": "\\frac{14\\sqrt{2}\\,\\pi}{3}"
+      },
+      {
+        "label": "Integral:",
+        "value": "\\frac{15\\sqrt{2}\\,\\pi}{2}"
+      }
+    ]
+  }
+]

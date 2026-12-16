@@ -1,0 +1,335 @@
+[
+  {
+    "id": "267-13.4-1",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $C$ be the boundary of the rectangle $0\\le x\\le 2$, $0\\le y\\le 3$, traversed counterclockwise, and let $\\mathbf{F}(x,y)=\\langle y^2,\\;3xy\\rangle$. Use Green's Theorem to evaluate $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-9$"
+      },
+      {
+        "label": "B",
+        "text": "$27$"
+      },
+      {
+        "label": "C",
+        "text": "$45$"
+      },
+      {
+        "label": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "D",
+    "solution": "With $P=y^2$ and $Q=3xy$, Green's Theorem for a counterclockwise curve gives $$\\oint_C P\\,dx+Q\\,dy=\\iint_R\\left(\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}\\right)dA.$$ Here $\\frac{\\partial Q}{\\partial x}=3y$ and $\\frac{\\partial P}{\\partial y}=2y$, so the integrand is $3y-2y=y$. Then $$\\int_0^2\\int_0^3 y\\,dy\\,dx=\\int_0^2\\frac{9}{2}\\,dx=9.$$ The value is $9$, choice D. Choice A comes from using clockwise orientation. Choice B comes from using only $\\partial Q/\\partial x$. Choice C comes from adding the partials instead of subtracting."
+  },
+  {
+    "id": "267-13.4-2",
+    "section": "§13.4. Green's Theorem",
+    "type": "free-response",
+    "text": "Let $C$ be the circle $x^2+y^2=4$ traversed once clockwise, and let $\\mathbf{F}(x,y)=\\langle -y^3,\\;x^3\\rangle$. Find the circulation $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "answer": "-24\\pi",
+    "solution": "Let $D$ be the disk $x^2+y^2\\le 4$. For the counterclockwise orientation, Green's Theorem gives $$\\oint_{C^+}\\mathbf{F}\\cdot d\\mathbf{r}=\\iint_D\\left(\\frac{\\partial}{\\partial x}(x^3)-\\frac{\\partial}{\\partial y}(-y^3)\\right)dA=\\iint_D 3(x^2+y^2)\\,dA.$$ In polar coordinates this is $$\\int_0^{2\\pi}\\int_0^2 3r^2\\cdot r\\,dr\\,d\\theta=2\\pi\\cdot 3\\cdot\\frac{2^4}{4}=24\\pi.$$ The given curve is clockwise, so the sign reverses: $$\\boxed{-24\\pi}$$"
+  },
+  {
+    "id": "267-13.4-3",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $C$ be the curve $y=x^2$ from $(0,0)$ to $(1,1)$, and let $\\mathbf{F}(x,y)=\\langle e^x,\\;x^2\\rangle$. Evaluate $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}$ by closing the curve with the segment from $(1,1)$ down to $(1,0)$ and then the segment from $(1,0)$ left to $(0,0)$, and applying Green's Theorem.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\frac12-e$"
+      },
+      {
+        "label": "B",
+        "text": "$e-\\frac32$"
+      },
+      {
+        "label": "C",
+        "text": "$e-\\frac12$"
+      },
+      {
+        "label": "D",
+        "text": "$-\\frac12$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The closed curve goes up along the parabola, down the line $x=1$, and left along the $x$-axis, so it is clockwise around the region $0\\le y\\le x^2$, $0\\le x\\le 1$. With $P=e^x$ and $Q=x^2$, $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=2x$. For clockwise orientation, $$\\oint=-\\int_0^1\\int_0^{x^2}2x\\,dy\\,dx=-\\int_0^1 2x^3\\,dx=-\\frac12.$$ On the segment from $(1,1)$ to $(1,0)$ we have $x=1$ and $dx=0$, so the integral is $\\int_1^0 1\\,dy=-1$. On the segment from $(1,0)$ to $(0,0)$ we have $y=0$ and $dy=0$, so the integral is $\\int_1^0 e^x\\,dx=1-e$. Therefore $$\\int_C=\\oint-(-1)-(1-e)=-\\frac12+1-1+e=e-\\frac12.$$ Check directly: $\\int_0^1(e^x+2x^3)\\,dx=e-1+\\frac12=e-\\frac12$. The answer is C. Choice A comes from using the wrong orientation sign. Choice B comes from forgetting the vertical segment. Choice D comes from forgetting to subtract the added segments."
+  },
+  {
+    "id": "267-13.4-4",
+    "section": "§13.4. Green's Theorem",
+    "type": "free-response",
+    "text": "A closed curve $C$ is the astroid given by $x=\\cos^3 t$, $y=\\sin^3 t$ for $0\\le t\\le 2\\pi$, which is traversed counterclockwise. Use the line integral formula $A=\\frac12\\oint_C (x\\,dy-y\\,dx)$ to find the area enclosed by $C$.",
+    "answer": "\\frac{3\\pi}{8}",
+    "solution": "We have $dx=-3\\cos^2 t\\sin t\\,dt$ and $dy=3\\sin^2 t\\cos t\\,dt$. Then $$x\\,dy-y\\,dx=\\left(3\\cos^4 t\\sin^2 t+3\\sin^4 t\\cos^2 t\\right)dt=3\\sin^2 t\\cos^2 t\\,(\\cos^2 t+\\sin^2 t)\\,dt=3\\sin^2 t\\cos^2 t\\,dt.$$ Using $\\sin^2 t\\cos^2 t=\\frac14\\sin^2 2t$, $$A=\\frac12\\int_0^{2\\pi}3\\sin^2t\\cos^2t\\,dt=\\frac32\\cdot\\frac14\\int_0^{2\\pi}\\sin^2 2t\\,dt=\\frac38\\cdot\\pi.$$ Therefore $$\\boxed{\\frac{3\\pi}{8}}$$"
+  },
+  {
+    "id": "267-13.4-5",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $\\mathbf{F}(x,y)=\\left\\langle \\dfrac{-y}{x^2+y^2},\\;\\dfrac{x}{x^2+y^2}\\right\\rangle$, which is defined everywhere except the origin. Let $C$ be the circle $x^2+y^2=4$ traversed once counterclockwise. Find $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$0$, because $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=0$ everywhere inside $C$"
+      },
+      {
+        "label": "B",
+        "text": "$2\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$4\\pi$"
+      },
+      {
+        "label": "D",
+        "text": "$8\\pi$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Green's Theorem cannot be applied directly over the full disk, because $\\mathbf{F}$ is not defined at the origin, which lies inside $C$. This rules out choice A. Instead, let $C_1$ be the circle $x^2+y^2=1$ traversed counterclockwise, and apply Green's Theorem to the annulus $1\\le x^2+y^2\\le 4$, where $\\mathbf{F}$ is smooth. A direct computation gives $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=\\frac{y^2-x^2}{(x^2+y^2)^2}-\\frac{y^2-x^2}{(x^2+y^2)^2}=0$ there. The boundary of the annulus is $C$ counterclockwise plus $C_1$ clockwise, so $$\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}-\\oint_{C_1}\\mathbf{F}\\cdot d\\mathbf{r}=0.$$ On $C_1$, parametrize by $x=\\cos t$, $y=\\sin t$. Then $\\mathbf{F}\\cdot d\\mathbf{r}=(\\sin^2 t+\\cos^2 t)\\,dt=dt$, so $\\oint_{C_1}=\\int_0^{2\\pi}dt=2\\pi$. Hence $\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}=2\\pi$, choice B."
+  },
+  {
+    "id": "267-13.4-6",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $C$ be the boundary of the triangle with vertices $(0,0)$, $(3,0)$, and $(0,2)$, traversed counterclockwise, and let $\\mathbf{F}(x,y)=\\langle xy,\\;x^2+y\\rangle$. Use Green's Theorem to evaluate $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-3$"
+      },
+      {
+        "label": "B",
+        "text": "$3$"
+      },
+      {
+        "label": "C",
+        "text": "$6$"
+      },
+      {
+        "label": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $P=xy$ and $Q=x^2+y$, so $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=2x-x=x$. The triangle is the region $0\\le x\\le 3$, $0\\le y\\le 2-\\frac{2}{3}x$. Since $C$ is counterclockwise, Green's Theorem gives $$\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=\\iint_D x\\,dA=\\int_0^3 x\\left(2-\\tfrac{2}{3}x\\right)dx=\\left[x^2-\\tfrac{2}{9}x^3\\right]_0^3=9-6=3.$$ The answer is $3$, choice B. The other choices come from mistakes: $-3$ reverses the orientation, $6$ uses only $\\partial Q/\\partial x=2x$ and drops $\\partial P/\\partial y$, and $9$ adds the partials instead of subtracting, giving $3x$."
+  },
+  {
+    "id": "267-13.4-7",
+    "section": "§13.4. Green's Theorem",
+    "type": "free-response",
+    "text": "Let $\\mathbf{F}(x,y)=\\langle -x^2y,\\;xy^2\\rangle$. Let $C_2$ be the circle $x^2+y^2=4$ and $C_1$ be the circle $x^2+y^2=1$, each traversed once counterclockwise. Let $C$ be the full boundary of the annulus $1\\le x^2+y^2\\le 4$ with positive orientation, meaning $C_2$ counterclockwise together with $C_1$ clockwise. Find each circulation. Enter exact values.",
+    "solution": "With $P=-x^2y$ and $Q=xy^2$, we get $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=y^2+x^2=r^2$. The field is smooth everywhere, so Green's Theorem applies on any of these regions.\n\nOuter circle $C_2$ (radius 2, counterclockwise): $$\\iint r^2\\,dA=\\int_0^{2\\pi}\\int_0^2 r^3\\,dr\\,d\\theta=2\\pi\\cdot\\frac{2^4}{4}=8\\pi.$$\n\nInner circle $C_1$ (radius 1, counterclockwise): $$\\int_0^{2\\pi}\\int_0^1 r^3\\,dr\\,d\\theta=2\\pi\\cdot\\frac14=\\frac{\\pi}{2}.$$\n\nPositively oriented boundary of the annulus: $$\\int_0^{2\\pi}\\int_1^2 r^3\\,dr\\,d\\theta=2\\pi\\cdot\\frac{16-1}{4}=\\frac{15\\pi}{2}.$$ This equals $8\\pi-\\frac{\\pi}{2}$, since the inner circle is traversed clockwise.\n\nThe values are $8\\pi$, $\\frac{\\pi}{2}$, and $\\frac{15\\pi}{2}$.",
+    "answer": [
+      {
+        "label": "Circulation around C2 (counterclockwise):",
+        "value": "8\\pi"
+      },
+      {
+        "label": "Circulation around C1 (counterclockwise):",
+        "value": "\\frac{\\pi}{2}"
+      },
+      {
+        "label": "Circulation around C (positively oriented boundary of the annulus):",
+        "value": "\\frac{15\\pi}{2}"
+      }
+    ]
+  },
+  {
+    "id": "267-13.4-8",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $C$ be the upper half of the unit circle, $x^2+y^2=1$ with $y\\ge 0$, traversed from $(1,0)$ to $(-1,0)$ (counterclockwise), and let $\\mathbf{F}(x,y)=\\langle y^2,\\;xy\\rangle$. Evaluate $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}$ by closing the curve with the straight segment along the $x$-axis from $(-1,0)$ to $(1,0)$ and applying Green's Theorem.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-\\dfrac{2}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{2}{3}$"
+      },
+      {
+        "label": "C",
+        "text": "$-1$"
+      },
+      {
+        "label": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $C'$ be the segment from $(-1,0)$ to $(1,0)$. Then $C+C'$ is the boundary of the upper half disk $D$, traversed counterclockwise. With $P=y^2$ and $Q=xy$, $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=y-2y=-y$. Green's Theorem gives $$\\oint_{C+C'}\\mathbf{F}\\cdot d\\mathbf{r}=\\iint_D(-y)\\,dA=-\\int_0^\\pi\\int_0^1 r\\sin\\theta\\; r\\,dr\\,d\\theta=-\\left(\\int_0^\\pi\\sin\\theta\\,d\\theta\\right)\\left(\\int_0^1 r^2\\,dr\\right)=-2\\cdot\\frac13=-\\frac23.$$ On $C'$ we have $y=0$ and $dy=0$, so $\\mathbf{F}\\cdot d\\mathbf{r}=y^2\\,dx+xy\\,dy=0$ and the integral over $C'$ is $0$. Therefore $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=-\\frac23$, choice A. The other choices come from mistakes: $\\frac23$ flips the sign, $-1$ forgets the factor $r$ in $dA$, and $2$ adds the partials to get $3y$."
+  },
+  {
+    "id": "267-13.4-9",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $C$ be the boundary of the square $-1\\le x\\le 1$, $-1\\le y\\le 1$, traversed once counterclockwise. For which of the following vector fields can Green's Theorem be applied directly to the region enclosed by $C$ to evaluate $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$ as a double integral over the square?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\mathbf{F}=\\left\\langle \\dfrac{x}{x^2+y^2},\\;\\dfrac{y}{x^2+y^2}\\right\\rangle$"
+      },
+      {
+        "label": "B",
+        "text": "$\\mathbf{F}=\\left\\langle \\dfrac{y}{x},\\;xy\\right\\rangle$"
+      },
+      {
+        "label": "C",
+        "text": "$\\mathbf{F}=\\langle x^2y,\\;e^y+x\\rangle$"
+      },
+      {
+        "label": "D",
+        "text": "$\\mathbf{F}=\\langle \\sqrt{x},\\;xy\\rangle$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Green's Theorem requires $P$ and $Q$ to have continuous first partial derivatives on an open region containing the square and its boundary. In A, the field is undefined at the origin, which lies inside the square. In B, $\\frac{y}{x}$ is undefined along the whole $y$-axis ($x=0$), which passes through the square. In D, $\\sqrt{x}$ is undefined for $x<0$, which is part of the square. In C, $P=x^2y$ and $Q=e^y+x$ are smooth for all $(x,y)$, so Green's Theorem applies. The answer is C."
+  },
+  {
+    "id": "267-13.4-10",
+    "section": "§13.4. Green's Theorem",
+    "type": "free-response",
+    "text": "Let $D$ be the region in the first quadrant bounded between the curves $y=x^2$ and $y=x$ for $0\\le x\\le 1$. Let $C$ be the boundary of $D$, traversed counterclockwise: along $y=x^2$ from $(0,0)$ to $(1,1)$, then back along $y=x$ from $(1,1)$ to $(0,0)$. Let $\\mathbf{F}(x,y)=\\langle y^2,\\;x^2\\rangle$. Use Green's Theorem to find the circulation $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "answer": "\\frac{1}{30}",
+    "solution": "With $P=y^2$ and $Q=x^2$, $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=2x-2y$. The curve is counterclockwise, since the lower curve $y=x^2$ is traversed left to right and the upper line $y=x$ is traversed back. For $0\\le x\\le1$ we have $x^2\\le y\\le x$. Green's Theorem gives $$\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=\\int_0^1\\int_{x^2}^{x}(2x-2y)\\,dy\\,dx=\\int_0^1\\left[2xy-y^2\\right]_{y=x^2}^{y=x}dx.$$ At $y=x$ the bracket is $2x^2-x^2=x^2$, and at $y=x^2$ it is $2x^3-x^4$. So $$\\int_0^1\\left(x^2-2x^3+x^4\\right)dx=\\frac13-\\frac12+\\frac15=\\frac{10-15+6}{30}=\\frac1{30}.$$ $$\\boxed{\\frac{1}{30}}$$"
+  },
+  {
+    "id": "267-13.4-11",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $C$ be the circle $(x-1)^2+(y+2)^2=4$, traversed once counterclockwise, and let $\\mathbf{F}(x,y)=\\langle x^2-2y,\\;5x+y^3\\rangle$. Use Green's Theorem to find the circulation $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$12\\pi$"
+      },
+      {
+        "label": "B",
+        "text": "$14\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$-28\\pi$"
+      },
+      {
+        "label": "D",
+        "text": "$28\\pi$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Write $P=x^2-2y$ and $Q=5x+y^3$. Then $\\frac{\\partial Q}{\\partial x}=5$ and $\\frac{\\partial P}{\\partial y}=-2$, so $$\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=5-(-2)=7.$$ The curve is counterclockwise, so Green's Theorem applies with the positive sign: $$\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=\\iint_D 7\\,dA=7\\cdot\\text{Area}(D).$$ The disk has radius $2$, so its area is $4\\pi$. Therefore the circulation is $7\\cdot 4\\pi=28\\pi$. The choice $12\\pi$ comes from using $5-2=3$, $14\\pi$ from using the circumference $4\\pi$ times... $7\\cdot 2\\pi$ instead of the area, and $-28\\pi$ from reversing the orientation. The answer is D."
+  },
+  {
+    "id": "267-13.4-12",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $D$ be the quarter disk $x^2+y^2\\le 4$, $x\\ge 0$, $y\\ge 0$, and let $C$ be its boundary traversed once clockwise (from the origin along the $y$-axis up to $(0,2)$, then along the circular arc to $(2,0)$, then back along the $x$-axis to the origin). Let $\\mathbf{F}(x,y)=\\langle x^2,\\;xy\\rangle$. Find $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-\\dfrac{8}{3}$"
+      },
+      {
+        "label": "B",
+        "text": "$\\dfrac{8}{3}$"
+      },
+      {
+        "label": "C",
+        "text": "$-2$"
+      },
+      {
+        "label": "D",
+        "text": "$-\\dfrac{16}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "With $P=x^2$ and $Q=xy$, we have $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=y-0=y$. The counterclockwise integral would be $\\iint_D y\\,dA$. Since $C$ is clockwise, the circulation is the negative of this: $$\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=-\\iint_D y\\,dA.$$ In polar coordinates, $$\\iint_D y\\,dA=\\int_0^{\\pi/2}\\int_0^2 (r\\sin\\theta)\\,r\\,dr\\,d\\theta=\\left(\\int_0^{\\pi/2}\\sin\\theta\\,d\\theta\\right)\\left(\\int_0^2 r^2\\,dr\\right)=1\\cdot\\frac{8}{3}=\\frac{8}{3}.$$ So the circulation is $-\\frac{8}{3}$. The choice $\\frac{8}{3}$ ignores the clockwise orientation, $-2$ forgets the factor $r$ from $dA$, and $-\\frac{16}{3}$ integrates over a half disk. The answer is A."
+  },
+  {
+    "id": "267-13.4-13",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "An ellipse $C$ is given by $x=3\\cos t$, $y=2\\sin t$, $0\\le t\\le 2\\pi$, which is traversed once counterclockwise. Using the area formula $A=\\oint_C x\\,dy$, which follows from Green's Theorem, find the area enclosed by $C$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$6\\pi$"
+      },
+      {
+        "label": "B",
+        "text": "$3\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$12\\pi$"
+      },
+      {
+        "label": "D",
+        "text": "$36\\pi$"
+      }
+    ],
+    "answer": "A",
+    "solution": "We have $dy=2\\cos t\\,dt$, so $x\\,dy=3\\cos t\\cdot 2\\cos t\\,dt=6\\cos^2 t\\,dt$. Then $$A=\\int_0^{2\\pi}6\\cos^2 t\\,dt=6\\int_0^{2\\pi}\\frac{1+\\cos 2t}{2}\\,dt=6\\cdot\\pi=6\\pi.$$ This agrees with the ellipse area $\\pi ab=\\pi\\cdot3\\cdot2$. The choice $3\\pi$ wrongly includes a factor $\\frac12$, which belongs only to the formula $\\frac12\\oint(x\\,dy-y\\,dx)$. The choice $12\\pi$ doubles the result, and $36\\pi$ comes from squaring the semi-axes. The answer is A."
+  },
+  {
+    "id": "267-13.4-14",
+    "section": "§13.4. Green's Theorem",
+    "type": "select-all",
+    "text": "Let $\\mathbf{F}(x,y)=\\langle P(x,y),Q(x,y)\\rangle$ and let $C$ be a simple closed curve. Which of the following statements are true? Select all that apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "If $C$ is the boundary of a region $D$ and is traversed clockwise, then $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=\\iint_D\\left(\\dfrac{\\partial Q}{\\partial x}-\\dfrac{\\partial P}{\\partial y}\\right)dA$."
+      },
+      {
+        "label": "B",
+        "text": "If $P$ and $Q$ have continuous first partial derivatives on an open region containing $C$ and the region it encloses, and $\\dfrac{\\partial Q}{\\partial x}=\\dfrac{\\partial P}{\\partial y}$ everywhere there, then $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=0$ when $C$ is traversed counterclockwise."
+      },
+      {
+        "label": "C",
+        "text": "For $\\mathbf{F}=\\left\\langle \\dfrac{-y}{x^2+y^2},\\dfrac{x}{x^2+y^2}\\right\\rangle$ and $C$ the unit circle traversed counterclockwise, Green's Theorem gives $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=0$ because $\\dfrac{\\partial Q}{\\partial x}-\\dfrac{\\partial P}{\\partial y}=0$ at every point where $\\mathbf{F}$ is defined."
+      },
+      {
+        "label": "D",
+        "text": "Green's Theorem can be applied to a curve that is not closed, with no modification, to turn $\\int_C \\mathbf{F}\\cdot d\\mathbf{r}$ into a double integral over the region between $C$ and its chord."
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "solution": "Statement A is false: for a clockwise curve the double integral must be multiplied by $-1$. Statement B is true: the hypotheses of Green's Theorem hold, so the circulation equals $\\iint_D\\left(\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}\\right)dA=\\iint_D 0\\,dA=0$. Statement C is false: $\\mathbf{F}$ is not defined at the origin, which lies inside the unit circle, so Green's Theorem does not apply directly. The circulation is in fact $2\\pi$. Statement D is false: Green's Theorem requires a closed curve, so an open curve must first be closed by adding segments, and the integrals over those added segments must then be subtracted. The only true statement is B."
+  },
+  {
+    "id": "267-13.4-15",
+    "section": "§13.4. Green's Theorem",
+    "type": "multiple-choice",
+    "text": "Let $D$ be the region between two squares: the outer square $-3\\le x\\le 3$, $-3\\le y\\le 3$, with the inner square $-1\\le x\\le 1$, $-1\\le y\\le 1$ removed. Let $C$ be the boundary of $D$ with positive orientation, meaning the outer square is traversed counterclockwise and the inner square is traversed clockwise. Let $\\mathbf{F}(x,y)=\\langle 2y,\\;x^2\\rangle$. Find $\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$-64$"
+      },
+      {
+        "label": "B",
+        "text": "$64$"
+      },
+      {
+        "label": "C",
+        "text": "$-72$"
+      },
+      {
+        "label": "D",
+        "text": "$-80$"
+      }
+    ],
+    "answer": "A",
+    "solution": "With $P=2y$ and $Q=x^2$, we get $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=2x-2$. Since $C$ is the positively oriented boundary of $D$, Green's Theorem applies directly to the region with the hole: $$\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=\\iint_D(2x-2)\\,dA=2\\iint_D x\\,dA-2\\,\\text{Area}(D).$$ The region $D$ is symmetric about the $y$-axis and $x$ is odd, so $\\iint_D x\\,dA=0$. The area of $D$ is $6^2-2^2=36-4=32$. Therefore the circulation is $-2\\cdot 32=-64$. The choice $64$ has the wrong sign, $-72$ ignores the hole (using area $36$), and $-80$ adds the inner area instead of subtracting it (area $40$). The answer is A."
+  }
+]

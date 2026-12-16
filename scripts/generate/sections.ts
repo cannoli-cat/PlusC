@@ -251,6 +251,138 @@ When the answer is a set-up integral, use multiple-choice.`,
 - Deciding whether rectangular or polar coordinates fit a region better
 When the answer is a set-up integral, use multiple-choice. Free-response answers are numbers, not expressions in r or theta. Mass and center of mass belong to a later section that this course skips, so leave them out.`,
     },
+    {
+        course: '267',
+        id: '12.5',
+        label: '§12.5. Triple Integrals',
+        topics: `- Triple integrals over rectangular boxes
+- Triple integrals over solids bounded by planes, cylinders, or paraboloids, described by equations
+- Triple integrals over a tetrahedron
+- Volume of a solid as a triple integral
+- Setting up the limits of integration for a solid described by equations
+- Changing the order of integration in a triple integral
+- Choosing which variable to integrate first
+When the answer is a set-up integral, use multiple-choice. Free-response answers are numbers. Leave out mass and center of mass, which this course skips.`,
+    },
+    {
+        course: '267',
+        id: '12.6',
+        label: '§12.6. Triple Integrals in Cylindrical Coordinates',
+        topics: `- Converting points between rectangular and cylindrical coordinates
+- Converting equations of surfaces between rectangular and cylindrical coordinates, and identifying the surface
+- Triple integrals in cylindrical coordinates over solids with circular symmetry
+- Volumes of solids using cylindrical coordinates
+- Setting up limits in cylindrical coordinates for a solid described in words or by equations
+- Converting an iterated integral from rectangular to cylindrical coordinates
+When coordinates are the answer, use multi-part with one blank per coordinate, and state the range for theta (0 <= theta < 2pi) and r >= 0 so the answer is unique. When the answer is an equation or a set-up integral, use multiple-choice.`,
+    },
+    {
+        course: '267',
+        id: '12.7',
+        label: '§12.7. Triple Integrals in Spherical Coordinates',
+        topics: `- Converting points between rectangular, cylindrical, and spherical coordinates
+- Identifying surfaces from equations in spherical coordinates, and converting equations of surfaces
+- Triple integrals in spherical coordinates over balls, shells, and parts of them
+- Volumes of solids bounded by spheres and cones
+- Setting up limits in spherical coordinates for a solid described in words
+- Converting an iterated integral from rectangular to spherical coordinates
+- Choosing the coordinate system that fits an integral best
+Use the textbook convention (rho, theta, phi), where phi is the angle from the positive z-axis, and say so in the question. When coordinates are the answer, use multi-part with one blank per coordinate, and state rho >= 0, 0 <= theta < 2pi, 0 <= phi <= pi so the answer is unique. When the answer is an equation or a set-up integral, use multiple-choice.`,
+    },
+    {
+        course: '267',
+        id: '13.1',
+        label: '§13.1. Vector Fields',
+        topics: `- Evaluating a vector field at a point, and the magnitude of its vectors
+- Gradient vector field of a function of two or three variables
+- Matching a formula for a vector field to a description in words of how its vectors look
+- Choosing a formula for a vector field with given properties
+- Direction and magnitude of radial, rotational, and constant vector fields, including how the magnitude changes with distance
+- How a gradient field relates to the level curves of its function
+Vector answers use multi-part with one blank per component; components may be expressions in x, y, z. Many vector fields can share a property, so ask for a formula with given properties only as multiple-choice.`,
+    },
+    {
+        course: '267',
+        id: '13.2',
+        label: '§13.2. Line Integrals',
+        topics: `- Line integrals of a scalar function with respect to arc length, along segments, circular arcs, and space curves
+- Line integrals with respect to x, y, or z
+- Line integrals along a path made of several pieces
+- Line integrals of vector fields along a parametrized curve
+- Work done by a force field along a curve
+- Comparing line integrals of one field along different paths with the same endpoints
+- The effect of reversing the orientation of a curve
+- Sign of a line integral, reasoning from the directions of the field and the curve
+- Total mass of a thin wire from its density
+Always state the orientation of the curve when it matters.`,
+    },
+    {
+        course: '267',
+        id: '13.3',
+        label: '§13.3. The Fundamental Theorem of Line Integrals',
+        topics: `- Testing whether a vector field in the plane is conservative
+- Finding a potential function of two or three variables
+- Evaluating a line integral with a potential function
+- Work done by a conservative field between two points, and around a closed curve
+- Independence of path: what it implies and how to disprove it
+- Line integral of a gradient field from given values of the function at the endpoints
+- Whether a region of the plane is open, connected, or simply connected
+A potential function is only unique up to a constant, so when it is a free-response answer, give a condition that fixes the constant, such as its value at the origin.`,
+    },
+    {
+        course: '267',
+        id: '13.4',
+        label: "§13.4. Green's Theorem",
+        topics: `- Evaluating a line integral around a closed curve with Green's Theorem, over rectangles, triangles, disks, and regions between curves
+- Circulation of a vector field around a closed curve
+- The effect of clockwise orientation on the sign
+- Finding the area of a region with a line integral
+- Using Green's Theorem for a curve that is not closed by adding a segment
+- Regions with holes
+- Checking when Green's Theorem applies
+Always state the orientation of the curve and describe the curve completely in words or equations.`,
+    },
+    {
+        course: '267',
+        id: '13.5',
+        label: '§13.5. Curl and Divergence',
+        topics: `- Divergence of a vector field, in general and at a point
+- Curl of a vector field, in general and at a point
+- Using curl to test whether a vector field in space is conservative
+- Finding a potential function for a conservative field in space
+- Identities such as curl(grad f) = 0 and div(curl F) = 0, and which combinations of grad, curl, and div make sense
+- Sign of the divergence at a point from a description of the flow
+- Whether a field can be the curl of another field
+Curl answers use multi-part with one blank per component. When a potential function is a free-response answer, give a condition that fixes the constant, such as its value at the origin.`,
+    },
+    {
+        course: '267',
+        id: '13.6',
+        label: '§13.6. Parametric Surfaces and Surface Area',
+        topics: `- Identifying a surface from its parametrization
+- Choosing a parametrization of a plane, cylinder, cone, sphere, or graph
+- Which part of a surface a range of parameter values covers
+- Tangent plane to a parametric surface at a point
+- The normal vector r_u x r_v at a point
+- Surface area of a parametric surface
+- Surface area of a graph z = f(x, y) over a region
+- Surface area of part of a plane, sphere, cone, or paraboloid
+- Setting up a surface area integral
+Parametrizations, tangent planes, and set-up integrals have many correct forms, so use multiple-choice for them. Vector answers use multi-part, and the question must fix the order of the cross product.`,
+    },
+    {
+        course: '267',
+        id: '13.7',
+        label: '§13.7. Surface Integrals and Flux',
+        topics: `- Surface integral of a scalar function over a graph or a parametric surface
+- Flux of a vector field through a graph, with a given orientation
+- Flux through part of a plane, cylinder, cone, or sphere
+- Flux through a closed surface made of several pieces, computed piece by piece
+- The effect of reversing the orientation on flux
+- Sign of the flux, reasoning from the directions of the field and the normal vector
+- Flux in applications such as fluid flow and electric fields
+Always state the orientation of the surface. The course stops before Stokes' Theorem and the Divergence Theorem, so no question or solution may need them.`,
+    },
 ]
 
 export function findSection(course: string, id: string): SectionSpec | undefined {

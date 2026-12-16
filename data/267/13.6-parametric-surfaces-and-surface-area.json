@@ -1,0 +1,332 @@
+[
+  {
+    "id": "267-13.6-1",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "Consider the parametric surface $$\\mathbf{r}(u,v)=\\langle 2\\cos u,\\ v,\\ 2\\sin u\\rangle,\\quad 0\\le u\\le 2\\pi,\\ 0\\le v\\le 3.$$ Which description is correct?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "A circular cylinder of radius $4$ with the $y$-axis as its axis, for $0\\le y\\le 3$"
+      },
+      {
+        "label": "B",
+        "text": "A circular cylinder of radius $2$ with the $z$-axis as its axis, for $0\\le z\\le 3$"
+      },
+      {
+        "label": "C",
+        "text": "A circular cylinder of radius $2$ with the $y$-axis as its axis, for $0\\le y\\le 3$"
+      },
+      {
+        "label": "D",
+        "text": "A sphere of radius $2$ centered at the origin"
+      }
+    ],
+    "answer": "C",
+    "solution": "Compute $x^2+z^2=4\\cos^2 u+4\\sin^2 u=4$, while $y=v$ is unrestricted by this equation and ranges over $0\\le y\\le 3$. The equation $x^2+z^2=4$ does not involve $y$, so it is a circular cylinder of radius $\\sqrt{4}=2$ whose axis is the $y$-axis. With $0\\le u\\le 2\\pi$ the full circle is traced, and $0\\le v\\le 3$ gives $0\\le y\\le 3$. The answer is C."
+  },
+  {
+    "id": "267-13.6-2",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "The surface $S$ is parametrized by $$\\mathbf{r}(u,v)=\\langle u^2,\\ uv,\\ v\\rangle.$$ Find an equation of the tangent plane to $S$ at the point corresponding to $(u,v)=(1,2)$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$x-y+z=1$"
+      },
+      {
+        "label": "B",
+        "text": "$x+y+z=5$"
+      },
+      {
+        "label": "C",
+        "text": "$x-y+z=0$"
+      },
+      {
+        "label": "D",
+        "text": "$x+2y+2z=9$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $(u,v)=(1,2)$ the point is $\\mathbf{r}(1,2)=\\langle 1,2,2\\rangle$. The partial derivatives are $$\\mathbf{r}_u=\\langle 2u,v,0\\rangle=\\langle 2,2,0\\rangle,\\qquad \\mathbf{r}_v=\\langle 0,u,1\\rangle=\\langle 0,1,1\\rangle.$$ Then $$\\mathbf{r}_u\\times\\mathbf{r}_v=\\langle 2\\cdot1-0\\cdot1,\\ 0\\cdot0-2\\cdot1,\\ 2\\cdot1-2\\cdot0\\rangle=\\langle 2,-2,2\\rangle,$$ which is parallel to $\\langle 1,-1,1\\rangle$. The tangent plane is $(x-1)-(y-2)+(z-2)=0$, which simplifies to $x-y+z=1$. Choice B has a sign error in the second component of the cross product. Choice C has the right normal vector but does not pass through the point. Choice D uses the position vector as the normal. The answer is A."
+  },
+  {
+    "id": "267-13.6-3",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "A satellite dish is modeled by the part of the paraboloid $z=x^2+y^2$ lying over the disk $x^2+y^2\\le 4$. Which iterated integral gives its surface area?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^2 \\sqrt{1+4r^2}\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^2 r\\sqrt{1+r^2}\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^2 r\\,(1+4r^2)\\,dr\\,d\\theta$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^{2\\pi}\\int_0^2 r\\sqrt{1+4r^2}\\,dr\\,d\\theta$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For a graph $z=f(x,y)$ the surface area is $$A=\\iint_D \\sqrt{1+f_x^2+f_y^2}\\,dA.$$ Here $f_x=2x$ and $f_y=2y$, so $\\sqrt{1+4x^2+4y^2}=\\sqrt{1+4r^2}$ in polar coordinates. The region is $0\\le r\\le 2$, $0\\le\\theta\\le 2\\pi$, and $dA=r\\,dr\\,d\\theta$. Therefore $$A=\\int_0^{2\\pi}\\int_0^2 r\\sqrt{1+4r^2}\\,dr\\,d\\theta.$$ Choice A omits the factor $r$ from $dA$, choice B uses the wrong gradient (forgetting the factor $2$), and choice C forgets the square root. The answer is D."
+  },
+  {
+    "id": "267-13.6-4",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "Find the surface area of the part of the cone $z=\\sqrt{x^2+y^2}$ that lies below the plane $z=3$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$9\\pi$"
+      },
+      {
+        "label": "B",
+        "text": "$9\\sqrt{2}\\,\\pi$"
+      },
+      {
+        "label": "C",
+        "text": "$18\\sqrt{2}\\,\\pi$"
+      },
+      {
+        "label": "D",
+        "text": "$3\\sqrt{2}\\,\\pi$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $f(x,y)=\\sqrt{x^2+y^2}$. Then $f_x=\\dfrac{x}{\\sqrt{x^2+y^2}}$ and $f_y=\\dfrac{y}{\\sqrt{x^2+y^2}}$, so $$1+f_x^2+f_y^2=1+\\frac{x^2+y^2}{x^2+y^2}=2.$$ The condition $z\\le 3$ means $\\sqrt{x^2+y^2}\\le 3$, so the region $D$ is the disk of radius $3$, with area $9\\pi$. Hence $$A=\\iint_D\\sqrt{2}\\,dA=\\sqrt{2}\\cdot 9\\pi=9\\sqrt{2}\\,\\pi.$$ As a check, the lateral area formula $\\pi r\\ell$ with $r=3$ and slant height $\\ell=3\\sqrt2$ gives the same value. The answer is B."
+  },
+  {
+    "id": "267-13.6-5",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "Consider the surface $$\\mathbf{r}(\\phi,\\theta)=\\langle 2\\sin\\phi\\cos\\theta,\\ 2\\sin\\phi\\sin\\theta,\\ 2\\cos\\phi\\rangle,\\quad 0\\le\\phi\\le\\frac{\\pi}{3},\\ 0\\le\\theta\\le 2\\pi.$$ Which part of which surface does this parametrization cover?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The part of the sphere $x^2+y^2+z^2=4$ with $z\\ge 1$"
+      },
+      {
+        "label": "B",
+        "text": "The part of the sphere $x^2+y^2+z^2=4$ with $z\\ge \\sqrt{3}$"
+      },
+      {
+        "label": "C",
+        "text": "The part of the sphere $x^2+y^2+z^2=4$ with $z\\le 1$"
+      },
+      {
+        "label": "D",
+        "text": "The upper half of the sphere $x^2+y^2+z^2=4$, where $z\\ge 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $x^2+y^2+z^2=4\\sin^2\\phi+4\\cos^2\\phi=4$, the surface lies on the sphere of radius $2$ centered at the origin. The height is $z=2\\cos\\phi$. As $\\phi$ goes from $0$ to $\\pi/3$, $\\cos\\phi$ decreases from $1$ to $\\tfrac12$, so $z$ goes from $2$ down to $2\\cdot\\tfrac12=1$. With $\\theta$ covering a full turn, the surface is the cap of the sphere where $z\\ge 1$. Choice B would need $\\phi=\\pi/6$, and choice D would need $\\phi\\le\\pi/2$. The answer is A."
+  },
+  {
+    "id": "267-13.6-6",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "free-response",
+    "text": "Find the area of the part of the plane $2x+2y+z=6$ that lies in the first octant ($x\\ge 0,\\ y\\ge 0,\\ z\\ge 0$).",
+    "answer": "\\frac{27}{2}",
+    "solution": "Solve for $z$: $z=6-2x-2y=f(x,y)$, so $f_x=-2$ and $f_y=-2$. Then $$\\sqrt{1+f_x^2+f_y^2}=\\sqrt{1+4+4}=3.$$ The condition $z\\ge 0$ gives $2x+2y\\le 6$, that is $x+y\\le 3$. With $x,y\\ge 0$, the region $D$ is the triangle with vertices $(0,0),(3,0),(0,3)$, whose area is $\\frac{1}{2}\\cdot 3\\cdot 3=\\frac{9}{2}$. Therefore $$A=\\iint_D 3\\,dA=3\\cdot\\frac{9}{2}=\\frac{27}{2}.$$ $$\\boxed{\\frac{27}{2}}$$"
+  },
+  {
+    "id": "267-13.6-7",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "free-response",
+    "text": "A helicoid is parametrized by $$\\mathbf{r}(u,v)=\\langle u\\cos v,\\ u\\sin v,\\ v\\rangle.$$ Compute the normal vector $\\mathbf{r}_u\\times\\mathbf{r}_v$ (in that order) at the point where $(u,v)=\\left(2,\\frac{\\pi}{6}\\right)$. Enter its components $x$, $y$, $z$.",
+    "solution": "Compute the partial derivatives: $$\\mathbf{r}_u=\\langle\\cos v,\\ \\sin v,\\ 0\\rangle,\\qquad \\mathbf{r}_v=\\langle -u\\sin v,\\ u\\cos v,\\ 1\\rangle.$$ Then $$\\mathbf{r}_u\\times\\mathbf{r}_v=\\langle \\sin v\\cdot 1-0\\cdot u\\cos v,\\ 0\\cdot(-u\\sin v)-\\cos v\\cdot 1,\\ \\cos v\\cdot u\\cos v-\\sin v\\cdot(-u\\sin v)\\rangle=\\langle \\sin v,\\ -\\cos v,\\ u\\rangle.$$ At $(u,v)=\\left(2,\\frac{\\pi}{6}\\right)$ this is $$\\left\\langle \\frac{1}{2},\\ -\\frac{\\sqrt{3}}{2},\\ 2\\right\\rangle.$$ So $x=\\frac{1}{2}$, $y=-\\frac{\\sqrt{3}}{2}$, $z=2$.",
+    "answer": [
+      {
+        "label": "x:",
+        "value": "\\frac{1}{2}"
+      },
+      {
+        "label": "y:",
+        "value": "-\\frac{\\sqrt{3}}{2}"
+      },
+      {
+        "label": "z:",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "267-13.6-8",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "free-response",
+    "text": "The surface $$\\mathbf{r}(u,v)=\\langle 1+3\\sin u\\cos v,\\ -2+3\\sin u\\sin v,\\ 4+3\\cos u\\rangle,\\quad 0\\le u\\le\\pi,\\ 0\\le v\\le 2\\pi$$ is a full sphere. Enter the coordinates of its center and its radius.",
+    "solution": "Subtract the constant terms: $$x-1=3\\sin u\\cos v,\\quad y+2=3\\sin u\\sin v,\\quad z-4=3\\cos u.$$ Then $$(x-1)^2+(y+2)^2+(z-4)^2=9\\sin^2u(\\cos^2v+\\sin^2v)+9\\cos^2u=9\\sin^2u+9\\cos^2u=9.$$ This is the sphere with center $(1,-2,4)$ and radius $3$. The ranges $0\\le u\\le\\pi$, $0\\le v\\le 2\\pi$ cover the whole sphere. So the center is $(1,-2,4)$ and the radius is $3$.",
+    "answer": [
+      {
+        "label": "Center x:",
+        "value": "1"
+      },
+      {
+        "label": "Center y:",
+        "value": "-2"
+      },
+      {
+        "label": "Center z:",
+        "value": "4"
+      },
+      {
+        "label": "Radius:",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "id": "267-13.6-9",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "free-response",
+    "text": "Find the surface area of the part of the sphere $x^2+y^2+z^2=16$ that lies between the planes $z=1$ and $z=3$.",
+    "answer": "16\\pi",
+    "solution": "Parametrize the sphere of radius $4$ by $$\\mathbf{r}(\\phi,\\theta)=\\langle 4\\sin\\phi\\cos\\theta,\\ 4\\sin\\phi\\sin\\theta,\\ 4\\cos\\phi\\rangle.$$ Then $|\\mathbf{r}_\\phi\\times\\mathbf{r}_\\theta|=16\\sin\\phi$. Since $z=4\\cos\\phi$, the condition $1\\le z\\le 3$ means $\\frac{1}{4}\\le\\cos\\phi\\le\\frac{3}{4}$, so $\\phi$ runs from $\\arccos\\frac{3}{4}$ to $\\arccos\\frac{1}{4}$, and $0\\le\\theta\\le 2\\pi$. Then $$A=\\int_0^{2\\pi}\\int_{\\arccos(3/4)}^{\\arccos(1/4)}16\\sin\\phi\\,d\\phi\\,d\\theta=32\\pi\\left[-\\cos\\phi\\right]_{\\arccos(3/4)}^{\\arccos(1/4)}=32\\pi\\left(\\frac{3}{4}-\\frac{1}{4}\\right)=16\\pi.$$ $$\\boxed{16\\pi}$$"
+  },
+  {
+    "id": "267-13.6-10",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "Let $S$ be the part of the surface $z=xy$ that lies over the disk $x^2+y^2\\le 4$. Which iterated integral gives the surface area of $S$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$$\\int_0^{2\\pi}\\int_0^{2}\\sqrt{1+r^2}\\,dr\\,d\\theta$$"
+      },
+      {
+        "label": "B",
+        "text": "$$\\int_0^{2\\pi}\\int_0^{2}r\\,(1+r^2)\\,dr\\,d\\theta$$"
+      },
+      {
+        "label": "C",
+        "text": "$$\\int_0^{2\\pi}\\int_0^{4}r\\sqrt{1+r^2}\\,dr\\,d\\theta$$"
+      },
+      {
+        "label": "D",
+        "text": "$$\\int_0^{2\\pi}\\int_0^{2}r\\sqrt{1+r^2}\\,dr\\,d\\theta$$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $z=f(x,y)=xy$ we have $f_x=y$ and $f_y=x$, so $$A=\\iint_D\\sqrt{1+f_x^2+f_y^2}\\,dA=\\iint_D\\sqrt{1+x^2+y^2}\\,dA.$$ The disk $x^2+y^2\\le 4$ is $0\\le r\\le 2$, $0\\le\\theta\\le 2\\pi$ in polar coordinates, and $dA=r\\,dr\\,d\\theta$. So $$A=\\int_0^{2\\pi}\\int_0^{2}r\\sqrt{1+r^2}\\,dr\\,d\\theta,$$ which is choice D. Choice A forgets the factor $r$ in $dA$. Choice B drops the square root. Choice C uses $r\\le 4$, which confuses $r^2\\le 4$ with $r\\le 4$."
+  },
+  {
+    "id": "267-13.6-11",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "Consider the parametric surface $$\\mathbf{r}(u,v)=\\langle 2v\\cos u,\\ 3v\\sin u,\\ v\\rangle,\\quad 0\\le u\\le 2\\pi,\\ 0\\le v\\le 1.$$ Which description is correct?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The part of the circular cone $x^2+y^2=z^2$ with $0\\le z\\le 1$"
+      },
+      {
+        "label": "B",
+        "text": "The elliptic cylinder $\\dfrac{x^2}{4}+\\dfrac{y^2}{9}=1$ with $0\\le z\\le 1$"
+      },
+      {
+        "label": "C",
+        "text": "The part of the elliptic cone $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=z^2$ with $0\\le z\\le 1$"
+      },
+      {
+        "label": "D",
+        "text": "The part of the elliptic cone $\\dfrac{x^2}{4}+\\dfrac{y^2}{9}=z^2$ with $0\\le z\\le 1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "From the parametrization, $x=2v\\cos u$, $y=3v\\sin u$, $z=v$. Then $\\dfrac{x}{2}=v\\cos u$ and $\\dfrac{y}{3}=v\\sin u$, so $$\\frac{x^2}{4}+\\frac{y^2}{9}=v^2\\cos^2 u+v^2\\sin^2 u=v^2=z^2.$$ This is an elliptic cone with axis along the $z$-axis. Since $z=v$ and $0\\le v\\le 1$, we get $0\\le z\\le 1$, and $u$ covers the full angle around the axis. Choice A forgets the factors 2 and 3, choice B treats $z$ as independent of the radius (a cylinder would need $v$ to appear only in $z$), and choice C swaps the semi-axes. The correct choice is D."
+  },
+  {
+    "id": "267-13.6-12",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "free-response",
+    "text": "Find the surface area of the part of the surface $$z=\\frac{2}{3}\\left(x^{3/2}+y^{3/2}\\right)$$ that lies over the square $0\\le x\\le 1,\\ 0\\le y\\le 1$.",
+    "answer": "\\frac{4}{15}\\left(9\\sqrt{3}-8\\sqrt{2}+1\\right)",
+    "solution": "For $z=f(x,y)$ the surface area is $$A=\\iint_D\\sqrt{1+f_x^2+f_y^2}\\,dA.$$ Here $f_x=x^{1/2}$ and $f_y=y^{1/2}$, so $1+f_x^2+f_y^2=1+x+y$. Therefore $$A=\\int_0^1\\int_0^1\\sqrt{1+x+y}\\,dy\\,dx.$$ The inner integral is $$\\int_0^1\\sqrt{1+x+y}\\,dy=\\frac{2}{3}\\left[(2+x)^{3/2}-(1+x)^{3/2}\\right].$$ Now integrate in $x$: $$A=\\frac{2}{3}\\cdot\\frac{2}{5}\\left[(2+x)^{5/2}-(1+x)^{5/2}\\right]_0^1=\\frac{4}{15}\\left[\\left(3^{5/2}-2^{5/2}\\right)-\\left(2^{5/2}-1\\right)\\right].$$ Since $3^{5/2}=9\\sqrt{3}$ and $2^{5/2}=4\\sqrt{2}$, $$A=\\frac{4}{15}\\left(9\\sqrt{3}-8\\sqrt{2}+1\\right).$$ $$\\boxed{\\frac{4}{15}\\left(9\\sqrt{3}-8\\sqrt{2}+1\\right)}$$"
+  },
+  {
+    "id": "267-13.6-13",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "Which parametrization describes exactly the part of the sphere $x^2+y^2+z^2=25$ that lies on or above the plane $z=3$? In each choice, $\\mathbf{r}(\\phi,\\theta)=\\langle 5\\sin\\phi\\cos\\theta,\\ 5\\sin\\phi\\sin\\theta,\\ 5\\cos\\phi\\rangle$ and $0\\le\\theta\\le 2\\pi$.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$0\\le\\phi\\le\\arcsin\\left(\\dfrac{3}{5}\\right)$"
+      },
+      {
+        "label": "B",
+        "text": "$0\\le\\phi\\le\\arccos\\left(\\dfrac{3}{5}\\right)$"
+      },
+      {
+        "label": "C",
+        "text": "$\\arccos\\left(\\dfrac{3}{5}\\right)\\le\\phi\\le\\dfrac{\\pi}{2}$"
+      },
+      {
+        "label": "D",
+        "text": "$0\\le\\phi\\le\\dfrac{3}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On the sphere of radius 5, the height is $z=5\\cos\\phi$. The condition $z\\ge 3$ means $5\\cos\\phi\\ge 3$, so $\\cos\\phi\\ge\\dfrac{3}{5}$. Since $\\cos\\phi$ decreases on $[0,\\pi]$, this is $0\\le\\phi\\le\\arccos\\left(\\dfrac{3}{5}\\right)$, and $\\theta$ covers the full circle. Choice A mixes up sine and cosine, choice C describes the band $0\\le z\\le 3$, and choice D uses the ratio $\\dfrac{3}{5}$ itself as an angle. The correct choice is B."
+  },
+  {
+    "id": "267-13.6-14",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "Let $S$ be the part of the surface $z=x^2+y$ that lies over the triangle $D$ with vertices $(0,0)$, $(1,0)$, and $(1,1)$ in the $xy$-plane. Which iterated integral gives the surface area of $S$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$\\displaystyle\\int_0^1\\int_0^x\\sqrt{1+4x^2}\\,dy\\,dx$"
+      },
+      {
+        "label": "B",
+        "text": "$\\displaystyle\\int_0^1\\int_x^1\\sqrt{2+4x^2}\\,dy\\,dx$"
+      },
+      {
+        "label": "C",
+        "text": "$\\displaystyle\\int_0^1\\int_0^x\\sqrt{2+2x}\\,dy\\,dx$"
+      },
+      {
+        "label": "D",
+        "text": "$\\displaystyle\\int_0^1\\int_0^x\\sqrt{2+4x^2}\\,dy\\,dx$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $z=f(x,y)=x^2+y$ we have $f_x=2x$ and $f_y=1$, so $$\\sqrt{1+f_x^2+f_y^2}=\\sqrt{1+4x^2+1}=\\sqrt{2+4x^2}.$$ The triangle with vertices $(0,0)$, $(1,0)$, $(1,1)$ is bounded by $y=0$, $x=1$, and $y=x$, so $0\\le x\\le 1$ and $0\\le y\\le x$. Thus $$A=\\int_0^1\\int_0^x\\sqrt{2+4x^2}\\,dy\\,dx.$$ Choice A omits $f_y^2=1$, choice B uses the other triangle $x\\le y\\le 1$, and choice C forgets to square $f_x$. The correct choice is D."
+  },
+  {
+    "id": "267-13.6-15",
+    "section": "§13.6. Parametric Surfaces and Surface Area",
+    "type": "multiple-choice",
+    "text": "The surface $S$ is parametrized by $$\\mathbf{r}(u,v)=\\langle u\\cos v,\\ u\\sin v,\\ u^2\\rangle.$$ Which equation gives the tangent plane to $S$ at the point corresponding to $(u,v)=\\left(2,\\dfrac{\\pi}{2}\\right)$?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "$4y-z=-4$"
+      },
+      {
+        "label": "B",
+        "text": "$4y-z=4$"
+      },
+      {
+        "label": "C",
+        "text": "$4x+4y-z=4$"
+      },
+      {
+        "label": "D",
+        "text": "$8y+2z=24$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $(u,v)=\\left(2,\\dfrac{\\pi}{2}\\right)$ the point is $\\mathbf{r}=\\langle 0,\\ 2,\\ 4\\rangle$. The partial derivatives are $$\\mathbf{r}_u=\\langle\\cos v,\\ \\sin v,\\ 2u\\rangle=\\langle 0,1,4\\rangle,\\qquad \\mathbf{r}_v=\\langle -u\\sin v,\\ u\\cos v,\\ 0\\rangle=\\langle -2,0,0\\rangle.$$ Then $$\\mathbf{r}_u\\times\\mathbf{r}_v=\\begin{vmatrix}\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\0&1&4\\\\-2&0&0\\end{vmatrix}=\\langle 0,\\ -8,\\ 2\\rangle.$$ The tangent plane is $-8(y-2)+2(z-4)=0$, which simplifies to $-8y+2z+8=0$, that is, $4y-z=4$. As a check, the surface is $z=x^2+y^2$, and at $(0,2)$ the slope in $y$ is $2y=4$, giving $z=4+4(y-2)=4y-4$. Choice A has a sign error in the constant, choice C adds a spurious $x$ term, and choice D uses the normal $\\langle 0,8,2\\rangle$ with the wrong sign on one component. The correct choice is B."
+  }
+]
